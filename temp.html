@@ -1,0 +1,119 @@
+<div id="slide1" class="slide first">
+    <div class="photolistset">
+      <style>
+        .news-box {
+          width: 100%;
+          display: flex;
+        }
+
+        .news-image {
+          width: 150px;
+          padding: 8px;
+        }
+
+        .news-image img {
+          width: 100%;
+          height: auto;
+        }
+
+        .news-list {
+          flex: 1;
+          padding: 8px 12px;
+          min-width: 0;
+        }
+
+        .news-list a {
+          display: block;
+          text-decoration: none;
+          margin-bottom: 6px;
+          font-size: 14px;
+          white-space: nowrap;
+          overflow: hidden;
+          text-overflow: ellipsis;
+        }
+
+        .news-list a:hover {
+          text-decoration: underline;
+        }
+
+        .news-list a.main {
+          font-size: 16px;
+          font-weight: bold;
+        }
+      </style>
+      <script>
+        // Googleニュース RSS（例：日本トップニュース）
+        const RSS_URL =
+          "https://news.google.com/rss?hl=ja&gl=JP&ceid=JP:ja";
+
+        // rss2json（公開APIの一例）
+        const API =
+          "https://api.rss2json.com/v1/api.json?rss_url=" +
+          encodeURIComponent(RSS_URL);
+
+        const NO_IMAGE =
+          "data:image/svg+xml;utf8," +
+          encodeURIComponent(`
+            <svg xmlns="http://www.w3.org/2000/svg" width="240" height="160">
+              <rect width="100%" height="100%" fill="#e0e0e0"/>
+              <text x="50%" y="50%" dominant-baseline="middle" text-anchor="middle"
+                font-size="20" fill="#888"
+                font-family="Arial, Helvetica, sans-serif">
+                No Image
+              </text>
+            </svg>
+          `);
+
+
+        fetch(API)
+          .then(res => res.json())
+          .then(data => {
+            const items = data.items;
+            if (!items || items.length === 0) return;
+
+            const list = document.getElementById("newsList");
+            const mainImage = document.getElementById("mainImage");
+
+            // 画像設定（なければ NoImage）
+            if (items[0].thumbnail && items[0].thumbnail.trim() !== "") {
+              mainImage.src = items[0].thumbnail;
+            } else {
+              mainImage.src = NO_IMAGE;
+            }
+
+            // 読み込みエラー対策（404など）
+            mainImage.onerror = () => {
+              mainImage.src = NO_IMAGE;
+            };
+
+            // メイン見出し
+            const mainLink = document.createElement("a");
+            mainLink.href = items[0].link;
+            mainLink.textContent = items[0].title;
+            mainLink.className = "main";
+            mainLink.target = "_blank";
+            list.appendChild(mainLink);
+
+            // 残りの見出し
+            for (let i = 1; i < Math.min(items.length, 6); i++) {
+              const a = document.createElement("a");
+              a.href = items[i].link;
+              a.textContent = items[i].title;
+              a.target = "_blank";
+              list.appendChild(a);
+            }
+          });
+
+
+      </script>
+      <div class="news-box">
+        <div class="news-image">
+          <img id="mainImage" src="" alt="">
+        </div>
+
+        <div class="news-list" id="newsList">
+          <!-- ニュースタイトルがここに入る -->
+        </div>
+      </div>
+    </div>
+  </div>

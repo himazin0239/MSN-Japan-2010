@@ -1,0 +1,9721 @@
+a,
+a:link,
+a:visited
+{
+    text-decoration: none;
+}
+
+a:hover,
+a:hover span
+{
+    text-decoration: underline;
+}
+
+.media
+{
+    background-position: 0 0.25em; 
+    background-repeat: no-repeat; 
+    display: block;
+    padding: 0.25em 0 0.2em 19px; 
+}
+
+#wrapper .parent h2 
+{
+    position: relative;
+}
+
+#wrapper .parent h2 a.rss
+{
+    background-position: left center; 
+    background-repeat: no-repeat; 
+    display: block;
+    height: 1.2em;
+    width: 18px;
+    position: absolute;
+    right: 0;
+    top: 3px;
+}
+
+#wrapper .chrome2 h2 a.rss 
+{
+    top: 0;
+}
+
+#wrapper .parent h2 a.rss span 
+{
+    display: none;
+}
+
+
+/********************************************************************************
+Body styling
+*********************************************************************************/
+body 
+{
+    background-position: 0 0; 
+    background-repeat: repeat-x; 
+}
+
+#ctag,
+#omni
+{
+    display: none;
+}
+
+
+body
+{
+    font-family: tahoma, sans-serif;
+    font-size: 70%; /* for WinIE6, Mozilla, Opera, etc */
+    margin: 0;
+    padding: 0;
+    text-align: center;
+}
+
+big, 
+body,
+small 
+{
+    line-height: 1.2em;
+}
+
+input,
+select,
+textarea 
+{
+    font-family: tahoma, sans-serif;
+    font-size: 100%;
+}
+
+#page input,
+#page select,
+#page textarea 
+{
+    padding: 0.2em;
+}
+
+body.fixedwidth
+{
+    font-size: 11px;  /* for sites that add fixedwidth to their body */
+}
+
+#wrapper
+{
+    background-position: 100% 0;
+    background-repeat: repeat-x;
+    margin: 0 auto;
+    padding: 0 4px 0 5px;
+    text-align: left; 
+}
+
+#page:after,
+.cf:after, 
+ul.cf li:after,
+.nested1 ul ul:after
+{
+    clear: both;
+    content: ".";
+    display: block;
+    height: 0;
+    visibility: hidden;
+}
+
+#banner
+{
+    margin: 0;
+    padding-top: 9px;
+    text-align: center;
+}
+
+#banner .c1
+{
+    padding-bottom: 2px;
+}
+
+/********************************************************************************
+Headings
+*********************************************************************************/
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 
+{
+    font-size: 100%;
+    margin: 0;
+    padding: 0;
+}
+
+/********************************************************************************
+These slot templates have no layouts, per se, but they do require default style
+so we just define them in general.css for ease and consistency.
+*********************************************************************************/
+
+.imgmap img
+{
+    border: none;
+}
+
+.linkedimg a img
+{
+    border: solid 1px;
+}
+
+.linkedimg a:hover 
+{
+    text-decoration: none;
+}
+
+/********************************************************************************
+Applying floats in PocketPC can cause problems that crash Pocket IE.  Additionally,
+the form factor is much smaller, so we simply do not float for handhelds.
+*********************************************************************************/
+@media handheld 
+{
+    * 
+    {
+        clear: none !important; 
+        float: none !important; 
+        width: auto !important;
+    }
+}
+
+/********************************************************************************
+We want to provide a good print experience right out of the box.  Since the common
+scenario is that a user wants to print the content of the page, we hide regions 
+that do not typically contain content or otherwise add value in a hard-copy context.
+*********************************************************************************/
+@media print 
+{
+    form,
+    object,
+    #head, 
+    #foot, 
+    #nav, 
+    .advertisement,
+    .noprint
+    {
+        display: none; 
+    }
+}
+
+/********************************************************************************
+Rule around the page
+*********************************************************************************/
+#head
+{
+    border: solid 1px;
+    border-top: none;
+    border-bottom: none;
+}
+
+#page 
+{
+    border: solid 1px; 
+    border-top: none;
+}
+
+/********************************************************************************
+Fix container layouts that are broken in IE6 and 7
+*********************************************************************************/
+.parent .b3,
+.parent .b4,
+.parent .b5 
+{
+    display: none;
+}
+
+/********************************************************************************
+New subfoot region that appears on all page types, spanning content areas
+*********************************************************************************/
+#subfoot
+{
+    clear: both;
+}
+
+/********************************************************************************
+For Search Engine Optimization, an optional h1 that is normaly hidden
+*********************************************************************************/
+#seogoal 
+{
+    display: none;
+}
+
+#sitemap #seogoal,
+#rssindex #seogoal
+{
+    display: block;
+    font-size: 180%;
+    font-weight: normal;
+    line-height: 95%; 
+    padding: 12px 6px 0 6px;
+}
+
+#rssindex #subhead,
+#networkfeedindex #subhead
+{
+    position: relative;
+}
+
+#rssindex #subhead .child,
+#sitemap #subhead .child
+{
+    padding: 0 2px;
+}
+
+#rssindex #subhead .link
+{
+    position: absolute;
+    right: 15px;
+    top: 12px;
+}
+
+/* ------------------------------------------------------------------
+Theme associated styles that are theme specific
+---------------------------------------------------------------------*/
+a,
+a:link,
+a:visited,
+.parent h2 a,
+.parent h3 a,
+.nav1 a:active,
+.slides .controls span,
+.slides .controls a:active,
+.simple6 input.button
+{
+    background-color: transparent;
+    color: #07519a;
+}
+
+a:active,
+.linkedimglink4 a:active span
+{
+    background-color: transparent;
+    color: #090;
+}
+
+a span.custom,
+a:link span.custom
+{
+    background-color: transparent;
+    color: #e85f17;
+}
+
+.abs,
+body,
+ol,
+#rssindex #seogoal,
+.singlelist1 li span,
+.singlelist2 li span,
+.singlelist3 li span,
+.singlelist4 li span,
+.singlelist5 li span,
+#sitemap #seogoal
+{
+    background-color: transparent;
+    color: #333;
+}
+
+#wrapper .slides.player3 .count
+{
+    background-color: transparent;
+    color: #666;
+}
+
+.linklist2 li
+{
+    background-color: transparent;
+    color: #999;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+form cite,
+.singlelist3 li,
+#xnav li.last a
+{
+    background-color: transparent;
+    color: #666;
+}
+
+.msnfoot1 .copyright 
+{
+    background-color: transparent;
+    background-image: url(../img/msft.gif);
+    color: #636363;
+}
+
+.msnfoot1 .copyright span
+{
+    border-color: #636363;
+}
+
+#big3 a,
+#xnav a,
+#brand a 
+{
+    background-color: transparent;
+    color: #fff;
+}
+
+.feedlist1 dt a
+{
+    background-image: url(../img/rss_14.gif); 
+}
+
+.feedlist1 span a
+{
+    background-image: url(../img/rss_my.gif); 
+}
+
+.feedlist1 span.alerts a
+{
+    background-image: url(../img/wl_add_alerts.gif); 
+}
+
+.feedlist1 span.live a
+{
+    background-image: url(../img/wl_add_feed.gif); 
+}
+
+.linklist7 li,
+.linklist19 li 
+{
+    background-image: url(../img/breadcrumb.gif);
+}
+
+.linklist9 li,
+.linklist21 li,
+.video1 a.linkback
+{
+    background-image: url(../img/pipe2.gif);
+}
+
+.linklist8 li,
+.linklist14 li,
+.linklist15 li,
+.linklist16 li, 
+.linklist20 li,
+.nested1 ul ul li,
+.singlelist1 li,
+.singlelist4 li,
+.sitemaplinks1 li 
+{
+    background-image: url(../img/bullet.gif);
+}
+
+.linklist17 li 
+{
+    background-image: url(../img/bullet-media.gif);
+}
+
+.media,
+.linklist17 li .media 
+{
+    background-image: url(../img/media.gif);
+}
+
+.simple6 input.button
+{
+    background-image: url(../img/search.gif);
+}
+
+#wrapper .parent h2 a.rss
+{
+    background-image: url(../img/rss_12.gif); 
+}
+
+#xnav li.last
+{
+    background-image: url(../img/selected.gif);
+}
+
+#xnav li a.collapse
+{
+    background-image: url(../img/collapse.gif);
+}
+
+#xnav li a.expand 
+{
+    background-image: url(../img/expand.gif);
+}
+
+.msnhead1 .linklist9 li.last,
+.linklist7 li.last,
+.linklist8 li.last,
+.linklist9 li.last,
+.linklist19 li.last,
+.linklist20 li.last,
+.linklist21 li.last,
+.nested1 ul ul li.last,
+.nav2 li.first,
+.nav2 li.last,
+.nav3 li.last a,
+.nav3 li.pretab a,
+.nav3 li.expanded a,
+.nav3 li.selected a,
+.nav3 li.notselected a,
+.nav3 ul ul,
+.nav3 ul ul li a,
+.nav3 ul li.expanded ul li a, 
+.nav3 ul li.selected ul li a,
+.singlelist4 li.last,
+.sitemaplinks1 ul ul li 
+{
+    background-image: none;
+}
+
+body
+{
+    background-color: #eee;
+    color: #333;
+}
+
+#page 
+{
+    background-color: #fff;
+    border-color: #ccc;
+    color: #333;
+}
+
+#xnav li.last a,
+.parent.chrome4 h3,
+.parent.chrome5 h3,
+.parent.chrome7 h3,
+.player2 .chrome5 h2,
+.slides.player2 h2
+{
+    background-color: transparent;
+}
+
+.imglinkabs1 a img,
+.imglinkabs2 a img,
+.imglinkabs3 a img, 
+.imglinkabs4 a img, 
+.imglinkabs5 a img,
+.imglinkabs6 a img,
+.imglinkabslist1 a img,
+.imglinkabslist2 a img,
+.imglinkabslist3 a img,
+.imglinkabslist4 a img,
+.imglinkabslist5 a img,
+.imglinkabslist6 a img,
+.imglinkabslist7 a img,
+.imglinkabslist8 a img,
+.imglinkabslist9 a img,
+.imglinkabslist10 a img,
+.imglinkabslist11 a img,
+.imglinkabslist12 a img,
+.imglinkabslist13 a img,
+.imglinkabslist14 a img,
+.imglinkabslist15 a img,
+.imglinkabslist16 a img,
+.imglinkabslist17 a img,
+.imglinkabslist18 a img,
+.imglinkabslist19 a img,
+.imglinkabslist20 a img,
+.imglinkabslist21 a img,
+.imglinkabslist22 a img,
+.imglinkabslist23 a img,
+.imglinkabslist24 a img,
+.linkedimg a img,
+.linkedimgabs1 a img,
+.linkedimgabs2 a img,
+.linkedimgabs3 a img,
+.linkedimgabslist1 img,
+.linkedimgabslist2 img,
+.linkedimgabslist3 img,
+.linkedimgabslist4 img,
+.linkedimgabslist5 img,
+.linkedimgabslist6 img,
+.linkedimgabslist7 img,
+.linkedimgabslist8 img,
+.linkedimgabslist9 img,
+.linkedimgabslist10 img,
+.linkedimgabslist11 img,
+.linkedimgabslist12 img,
+.linkedimglink4 img,
+.linkedimglist1 img,
+.linkedimglist2 img,
+.linkedimglist3 img,
+.linkedimglist4 img,
+.linkedimglist5 img,
+.linkedimglinklist21 img,
+.linkedimglinklist22 img,
+.linkedimglinklist23 img,
+.linkedimglinklist24 img
+.slides.player3 .controls .next
+{
+    border-color: #07519a;
+}
+
+#more,
+#xnav li.last,
+.linkedimglinklist12 li.selected,
+.linklist11 li.selected,
+.nav1 li.selected, 
+.nav1 ul li.selected a,
+.nav2 ul,
+.nav2 li.selected,
+.nav3 li.selected a,
+.nav3 li.notselected a,
+.nav3 ul
+{
+    background-color: #fff;
+}
+
+#xnav li.last
+{
+    border-bottom-color: #fff;
+}/* ------------------------------------------------------------------
+Source File: page_layout\gtp_01.css 
+---------------------------------------------------------------------*/
+#foot
+{
+  clear: left;
+}
+
+.page1 #nav, 
+.page1 #content, 
+.page1 #area1, 
+.page1 #area2
+{
+  float: left;
+}/* ------------------------------------------------------------------
+Source File: page_layout\gtp_02.css 
+---------------------------------------------------------------------*/
+#foot
+{
+  clear: left;
+}
+
+.page2 #nav, 
+.page2 #content, 
+.page2 #area1, 
+.page2 #area2, 
+.page2 #area3
+{
+  float: left;
+}/* ------------------------------------------------------------------
+Source File: page_layout\gtp_03.css 
+---------------------------------------------------------------------*/
+#foot
+{
+  clear: left;
+}
+
+.page3 #nav, 
+.page3 #content, 
+.page3 #area1, 
+.page3 #area2
+{
+  float: left;
+}/* ------------------------------------------------------------------
+Source File: page_layout\gtp_04.css 
+---------------------------------------------------------------------*/
+#foot
+{
+  clear: left;
+}
+
+.page4 #nav, 
+.page4 #content, 
+.page4 #area1
+{
+  float: left;
+}/* ------------------------------------------------------------------
+Source File: page_layout\gtp_05.css 
+---------------------------------------------------------------------*/
+
+/* 
+Note:  no styles are required for this page layout since the regions 
+span the wrapper and stack vertically.
+*//* ------------------------------------------------------------------
+Source File: page_layout\gtp_06.css 
+---------------------------------------------------------------------*/
+#foot
+{
+  clear: left;
+}
+
+.page6 #area1, 
+.page6 #area2
+{
+  float: left;
+}/* ------------------------------------------------------------------
+Source File: page_layout\gtp_07.css 
+---------------------------------------------------------------------*/
+#foot
+{
+  clear: left;
+}
+
+.page7 #area1, 
+.page7 #area2, 
+.page7 #area3
+{
+  float: left;
+}/* ------------------------------------------------------------------
+Source File: page_layout\gtp_08.css 
+---------------------------------------------------------------------*/
+#foot
+{
+  clear: left;
+}
+
+.page8 #content, 
+.page8 #area1, 
+.page8 #area2
+{
+  float: left;
+}/* ------------------------------------------------------------------
+Source File: page_layout\gtp_09.css 
+---------------------------------------------------------------------*/
+#foot
+{
+  clear: left;
+}
+
+.page9 #area1, 
+.page9 #area2
+{
+  float: left;
+}/* ------------------------------------------------------------------
+Source File: region_layout\gtr_09.css 
+---------------------------------------------------------------------*/
+
+.region9 
+{
+  min-width: 778px;   /* target design width, in px */
+  width: 119ex;         /* w3c, Mozilla ex = (Win IE 6 ex)(0.856) */
+}
+
+.fixedwidth .region9
+{
+  width: 778px;   /* fixed width */
+}
+
+#wrapper.region9
+{
+  min-width: 780px;   /*target design width, in px for the page wrapper*/
+  width: 119.23ex;
+}
+
+.fixedwidth #wrapper.region9
+{
+  width: 780px;   /*page wrapper: fixed width*/
+}
+
+.wide .region9
+{
+  min-width: 972px;   /*gtl wide width value*/
+  width: 148.6ex;  
+}
+
+.wide.fixedwidth .region9
+{
+  width: 972px;   /* fixed width: gtl wide*/
+}
+
+.wide #wrapper.region9
+{
+  min-width: 974px;   /*  page wrapper: gtl wide*/
+  width: 149ex;
+}
+
+.wide.fixedwidth #wrapper.region9
+{
+  width: 974px;   /*page wrapper: gtl wide fixed width*/
+}/* ------------------------------------------------------------------
+Source File: region_layout\gtr_08.css 
+---------------------------------------------------------------------*/
+
+.region8 
+{
+  min-width: 628px;   /* target design width, in px */
+  width: 95.99ex;      /* w3c, Mozilla ex = (Win IE 6 ex)(0.856) */
+}
+
+.fixedwidth .region8   /* fixed width */
+{
+  width: 628px;         
+}
+
+.wide .region8   /* gtl wide width value */
+{
+  min-width: 822px;  
+  width: 125.7ex;     
+}
+
+.wide.fixedwidth .region8   /* fixed width: gtl wide*/
+{
+  width: 822px;       
+}/* ------------------------------------------------------------------
+Source File: region_layout\gtr_07.css 
+---------------------------------------------------------------------*/
+
+.region7
+{
+  min-width: 606px;     /* target design width, in px */
+  width: 92.63ex;       /* w3c, Mozilla ex = (Win IE 6 ex)(0.856) */
+}
+
+.fixedwidth .region7
+{
+  width: 606px;         /* fixed width */
+}/* ------------------------------------------------------------------
+Source File: region_layout\gtr_06.css 
+---------------------------------------------------------------------*/
+
+.region6
+{
+  min-width: 464px;     /* target design width, in px */
+  width: 70.93ex;       /* w3c, Mozilla ex = (Win IE 6 ex)(0.856) */
+}
+
+.fixedwidth .region6   /* fixed width */
+{
+  width: 464px;        
+}
+
+#sitemap .region6   /*  gtl value for Site Maps */
+{
+    min-width: 389px;
+    width: 59.46ex; 
+}
+
+#sitemap.fixedwidth .region6   /*  fixed width: Site Maps  */
+{
+    width: 389px;
+}
+
+.wide .region6   /* gtl wide width value */
+{
+  min-width: 658px;  
+  width: 100.6ex;     
+}
+
+.wide.fixedwidth .region6   /* fixed width: gtl wide*/
+{
+  width: 658px;       
+}/* ------------------------------------------------------------------
+Source File: region_layout\gtr_05.css 
+---------------------------------------------------------------------*/
+
+.region5
+{
+  min-width: 456px;     /* target design width, in px */
+  width: 69.7ex;        /* w3c, Mozilla ex = (Win IE 6 ex)(0.856) */
+}
+
+.fixedwidth .region5   /* fixed width */
+{
+  width: 456px;        
+}
+
+.wide .region5   /*gtl wide width value */
+{
+  min-width: 508px;     
+  width: 77.6ex;       
+}
+
+.wide.fixedwidth .region5   /*fixed width: gtl wide*/
+{
+  width: 508px;          
+}/* ------------------------------------------------------------------
+Source File: region_layout\gtr_04.css 
+---------------------------------------------------------------------*/
+
+.region4 
+{
+  min-width: 314px;     /* target design width, in px */
+  width: 48ex;          /* w3c, Mozilla ex = (Win IE 6 ex)(0.856) */
+}
+
+.fixedwidth .region4   /* fixed width */
+{
+  width: 314px;        
+}
+
+#sitemap .region4   /* gtl value for Site Maps */
+{
+    min-width: 389px;
+    width: 59.46ex; 
+}
+
+#sitemap.fixedwidth .region4   /* fixed width: Site Maps */
+{
+ 
+    width: 389px;
+}
+
+.wide .page1 #area1.region4    /*  gtl wide width value, this is the same value as wide region5 */
+{
+  min-width: 508px;
+  width: 72.5ex;
+}
+
+.wide.fixedwidth .page1 #area1.region4    /* fixed width: gtl wide, this is the same value as wide region5 */
+{
+  width: 508px;
+}/* ------------------------------------------------------------------
+Source File: region_layout\gtr_03.css 
+---------------------------------------------------------------------*/
+
+.region3
+{
+  min-width: 172px;     /* target design width, in px */
+  width: 26.29ex;       /* w3c, Mozilla ex = (Win IE 6 ex)(0.856) */
+}
+
+.fixedwidth .region3   /* fixed width */
+{
+  width: 172px;         
+}
+
+.wide .page7 #area3.region3   /* gtl wide width value; this is the value of a standard region4 width */
+{
+  min-width: 314px;
+  width: 48ex;
+}
+
+.wide.fixedwidth .page7 #area3.region3    /* fixed width: gtl wide; this is the value of a standard region4 width */
+{
+  width: 314px;
+}/* ------------------------------------------------------------------
+Source File: region_layout\gtr_02.css 
+---------------------------------------------------------------------*/
+
+.region2
+{
+  min-width: 150px;     /* target design width, in px */
+  width: 22.93ex;       /* w3c, Mozilla ex = (Win IE 6 ex)(0.856) */
+}
+
+.fixedwidth .region2
+{
+  width: 150px;         /* fixed width */
+}
+/* ------------------------------------------------------------------
+Source File: region_layout\gtr_01.css 
+---------------------------------------------------------------------*/
+
+.region1
+{
+  min-width: 142px;     /* target design width, in px */
+  width: 21.71ex;       /* w3c, Mozilla ex = (Win IE 6 ex)(0.856) */
+}
+
+.fixedwidth .region1
+{
+  width: 142px;         /* body.fixedwidth */
+}/* ------------------------------------------------------------------
+Source File: container_appearance\gta_01.css 
+Plain
+---------------------------------------------------------------------*/
+
+.parent.chrome1
+{
+  margin: 6px 6px 12px 6px;
+}
+
+.parent.chrome1 h2
+{
+   margin-bottom: 6px;
+}
+
+.parent.chrome1 .child
+{
+  padding: 0 6px 6px 0;
+}
+
+.parent.chrome1 .more
+{
+  display: block;
+  margin: 6px 0 0 0;
+}
+
+.parent.chrome1 .child .more
+{
+  margin: 0;
+}/* ------------------------------------------------------------------
+Source File: container_appearance\gta_02.css 
+Bordered heading
+---------------------------------------------------------------------*/
+
+.parent.chrome2
+{
+  margin: 6px 6px 12px 6px;
+}
+
+.parent.chrome2 .child
+{
+  padding: 0 6px 6px 0;
+}
+
+.parent.chrome2 .more
+{
+  display: block;
+  margin: 6px 0 0 0;
+}
+
+.parent.chrome2 .child .more
+{
+  margin: 0;
+}
+
+.parent.chrome2 h2
+{
+  border-bottom: solid 1px;
+  margin-bottom: 6px;
+}
+
+/* ------------------------------------------------------------------
+Source File: container_appearance\gta_03.css 
+Boxed
+---------------------------------------------------------------------*/
+
+.parent.chrome3
+{
+  border: solid 1px;
+  margin: 6px 6px 12px 6px;
+} 
+
+.parent.chrome3 .child 
+{
+  padding: 0 6px 6px 6px;
+}
+
+.parent.chrome3 .more
+{
+  display: block;
+  margin: 6px 0 0 6px;
+  padding: 0 0 6px 0;
+}
+
+.parent.chrome3 .child .more
+{
+  margin: 0;
+  padding: 0;
+}
+
+.parent.chrome3 h2
+{
+  padding: 3px 6px;
+}/* ------------------------------------------------------------------
+Source File: container_appearance\gta_04.css 
+Colored Heading
+---------------------------------------------------------------------*/
+
+.parent.chrome4
+{
+  margin: 6px 6px 12px 6px;
+}
+
+.parent.chrome4 .child 
+{
+  padding: 0 6px 6px 6px;
+}
+
+.parent.chrome4 .more
+{
+  display: block;
+  margin: 6px 0 0 6px;
+  padding: 0 0 6px 0;
+}
+
+.parent.chrome4 .child .more
+{
+  margin: 0;
+}
+
+.parent.chrome4 h2
+{
+  border: solid 1px;
+  margin: 0 0 6px 0;
+  padding: 3px 6px;
+}/* ------------------------------------------------------------------
+Source File: container_appearance\gta_05.css 
+Colored heading, boxed
+---------------------------------------------------------------------*/
+
+.parent.chrome5
+{
+  border: solid 1px;
+  margin: 6px 6px 12px 6px;
+} 
+
+.parent.chrome5 .child 
+{
+  padding: 0 6px 6px 6px;
+}
+
+.parent.chrome5 .more
+{
+  display: block;
+  margin: 6px 0 0 6px;
+  padding: 0 0 6px 0;
+}
+
+.parent.chrome5 .child .more
+{
+  margin: 0;
+  padding: 0;
+}
+
+.parent.chrome5 h2
+{
+  border-bottom: solid 1px;
+  margin: 0 0 6px 0;
+  padding: 3px 6px;
+}/* ------------------------------------------------------------------
+Source File: container_appearance\gta_06.css 
+Plain, no margin on parent or child
+---------------------------------------------------------------------*/
+
+.parent.chrome6 h2, 
+.parent.chrome6 .child
+{
+  margin: 0 0 6px 0;
+}
+
+.parent.chrome6 .more
+{
+  display: block;
+  margin: 0;
+}/* ------------------------------------------------------------------
+Source File: container_appearance\gta_07.css 
+Colored heading, boxed no child margin
+---------------------------------------------------------------------*/
+
+.parent.chrome7
+{
+  border: solid 1px;
+  margin: 6px 6px 12px 6px;
+} 
+
+.parent.chrome7 .more
+{
+  display: block;
+  padding: 0 0 6px 0;
+}
+
+.parent.chrome7 h2
+{
+  border-bottom: solid 1px;
+  margin: 0 0 6px 0;
+  padding: 3px 6px;
+}
+
+.parent.chrome7 h3
+{
+  padding: 0;
+} /* ------------------------------------------------------------------
+Source File: container_class\gt1_01.css 
+Default
+---------------------------------------------------------------------*/
+
+/* no styles *//* ------------------------------------------------------------------
+Source File: container_class\gt2_01.css 
+2 Column
+---------------------------------------------------------------------*/
+
+.double1 .child
+{
+  float: left;
+  width: 45%;
+}
+
+.double1 .more
+{
+  clear: both;
+}
+
+.double1 .child .more
+{
+  clear: none;
+}/* ------------------------------------------------------------------
+Source File: container_class\gt2_02.css 
+Stacked
+---------------------------------------------------------------------*/
+
+/* no styles *//* ------------------------------------------------------------------
+Source File: container_class\gt3_01.css 
+3 column
+---------------------------------------------------------------------*/
+
+.triple1 .child
+{
+  float: left;
+  width: 30%;
+}
+
+.triple1 .more
+{
+  clear: left;
+}
+
+.triple1 .child .more
+{
+  clear: none;
+}/* ------------------------------------------------------------------
+Source File: container_class\gt3_02.css 
+Single above 2 column
+---------------------------------------------------------------------*/
+
+.triple2 .child
+{
+  float: left;
+  width: 45%;
+}
+
+.triple2 .c1
+{
+  clear: both;
+  display: block;
+  float: none;
+  width: auto;
+}
+
+.triple2 .more
+{
+  clear: left;
+}
+
+.triple2 .child .more
+{
+  clear: none;
+}/* ------------------------------------------------------------------
+Source File: container_class\gt3_03.css 
+2 column above single
+---------------------------------------------------------------------*/
+
+.triple3 .child
+{
+  float: left;
+  width: 45%;
+}
+
+.triple3 .c3
+{
+  clear: both;
+  display: block;
+  float: none;
+  width: auto;
+}
+
+.triple3 .more
+{
+  clear: both;
+}/* ------------------------------------------------------------------
+Source File: container_class\gt3_04.css 
+Stacked
+---------------------------------------------------------------------*/
+
+/* no styles *//* ------------------------------------------------------------------
+Source File: container_class\gt3_05.css 
+2 stacked left of single
+---------------------------------------------------------------------*/
+
+.triple5 .child
+{
+  float: left;
+  width: 45%;
+}
+
+.triple5 .c2
+{
+  clear: right;
+  float: right;
+}
+
+.triple5 .c3,
+.triple5 .more
+{
+  clear: left;
+}
+
+.triple5 .child .more
+{
+  clear: none;
+}/* ------------------------------------------------------------------
+Source File: container_class\gt3_06.css 
+Single left of 2 stacked
+---------------------------------------------------------------------*/
+
+.triple6 .child
+{
+  clear: right;
+  width: 45%;
+}
+
+.triple6 .c1
+{
+  float: left;
+}
+
+.triple6 .c2,
+.triple6 .c3
+{
+  float: right;
+}
+
+.triple6 .more
+{
+  clear: both;
+  float: none;
+}
+
+.triple6 .child .more
+{
+  clear: none;
+}/* ------------------------------------------------------------------
+Source File: container_class\gt4_01.css 
+2 column
+---------------------------------------------------------------------*/
+
+.quad1 .child
+{
+  float: left;
+  width: 45%;
+}
+
+.quad1 .c2 
+{
+  clear: right;
+}
+
+.quad1 .c3 
+{
+  clear: left;
+}
+
+.quad1 .more
+{
+  clear: both;
+}
+
+.quad1 .child .more
+{
+  clear: none;
+}
+
+.quad1 .b3 
+{
+  display: block;
+}/* ------------------------------------------------------------------
+Source File: container_class\gt4_02.css 
+4 column
+---------------------------------------------------------------------*/
+
+.quad2 .child
+{
+  float: left;
+  width: 22%;
+}
+
+.quad2 .more
+{
+  clear: both;
+}
+
+.quad2 .child .more
+{
+  clear: none;
+}/* ------------------------------------------------------------------
+Source File: container_class\gt4_03.css 
+Single above 3 column
+---------------------------------------------------------------------*/
+
+.quad3 .child
+{
+  float: left;
+  width: 30%;
+}
+
+.quad3 .c1
+{
+  clear: both;
+  display: block;
+  float: none;
+  width: auto;
+}
+
+.quad3 .more
+{
+  clear: both;
+}
+
+.quad3 .child .more
+{
+  clear: none;
+}/* ------------------------------------------------------------------
+Source File: container_class\gt4_04.css 
+3 column above single
+---------------------------------------------------------------------*/
+
+.quad4 .child
+{
+  float: left;
+  width: 30%;
+}
+
+.quad4 .c4
+{
+  clear: both;
+  display: block;
+  float: none;
+  width: auto;
+}
+
+.quad4 .more
+{
+  clear: both;
+}/* ------------------------------------------------------------------
+Source File: container_class\gt4_05.css 
+Stacked
+---------------------------------------------------------------------*/
+
+/* no styles *//* ------------------------------------------------------------------
+Source File: container_class\gt4_06.css 
+Single left of 3 stacked
+---------------------------------------------------------------------*/
+
+.quad6 .child
+{
+  clear: right;
+  width: 45%;
+}
+
+.quad6 .c1
+{
+  float: left;
+}
+
+.quad6 .c2,
+.quad6 .c3,
+.quad6 .c4
+{
+  float: right;
+}
+
+.quad6 .more
+{
+  clear: both;
+  float: none;
+}
+
+.quad6 .child .more
+{
+  clear: none;
+}/* ------------------------------------------------------------------
+Source File: container_class\gt4_07.css 
+3 stacked left of single
+---------------------------------------------------------------------*/
+
+.quad7 .child
+{
+  width: 45%;
+}
+
+.quad7 .c1
+{
+  float: right;
+}
+
+.quad7 .more
+{
+  clear: left;
+}
+
+.quad7 .child .more
+{
+  clear: none;
+}/* ------------------------------------------------------------------
+Source File: container_class\gt4_08.css 
+2 column above 2 stacked
+---------------------------------------------------------------------*/
+
+.quad8 .child
+{
+  float: left;
+  width: 45%;
+}
+
+.quad8 .c3,
+.quad8 .c4
+{
+  clear: both;
+  display: block;
+  float: none;
+  width: auto;
+}
+
+.quad8 .more
+{
+  clear: both;
+}/* ------------------------------------------------------------------
+Source File: container_class\gt4_09.css 
+2 column below 2 stacked
+---------------------------------------------------------------------*/
+
+.quad9 .child
+{
+  float: left;
+  width: 45%;
+}
+
+.quad9 .c1,
+.quad9 .c2
+{
+  clear: both;
+  display: block;
+  float: none;
+  width: auto;
+}
+
+.quad9 .more
+{
+  clear: both;
+}
+
+.quad9 .child .more
+{
+  clear: none;
+}/* ------------------------------------------------------------------
+Source File: container_class\gt4_10.css 
+2 column between 2 singles
+---------------------------------------------------------------------*/
+
+.quad10 .child
+{
+  float: left;
+  width: 45%;
+}
+
+.quad10 .c1,
+.quad10 .c4
+{
+  clear: both;
+  display: block;
+  float: none;
+  width: auto;
+}
+
+.quad10 .more
+{
+  clear: both;
+}
+
+.quad10 .child .more
+{
+  clear: none;
+}/* ------------------------------------------------------------------
+Source File: container_class\gt5_01.css 
+2 column above 3 column
+---------------------------------------------------------------------*/
+
+.penta1 .child
+{
+  float: left;
+  width: 30%;
+}
+
+.penta1 .c1,
+.penta1 .c2
+{
+  width: 45%;
+}
+
+.penta1 .c2 
+{
+  clear: right;
+}
+
+.penta1 .c3 
+{
+  clear: both;
+}
+
+.penta1 .more
+{
+  clear: left;
+}
+
+.penta1 .child .more
+{
+  clear: none;
+}
+
+.penta1 .b3 
+{
+  display: block;
+}/* ------------------------------------------------------------------
+Source File: container_class\gt5_02.css 
+3 column above 2 column
+---------------------------------------------------------------------*/
+
+.penta2 .child
+{
+  float: left;
+  width: 30%;
+}
+
+.penta2 .c4 
+{
+  clear: left;
+}
+
+.penta2 .c4,
+.penta2 .c5
+{
+  width: 45%;
+}
+
+.penta2 .more
+{
+  clear: left;
+}
+
+.penta2 .child .more
+{
+  clear: none;
+}
+
+.penta2 .b4 
+{
+  display: block;
+}/* ------------------------------------------------------------------
+Source File: container_class\gt5_03.css 
+Single above 4 column
+---------------------------------------------------------------------*/
+
+.penta3 .child
+{
+  float: left;
+  width: 22%;
+}
+
+.penta3 .c1
+{
+  clear: both;
+  display: block;
+  float: none;
+  width: auto;
+}
+
+.penta3 .more
+{
+  clear: left;
+}
+
+.penta3 .child .more
+{
+  clear: none;
+}/* ------------------------------------------------------------------
+Source File: container_class\gt5_04.css 
+4 column above single
+---------------------------------------------------------------------*/
+
+.penta4 .child
+{
+  float: left;
+  width: 22%;
+}
+
+.penta4 .c5
+{
+  clear: both;
+  display: block;
+  float: none;
+  width: auto;
+}
+
+.penta4 .more
+{
+  clear: both;
+}/* ------------------------------------------------------------------
+Source File: container_class\gt5_05.css 
+2 stacked left of 3 stacked
+---------------------------------------------------------------------*/
+
+.penta5 .child
+{
+  clear: right;
+  width: 45%;
+}
+
+.penta5 .c1,
+.penta5 .c3
+{
+  float: left;
+}
+
+.penta5 .c2,
+.penta5 .c4,
+.penta5 .c5
+{
+  float: right;
+}
+
+.penta5 .c3
+{
+  clear: left; 
+}
+
+.penta5 .more
+{
+  clear: both;
+  float: none;
+}
+
+.penta5 .child .more
+{
+  clear: none;
+}/* ------------------------------------------------------------------
+Source File: container_class\gt5_06.css 
+3 stacked left of 2 stacked
+---------------------------------------------------------------------*/
+
+.penta6 .child
+{
+  float: left;
+  width: 45%;
+}
+
+.penta6 .c3,
+.penta6 .c5 
+{
+  clear: left;
+}
+
+.penta6 .more
+{
+  clear: both;
+  float: none;
+}
+
+.penta6 .child .more
+{
+  clear: none;
+}/* ------------------------------------------------------------------
+Source File: container_class\gt5_07.css 
+Single left of 4 stacked
+---------------------------------------------------------------------*/
+
+.penta7 .child
+{
+  clear: right;
+  width: 45%;
+}
+
+.penta7 .c1
+{
+  float: left;
+}
+
+.penta7 .c2,
+.penta7 .c3,
+.penta7 .c4,
+.penta7 .c5
+{
+  float: right;
+}
+
+.penta7 .more
+{
+  clear: both;
+  float: none;
+}
+
+.penta7 .child .more
+{
+  clear: none;
+}/* ------------------------------------------------------------------
+Source File: container_class\gt5_08.css 
+4 stacked left of single
+---------------------------------------------------------------------*/
+
+.penta8 .child
+{
+  clear: left;
+  float: left;
+  width: 45%;
+}
+
+.penta8 .c1
+{
+  float: right;
+}
+
+.penta8 .c3,
+.penta8 .c4,
+.penta8 .c5
+{
+  clear: both;
+}
+
+.penta8 .more
+{
+  clear: both;
+  float: none;
+}
+
+.penta8 .child .more
+{
+  clear: none;
+}/* ------------------------------------------------------------------
+Source File: container_class\gt5_09.css 
+Stacked
+---------------------------------------------------------------------*/
+
+/* no style *//* ------------------------------------------------------------------
+Source File: container_class\gt5_10.css 
+2 column above 3 stacked
+---------------------------------------------------------------------*/
+
+.penta10 .child
+{
+  float: left;
+  width: 45%;
+}
+
+.penta10 .c3,
+.penta10 .c4,
+.penta10 .c5
+{
+  clear: both;
+  display: block;
+  float: none;
+  width: auto;
+}
+
+.penta10 .more
+{
+  clear: both;
+}/* ------------------------------------------------------------------
+Source File: container_class\gt5_11.css 
+Single above 2 column above 2 stacked
+---------------------------------------------------------------------*/
+
+.penta11 .child
+{
+  float: left;
+  width: 45%;
+}
+
+.penta11 .c1,
+.penta11 .c4,
+.penta11 .c5
+{
+  clear: both;
+  display: block;
+  float: none;
+  width: auto;
+}
+
+.penta11 .more
+{
+  clear: both;
+  float: none;
+}/* ------------------------------------------------------------------
+Source File: container_class\gt5_12.css 
+2 stacked above 2 column above single
+---------------------------------------------------------------------*/
+
+.penta12 .child
+{
+  float: left;
+  width: 45%;
+}
+
+.penta12 .c1,
+.penta12 .c2,
+.penta12 .c5
+{
+  clear: both;
+  display: block;
+  float: none;
+  width: auto;
+}
+
+.penta12 .more
+{
+  clear: both;
+  float: none;
+}/* ------------------------------------------------------------------
+Source File: container_class\gt5_13.css 
+3 stacked above 2 column
+---------------------------------------------------------------------*/
+
+.penta13 .child
+{
+  float: left;
+  width: 45%;
+}
+
+.penta13 .c1,
+.penta13 .c2,
+.penta13 .c3
+{
+  clear: both;
+  display: block;
+  float: none;
+  width: auto;
+}
+
+.penta13 .more
+{
+  clear: both;
+  float: none;
+}/* ------------------------------------------------------------------
+Source File: container_class\gt5_14.css 
+2 column above 2 column above single
+---------------------------------------------------------------------*/
+
+.penta14 .child
+{
+  float: left;
+  width: 45%;
+}
+
+.penta14 .c3 
+{
+  clear: left;
+}
+
+.penta14 .c5
+{
+  clear: both;
+  display: block;
+  float: none;
+  width: auto;
+}
+
+.penta14 .more
+{
+  clear: both;
+  float: none;
+}
+
+.penta14 .b3 
+{
+  display: block;
+}/* ------------------------------------------------------------------
+Source File: container_class\gt5_15.css 
+Single above 2 column above 2 column
+---------------------------------------------------------------------*/
+
+.penta15 .child
+{
+  float: left;
+  width: 45%;
+}
+
+.penta15 .c1
+{
+  clear: both;
+  display: block;
+  float: none;
+  width: auto;
+}
+
+.penta15 .c4 
+{
+  clear: left;
+}
+
+.penta15 .more
+{
+  clear: both;
+  float: none;
+}
+
+.penta15 .b4
+{
+  display: block;
+}/* ------------------------------------------------------------------
+Source File: container_class\gt5_16.css 
+2 column above single above 2 column
+---------------------------------------------------------------------*/
+
+.penta16 .child
+{
+  float: left;
+  width: 45%;
+}
+
+.penta16 .c3
+{
+  clear: both;
+  display: block;
+  float: none;
+  width: auto;
+}
+
+.penta16 .more
+{
+  clear: both;
+  float: none;
+}/* ------------------------------------------------------------------
+Source File: container_class\gt5_17.css 
+3 column above 2 stacked
+---------------------------------------------------------------------*/
+
+.penta17 .child
+{
+  float: left;
+  width: 30%;
+}
+
+.penta17 .c4,
+.penta17 .c5
+{
+  clear: both;
+  display: block;
+  float: none;
+  width: auto;
+}
+
+.penta17 .more
+{
+  clear: both;
+  float: none;
+}/* ------------------------------------------------------------------
+Source File: container_class\gt5_18.css 
+Single above 3 column above single
+---------------------------------------------------------------------*/
+
+.penta18 .child
+{
+  float: left;
+  width: 30%;
+}
+
+.penta18 .c1,
+.penta18 .c5
+{
+  clear: both;
+  display: block;
+  float: none;
+  width: auto;
+}
+
+.penta18 .more
+{
+  clear: both;
+  float: none;
+}/* ------------------------------------------------------------------
+Source File: container_class\gt5_19.css 
+2 stacked above 3 column
+---------------------------------------------------------------------*/
+
+.penta19 .child
+{
+  float: left;
+  width: 30%;
+}
+
+.penta19 .c1,
+.penta19 .c2
+{
+  clear: both;
+  display: block;
+  float: none;
+  width: auto;
+}
+
+.penta19 .more
+{
+  clear: both;
+  float: none;
+}/* ------------------------------------------------------------------
+Source File: container_class\gt5_20.css 
+5 column
+---------------------------------------------------------------------*/
+
+.penta20 .child
+{
+  float: left;
+  width: 17%;
+}
+
+.penta20 .more
+{
+  clear: both;
+  float: none;
+}/* ------------------------------------------------------------------
+Source File: container_class\gt6_01.css 
+3 column
+---------------------------------------------------------------------*/
+
+.hexa1 .child
+{
+  float: left;
+  width: 30%;
+}
+
+.hexa1 .c4 
+{
+  clear: left;
+}
+
+.hexa1 .more
+{
+  clear: left;
+}
+
+.hexa1 .child .more
+{
+  clear: none;
+}
+
+.hexa1 .b4
+{
+  display: block;
+}/* ------------------------------------------------------------------
+Source File: container_class\gt6_02.css 
+2 column above 4 column
+---------------------------------------------------------------------*/
+
+.hexa2 .child
+{
+  float: left;
+  width: 22%;
+}
+
+.hexa2 .c1,
+.hexa2 .c2
+{
+  width: 45%;
+}
+
+.hexa2 .c3,
+.hexa2 .more
+{
+  clear: left;
+}
+
+.hexa2 .child .more
+{
+  clear: none;
+}
+
+.hexa2 .b3
+{
+  display: block;
+}/* ------------------------------------------------------------------
+Source File: container_class\gt6_03.css 
+4 column above 2 column
+---------------------------------------------------------------------*/
+
+.hexa3 .child
+{
+  float: left;
+  width: 22%;
+}
+
+.hexa3 .c5,
+.hexa3 .c6
+{
+  width: 45%;
+}
+
+.hexa3 .c5,
+.hexa3 .more
+{
+  clear: left;
+}
+
+.hexa3 .child .more
+{
+  clear: none;
+}
+
+.hexa3 .b5 
+{
+  display: block;
+}/* ------------------------------------------------------------------
+Source File: container_class\gt6_04.css 
+2 column
+---------------------------------------------------------------------*/
+
+.hexa4 .child
+{
+  float: left;
+  width: 45%;
+}
+
+.hexa4 .c3,
+.hexa4 .c5 
+{
+  clear: left;
+}
+
+.hexa4 .more
+{
+  clear: left;
+}
+
+.hexa4 .child .more
+{
+  clear: none;
+}
+
+.hexa4 .b3,
+.hexa4 .b5
+{
+  display: block;
+}/* ------------------------------------------------------------------
+Source File: container_class\gt6_05.css 
+2 stacked left of 4 stacked
+---------------------------------------------------------------------*/
+
+.hexa5 .child
+{
+  width: 45%;
+}
+
+.hexa5 .c1,
+.hexa5 .c4
+{
+  float: left;
+}
+
+.hexa5 .c2,
+.hexa5 .c3,
+.hexa5 .c5,
+.hexa5 .c6
+{
+  float: right;
+}
+
+.hexa5 .c3 
+{
+    float: none;
+    display: block;
+    clear: both;
+    padding-left: 54%;
+}
+
+.hexa5 .c4,
+.hexa5 .c6,
+.hexa5 .more
+{
+  clear: left;
+}
+
+.hexa5 .c6 
+{
+  clear: right;
+}
+
+.hexa5 .more 
+{
+  clear: both;
+}
+
+.hexa5 .child .more
+{
+  clear: none;
+}/* ------------------------------------------------------------------
+Source File: container_class\gt6_06.css 
+4 stacked left of 2 stacked
+---------------------------------------------------------------------*/
+
+.hexa6 .child
+{
+  width: 45%;
+}
+
+.hexa6 .c1,
+.hexa6 .c4
+{
+  float: right;
+}
+
+.hexa6 .c2,
+.hexa6 .c5,
+.hexa6 .c6
+{
+  float: left;
+}
+
+.hexa6 .c3 
+{
+  margin-right: 53%;
+}
+
+.hexa6 .c3,
+.hexa6 .c6,
+.hexa6 .more
+{
+  clear: both;
+}
+
+.hexa6 .child .more
+{
+  clear: none;
+}/* ------------------------------------------------------------------
+Source File: container_class\gt6_07.css 
+Stacked
+---------------------------------------------------------------------*/
+
+/* no styles *//* ------------------------------------------------------------------
+Source File: container_class\gt6_08.css 
+2 column above 4 stacked
+---------------------------------------------------------------------*/
+
+.hexa8 .child
+{
+  float: left;
+  width: 45%;
+}
+
+.hexa8 .c3,
+.hexa8 .c4,
+.hexa8 .c5,
+.hexa8 .c6
+{
+  clear: both;
+  display: block;
+  float: none;
+  width: auto;
+}
+
+.hexa8 .more
+{
+  clear: both;
+}/* ------------------------------------------------------------------
+Source File: container_class\gt6_09.css 
+Single above 2 column above 3 stacked
+---------------------------------------------------------------------*/
+
+.hexa9 .child
+{
+  float: left;
+  width: 45%;
+}
+
+.hexa9 .c1,
+.hexa9 .c4,
+.hexa9 .c5,
+.hexa9 .c6
+{
+  clear: both;
+  display: block;
+  float: none;
+  width: auto;
+}
+
+.hexa9 .more
+{
+  clear: both;
+}/* ------------------------------------------------------------------
+Source File: container_class\gt6_10.css 
+2 stacked above 2 column above 2 stacked
+---------------------------------------------------------------------*/
+
+.hexa10 .child
+{
+  float: left;
+  width: 45%;
+}
+
+.hexa10 .c1,
+.hexa10 .c2,
+.hexa10 .c5,
+.hexa10 .c6
+{
+  clear: both;
+  display: block;
+  float: none;
+  width: auto;
+}
+
+.hexa10 .more
+{
+  clear: both;
+}/* ------------------------------------------------------------------
+Source File: container_class\gt6_11.css 
+3 stacked above 2 column above single
+---------------------------------------------------------------------*/
+
+.hexa11 .child
+{
+  float: left;
+  width: 45%;
+}
+
+.hexa11 .c1,
+.hexa11 .c2,
+.hexa11 .c3,
+.hexa11 .c6
+{
+  clear: both;
+  display: block;
+  float: none;
+  width: auto;
+}
+
+.hexa11 .more
+{
+  clear: both;
+}/* ------------------------------------------------------------------
+Source File: container_class\gt6_12.css 
+4 stacked above 2 column
+---------------------------------------------------------------------*/
+
+.hexa12 .child
+{
+  float: left;
+  width: 45%;
+}
+
+.hexa12 .c1,
+.hexa12 .c2,
+.hexa12 .c3,
+.hexa12 .c4
+{
+  clear: both;
+  display: block;
+  float: none;
+  width: auto;
+}
+
+.hexa12 .more
+{
+  clear: both;
+}/* ------------------------------------------------------------------
+Source File: container_class\gt6_13.css 
+2 column above 2 column above 2 stacked
+---------------------------------------------------------------------*/
+
+.hexa13 .child
+{
+  float: left;
+  width: 45%;
+}
+
+.hexa13 .c3 
+{
+  clear: left;
+}
+
+.hexa13 .c5,
+.hexa13 .c6
+{
+  clear: both;
+  display: block;
+  float: none;
+  width: auto;
+}
+
+.hexa13 .more
+{
+  clear: both;
+}
+
+.hexa13 .b3 
+{
+  display: block;
+}/* ------------------------------------------------------------------
+Source File: container_class\gt6_14.css 
+2 column above single above 2 column above single
+---------------------------------------------------------------------*/
+
+.hexa14 .child
+{
+  float: left;
+  width: 45%;
+}
+
+.hexa14 .c3,
+.hexa14 .c6
+{
+  clear: both;
+  display: block;
+  float: none;
+  width: auto;
+}
+
+.hexa14 .more
+{
+  clear: both;
+}/* ------------------------------------------------------------------
+Source File: container_class\gt6_15.css 
+2 column above 2 stacked above 2 column
+---------------------------------------------------------------------*/
+
+.hexa15 .child
+{
+  float: left;
+  width: 45%;
+}
+
+.hexa15 .c3,
+.hexa15 .c4
+{
+  clear: both;
+  display: block;
+  float: none;
+  width: auto;
+}
+
+.hexa15 .more
+{
+  clear: both;
+}/* ------------------------------------------------------------------
+Source File: container_class\gt6_16.css 
+Single above 2 column above 2 column above single
+---------------------------------------------------------------------*/
+
+.hexa16 .child
+{
+  float: left;
+  width: 45%;
+}
+
+.hexa16 .c1,
+.hexa16 .c6
+{
+  clear: both;
+  display: block;
+  float: none;
+  width: auto;
+}
+
+.hexa16 .c4 
+{
+  clear: left;
+}
+
+.hexa16 .more
+{
+  clear: both;
+}
+
+.hexa16 .b4
+{
+  display: block;
+}/* ------------------------------------------------------------------
+Source File: container_class\gt6_17.css 
+Single above 2 column above single above 2 column
+---------------------------------------------------------------------*/
+
+.hexa17 .child
+{
+  float: left;
+  width: 45%;
+}
+
+.hexa17 .c1,
+.hexa17 .c4
+{
+  clear: both;
+  display: block;
+  float: none;
+  width: auto;
+}
+
+.hexa17 .more
+{
+  clear: both;
+}/* ------------------------------------------------------------------
+Source File: container_class\gt6_18.css 
+3 column above 3 stacked
+---------------------------------------------------------------------*/
+
+.hexa18 .child
+{
+  float: left;
+  width: 30%;
+}
+
+.hexa18 .c4,
+.hexa18 .c5,
+.hexa18 .c6
+{
+  clear: both;
+  display: block;
+  float: none;
+  width: auto;
+}
+
+.hexa18 .more
+{
+  clear: both;
+}/* ------------------------------------------------------------------
+Source File: container_class\gt6_19.css 
+Single above 3 column above 2 stacked
+---------------------------------------------------------------------*/
+
+.hexa19 .child
+{
+  float: left;
+  width: 30%;
+}
+
+.hexa19 .c1,
+.hexa19 .c5,
+.hexa19 .c6
+{
+  clear: both;
+  display: block;
+  float: none;
+  width: auto;
+}
+
+.hexa19 .more
+{
+  clear: both;
+}/* ------------------------------------------------------------------
+Source File: container_class\gt6_20.css 
+2 stacked above 3 column above single
+---------------------------------------------------------------------*/
+
+.hexa20 .child
+{
+  float: left;
+  width: 30%;
+}
+
+.hexa20 .c1,
+.hexa20 .c2,
+.hexa20 .c6
+{
+  clear: both;
+  display: block;
+  float: none;
+  width: auto;
+}
+
+.hexa20 .more
+{
+  clear: both;
+}/* ------------------------------------------------------------------
+Source File: container_class\gt6_21.css 
+3 stacked above 3 column
+---------------------------------------------------------------------*/
+
+.hexa21 .child
+{
+  float: left;
+  width: 30%;
+}
+
+.hexa21 .c1,
+.hexa21 .c2,
+.hexa21 .c3
+{
+  clear: both;
+  display: block;
+  float: none;
+  width: auto;
+}
+
+.hexa21 .more
+{
+  clear: both;
+}/* ------------------------------------------------------------------
+Source File: container_class\gt6_22.css 
+3 column above 2 column above single
+---------------------------------------------------------------------*/
+
+.hexa22 .child
+{
+  float: left;
+  width: 30%;
+}
+
+.hexa22 .c4 
+{
+  clear: left;
+}
+
+.hexa22 .c4,
+.hexa22 .c5
+{
+  width: 45%;
+}
+
+.hexa22 .c6
+{
+  clear: both;
+  display: block;
+  float: none;
+  width: auto;
+}
+
+.hexa22 .more
+{
+  clear: both;
+}
+
+.hexa22 .b4
+{
+  display: block;
+}/* ------------------------------------------------------------------
+Source File: container_class\gt6_23.css 
+3 column above single above 2 column
+---------------------------------------------------------------------*/
+
+.hexa23 .child
+{
+  float: left;
+  width: 30%;
+}
+
+.hexa23 .c4
+{
+  clear: both;
+  display: block;
+  float: none;
+  width: auto;
+}
+
+.hexa23 .c5,
+.hexa23 .c6
+{
+  width: 45%;
+}
+
+.hexa23 .more
+{
+  clear: both;
+}/* ------------------------------------------------------------------
+Source File: container_class\gt6_24.css 
+2 column above 3 column above single
+---------------------------------------------------------------------*/
+
+.hexa24 .child
+{
+  float: left;
+  width: 30%;
+}
+
+.hexa24 .c1,
+.hexa24 .c2
+{
+  width: 45%;
+}
+
+.hexa24 .c3 
+{
+  clear: left;
+}
+
+.hexa24 .c6
+{
+  clear: both;
+  display: block;
+  float: none;
+  width: auto;
+}
+
+.hexa24 .more
+{
+  clear: both;
+}
+
+.hexa24 .b3 
+{
+  display: block;
+}/* ------------------------------------------------------------------
+Source File: container_class\gt6_25.css 
+Single above 3 column above 2 column
+---------------------------------------------------------------------*/
+
+.hexa25 .c2,
+.hexa25 .c3,
+.hexa25 .c4
+{
+  float: left;
+  width: 30%;
+}
+
+.hexa25 .c5,
+.hexa25 .c6
+{
+  float: left;
+  width: 45%;
+}
+
+.hexa25 .more
+{
+  clear: both;
+}/* ------------------------------------------------------------------
+Source File: container_class\gt6_26.css 
+Single above 2 column above 3 column
+---------------------------------------------------------------------*/
+
+.hexa26 .child
+{
+  float: left;
+  width: 30%;
+}
+
+.hexa26 .c1
+{
+  clear: both;
+  display: block;
+  float: none;
+  width: auto;
+}
+
+.hexa26 .c2,
+.hexa26 .c3
+{
+  width: 45%;
+}
+
+.hexa26 .c4 
+{
+  clear: left;
+}
+
+.hexa26 .more
+{
+  clear: both;
+}
+
+.hexa26 .b4
+{
+  display: block;
+}/* ------------------------------------------------------------------
+Source File: container_class\gt6_27.css 
+2 column above single above 3 column
+---------------------------------------------------------------------*/
+
+.hexa27 .child
+{
+  float: left;
+  width: 30%;
+}
+
+.hexa27 .c1,
+.hexa27 .c2
+{
+  width: 45%;
+}
+
+.hexa27 .c3
+{
+  clear: both;
+  display: block;
+  float: none;
+  width: auto;
+}
+
+.hexa27 .more
+{
+  clear: both;
+}/* ------------------------------------------------------------------
+Source File: container_class\gt6_28.css 
+4 column above 2 stacked
+---------------------------------------------------------------------*/
+
+.hexa28 .child
+{
+  float: left;
+  width: 22%;
+}
+
+.hexa28 .c5,
+.hexa28 .c6
+{
+  clear: both;
+  display: block;
+  float: none;
+  width: auto;
+}
+
+.hexa28 .more
+{
+  clear: both;
+}/* ------------------------------------------------------------------
+Source File: container_class\gt6_29.css 
+Single above 4 column above single
+---------------------------------------------------------------------*/
+
+.hexa29 .child
+{
+  float: left;
+  width: 22%;
+}
+
+.hexa29 .c1,
+.hexa29 .c6
+{
+  clear: both;
+  display: block;
+  float: none;
+  width: auto;
+}
+
+.hexa29 .more
+{
+  clear: both;
+}/* ------------------------------------------------------------------
+Source File: container_class\gt6_30.css 
+2 stacked above 4 column
+---------------------------------------------------------------------*/
+
+.hexa30 .child
+{
+  float: left;
+  width: 22%;
+}
+
+.hexa30 .c1,
+.hexa30 .c2
+{
+  clear: both;
+  display: block;
+  float: none;
+  width: auto;
+}
+
+.hexa30 .more
+{
+  clear: both;
+}/* ------------------------------------------------------------------
+Source File: container_class\gt6_31.css 
+4 stacked left of single left of single
+---------------------------------------------------------------------*/
+
+.hexa31 .child
+{
+  float: left;
+  width: 30%;
+}
+
+.hexa31 .c4,
+.hexa31 .c5,
+.hexa31 .c6
+{
+  clear: both;
+  display: block;
+  float: none;
+}
+
+.hexa31 .more
+{
+  clear: both;
+}
+
+.hexa31 .child .more
+{
+  clear: none;
+}/* ------------------------------------------------------------------
+Source File: container_class\gt6_32.css 
+Single left of 4 stacked left of single
+---------------------------------------------------------------------*/
+
+.hexa32 .child
+{
+  float: left;
+  width: 30%;
+}
+
+.hexa32 .c4 
+{
+  clear: left;
+}
+
+.hexa32 .more
+{
+  clear: both;
+}
+
+.hexa32 .child .more
+{
+  clear: none;
+}
+
+.hexa32 .b4 
+{
+  display: block;
+}/* ------------------------------------------------------------------
+Source File: container_class\gt6_33.css 
+Single left of single left of 4 stacked
+---------------------------------------------------------------------*/
+
+.hexa33 .child
+{
+  float: left;
+  width: 30%;
+}
+
+.hexa33 .c4,
+.hexa33 .c5,
+.hexa33 .c6,
+.hexa33 .more
+{
+  clear: both;
+  display: block;
+  float: none;
+}
+
+.hexa33 .c3,
+.hexa33 .c4,
+.hexa33 .c5,
+.hexa33 .c6
+{
+  float: right;
+}
+
+.hexa33 .child .more
+{
+  clear: none;
+}/* ------------------------------------------------------------------
+Source File: container_class\gt6_34.css 
+6 column
+---------------------------------------------------------------------*/
+
+.hexa34 .child
+{
+  float: left;
+  width: 14%;
+}
+
+.hexa34 .more
+{
+  clear: both;
+  float: none;
+}/* ------------------------------------------------------------------
+Source File: feedlist_layout\gtl_01.css 
+Image left of text
+---------------------------------------------------------------------*/
+.feedlist1
+{
+    margin: 0; 
+    padding: 0;
+}
+
+.feedlist1 dt
+{
+    clear: left;
+    float: left;
+    margin: 0.9em 0 0 0;
+    width: 35%;
+}
+
+.feedlist1 dt a
+{
+    background-position: 1px 2px; 
+    background-repeat: no-repeat; 
+    padding: 3px 0 0 20px; 
+    line-height: 1.4em;
+}
+
+.feedlist1 dd
+{
+    clear: left;
+    margin: 0 0 0 20px;
+    width: 30%;
+}
+
+.feedlist1 dd.links 
+{
+    clear: none;
+    float: left;
+    margin: 0.9em 0 0 20px;
+    padding: 0;
+    width: 348px;
+}
+
+.feedlist1 dt.first,
+.feedlist1 dd.links.first
+{
+    margin-top: 0;
+}
+
+.feedlist1 span a /* also includes add to my for byte optimization */
+{
+    background-position: 0 0; 
+    background-repeat: no-repeat; 
+    float: left;
+    height: 17px;
+    margin-right: 10px;
+    width: 81px;
+}
+
+.region3 .feedlist1 dd, 
+.region2 .feedlist1 dd, 
+.region1 .feedlist1 dd,
+.region4 .feedlist1 dt,
+.region3 .feedlist1 dt,
+.region2 .feedlist1 dt,
+.region1 .feedlist1 dt
+{
+    width: auto;
+}
+
+.region4 .feedlist1 span a,
+.region3 .feedlist1 span a,
+.region2 .feedlist1 span a,
+.region1 .feedlist1 span a 
+{
+    margin: 0 0 10px 0;
+}
+
+.feedlist1 span.alerts a
+{
+    width: 131px;
+}
+
+.feedlist1 span.live a
+{
+    width: 106px;
+}
+
+.feedlist1 span a span
+ {
+    display: none;
+}/* ------------------------------------------------------------------
+Source File: imageabstract_layout\gtl_01.css 
+Image left of Abstract
+---------------------------------------------------------------------*/
+
+.imgabs1,
+.imgabs1 p 
+{
+    margin: 0;
+    padding: 0;
+}
+
+.imgabs1 img
+{
+    float: left;
+    margin: 0 10px 3px 0;
+}/* ------------------------------------------------------------------
+Source File: imageabstract_layout\gtl_02.css 
+Image right of Abstract
+---------------------------------------------------------------------*/
+
+.imgabs2,
+.imgabs2 p
+{
+    margin: 0;
+    padding: 0;
+}
+
+.imgabs2 img
+{
+    float: right;
+    margin: 0 0 3px 10px;
+}/* ------------------------------------------------------------------
+Source File: imageabstract_layout\gtl_03.css 
+Image above Abstract
+---------------------------------------------------------------------*/
+
+.imgabs3, 
+.imgabs3 p
+{
+    margin: 0;
+    padding: 0;
+}
+
+.imgabs3 img
+{
+    margin: 0 0 3px 0;
+}
+
+.imgabs3 span
+{
+    display: block;
+}/* ------------------------------------------------------------------
+Source File: imageabstractlink_layout\gtl_01.css 
+Default
+---------------------------------------------------------------------*/
+
+.imgabslink1 div 
+{
+    float: left;
+    margin: 0 6px 0 0;
+    width: 80px; /* Override to Content Width */
+}
+
+.imgabslink1 img
+{
+    display: block;
+    margin: 0 0 3px 0;
+}
+
+.imgabslink1 p 
+{
+    display: block;
+    margin: 0;
+}/* ------------------------------------------------------------------
+Source File: imageabstractlinklist_layout\gtl_01.css 
+Stacked
+---------------------------------------------------------------------*/
+
+.imgabslinklist1
+{
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+}
+
+.imgabslinklist1 div 
+{
+    float: left;
+    margin: 0 6px 0 0;
+    width: 80px; /* Override to Content Width */
+}
+
+.imgabslinklist1 img
+{
+    display: block;
+    margin: 0 0 3px 0;
+}
+
+.imgabslinklist1 li
+{
+    margin: 0 0 0.9em 0;
+}
+
+.imgabslinklist1 li.last
+{
+    margin: 0;
+}
+
+.imgabslinklist1 p 
+{
+    display: block;
+    margin: 0;
+}/* ------------------------------------------------------------------
+Source File: imageabstractlinklist_layout\gtl_02.css 
+2 column
+---------------------------------------------------------------------*/
+
+.imgabslinklist2
+{
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+}
+
+.imgabslinklist2 div 
+{
+    float: left;
+    margin: 0 6px 0 0;
+    width: 80px; /* Override to Content Width */
+}
+
+.imgabslinklist2 img
+{
+    display: block;
+    margin: 0 0 3px 0;
+}
+
+.imgabslinklist2 li
+{
+    display: block;
+    float: left;
+    margin: 0 3% 0.9em 0;
+    width: 47%;
+}
+
+.imgabslinklist2 p 
+{
+    display: block;
+    margin: 0;
+}/* ------------------------------------------------------------------
+Source File: imageabstractlinklist_layout\gtl_03.css 
+3 column
+---------------------------------------------------------------------*/
+
+.imgabslinklist3
+{
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+}
+
+.imgabslinklist3 div 
+{
+    float: left;
+    margin: 0 6px 0 0;
+    width: 80px; /* Override to Content Width */
+}
+
+.imgabslinklist3 img
+{
+    display: block;
+    margin: 0 0 3px 0;
+}
+
+.imgabslinklist3 li
+{
+    display: block;
+    float: left;
+    margin: 0 3% 0.9em 0;
+    width: 29%;
+}
+
+.imgabslinklist3 p 
+{
+    display: block;
+    margin: 0;
+}/* ------------------------------------------------------------------
+Source File: imageabstractlinklist_layout\gtl_04.css 
+4 column
+---------------------------------------------------------------------*/
+
+.imgabslinklist4
+{
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+}
+
+.imgabslinklist4 div 
+{
+    float: left;
+    margin: 0 6px 0 0;
+    width: 80px; /* Override to Content Width */
+}
+
+.imgabslinklist4 img
+{
+    display: block;
+    margin: 0 0 3px 0;
+}
+
+.imgabslinklist4 li
+{
+    display: block;
+    float: left;
+    margin: 0 3% 0.9em 0;
+    width: 21%;
+}
+
+.imgabslinklist4 p 
+{
+    display: block;
+    margin: 0;
+}/* ------------------------------------------------------------------
+Source File: imageabstractlist_layout\gtl_01.css 
+Stacked, image left of abstract
+---------------------------------------------------------------------*/
+
+.imgabslist1
+{
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+}
+
+.imgabslist1 img
+{
+    float: left;
+    margin: 0 6px 3px 0;
+}
+
+.imgabslist1 li
+{
+    margin: 0 0 0.9em 0;
+}
+
+.imgabslist1 li.last
+{
+    margin: 0;
+}
+
+.imgabslist1 p 
+{
+    margin: 0;
+    padding: 0;
+}/* ------------------------------------------------------------------
+Source File: imageabstractlist_layout\gtl_02.css 
+Stacked, image right of abstract
+---------------------------------------------------------------------*/
+
+.imgabslist2 
+{
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+}
+
+.imgabslist2 img
+{
+    float: right;
+    margin: 0 0 3px 6px;
+}
+
+.imgabslist2 li
+{
+    margin: 0 0 0.9em 0;
+}
+
+.imgabslist2 li.last
+{
+    margin: 0;
+}
+
+.imgabslist2 p
+{
+    margin: 0;
+    padding: 0;
+}/* ------------------------------------------------------------------
+Source File: imageabstractlist_layout\gtl_03.css 
+Stacked, image above abstract
+---------------------------------------------------------------------*/
+
+.imgabslist3 
+{
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+}
+
+.imgabslist3 img
+{
+    margin: 0 0 3px 0;
+}
+
+.imgabslist3 li
+{
+    margin: 0 0 0.9em 0;
+}
+
+.imgabslist3 li.last
+{
+    margin: 0;
+}
+
+.imgabslist3 p
+{
+    margin: 0;
+    padding: 0;
+}
+
+.imgabslist3 span
+{
+    display: block;
+}/* ------------------------------------------------------------------
+Source File: imageabstractlist_layout\gtl_04.css
+2 column, Image left of abstract
+---------------------------------------------------------------------*/
+
+.imgabslist4
+{
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+}
+
+.imgabslist4 img
+{
+    float: left;
+    margin: 0 6px 3px 0;
+}
+
+.imgabslist4 li
+{
+    display: block;
+    float: left;
+    margin: 0 1% 0.9em 0;
+    width: 45%;
+}
+
+.imgabslist4 p
+{
+    margin: 0;
+    padding: 0;
+}/* ------------------------------------------------------------------
+Source File: imageabstractlist_layout\gtl_05.css 
+2 column, Image right of abstract
+---------------------------------------------------------------------*/
+
+.imgabslist5
+{
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+}
+
+.imgabslist5 img
+{
+    float: right;
+    margin: 0 0 3px 6px;
+}
+
+.imgabslist5 li
+{
+    display: block;
+    float: left;
+    margin: 0 1% 0.9em 0;
+    width: 45%;
+}
+
+.imgabslist5 p
+{
+    margin: 0;
+    padding: 0;
+}/* ------------------------------------------------------------------
+Source File: imageabstractlist_layout\gtl_06.css
+2 column, Image above abstract
+---------------------------------------------------------------------*/
+
+.imgabslist6 
+{
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+}
+
+.imgabslist6 img
+{
+    margin: 0 0 3px 0;
+}
+
+.imgabslist6 li
+{
+    display: block;
+    float: left;
+    margin: 0 1% 0.9em 0;
+    width: 45%;
+}
+
+.imgabslist6 p
+{
+    margin: 0;
+    padding: 0;
+}/* ------------------------------------------------------------------
+Source File: imageabstractlist_layout\gtl_07.css 
+3 column, Image left of abstract
+---------------------------------------------------------------------*/
+
+.imgabslist7 
+{
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+}
+
+.imgabslist7 img
+{
+    float: left;
+    margin: 0 6px 3px 0;
+}
+
+.imgabslist7 li
+{
+    display: block;
+    float: left;
+    margin: 0 1% 0.9em 0;
+    width: 29%;
+}
+
+.imgabslist7 p
+{
+    margin: 0;
+    padding: 0;
+}/* ------------------------------------------------------------------
+Source File: imageabstractlist_layout\gtl_08.css 
+3 column, Image right of abstract
+---------------------------------------------------------------------*/
+
+.imgabslist8 
+{
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+}
+
+.imgabslist8 img
+{
+    float: right;
+    margin: 0 0 3px 6px;
+}
+
+.imgabslist8 li
+{
+    display: block;
+    float: left;
+    margin: 0 1% 0.9em 0;
+    width: 29%; 
+}
+
+.imgabslist8 p
+{
+    margin: 0;
+    padding: 0;
+}/* ------------------------------------------------------------------
+Source File: imageabstractlist_layout\gtl_09.css 
+3 column, Image above abstract
+---------------------------------------------------------------------*/
+
+.imgabslist9 
+{
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+}
+
+.imgabslist9 img
+{
+    margin: 0 0 3px 0;
+}
+
+.imgabslist9 li
+{
+    display: block;
+    float: left;
+    margin: 0 1% 0.9em 0;
+    width: 29%; 
+}
+
+.imgabslist9 p
+{
+    margin: 0;
+    padding: 0;
+}/* ------------------------------------------------------------------
+Source File: imageabstractlist_layout\gtl_10.css 
+4 column, Image left of abstract
+---------------------------------------------------------------------*/
+
+.imgabslist10 
+{
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+}
+
+.imgabslist10 img
+{
+    float: left;
+    margin: 0 6px 3px 0;
+}
+
+.imgabslist10 li
+{
+    display: block;
+    float: left;
+    margin: 0 1% 0.9em 0;
+    width: 21%; 
+}
+
+.imgabslist10 p
+{
+    margin: 0;
+    padding: 0;
+}/* ------------------------------------------------------------------
+Source File: imageabstractlist_layout\gtl_11.css
+4 column, Image right of abstract 
+---------------------------------------------------------------------*/
+
+.imgabslist11 
+{
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+}
+
+.imgabslist11 img
+{
+    float: right;
+    margin: 0 0 3px 6px;
+}
+
+.imgabslist11 li
+{
+    display: block;
+    float: left;
+    margin: 0 1% 0.9em 0;
+    width: 21%; 
+}
+
+.imgabslist11 p
+{
+    margin: 0;
+    padding: 0;
+}/* ------------------------------------------------------------------
+Source File: imageabstractlist_layout\gtl_12.css 
+4 column, Image above abstract
+---------------------------------------------------------------------*/
+
+.imgabslist12 
+{
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+}
+
+.imgabslist12 img
+{
+    margin: 0 0 3px 0;
+}
+
+.imgabslist12 li
+{
+    display: block;
+    float: left;
+    margin: 0 1% 0.9em 0;
+    width: 21%; 
+}
+
+.imgabslist12 p
+{
+    margin: 0;
+    padding: 0;
+}/* ------------------------------------------------------------------
+Source File: imagelink_layout\gtl_01.css 
+Image left of link
+---------------------------------------------------------------------*/
+.imglink1
+{
+    display: block;
+}
+
+.imglink1 img
+{
+    display: block;
+    float: left;
+    margin: 0 6px 3px 0;
+}
+
+.imglink1 span.media
+{
+    float: left;
+}
+/* ------------------------------------------------------------------
+Source File: imagelink_layout\gtl_02.css 
+Image right of link
+---------------------------------------------------------------------*/
+.imglink2,
+.imglink2 a,
+.imglink2 img
+{
+    display: block;
+}
+
+.imglink2 img
+{
+    float: right;
+    margin: 0 0 3px 6px;
+}/* ------------------------------------------------------------------
+Source File: imagelink_layout\gtl_03.css
+Image above link 
+---------------------------------------------------------------------*/
+
+.imglink3 a,
+.imglink3 img
+{
+    display: block;
+}
+
+.imglink3 img
+{
+    margin: 0 0 3px 0;
+}/* ------------------------------------------------------------------
+Source File: imagelinkabstract_layout\gtl_01.css 
+Image left of text
+---------------------------------------------------------------------*/
+
+.imglinkabs1 a img 
+{
+    border: solid 1px;
+}
+
+.imglinkabs1 img
+{
+    float: left;
+    margin: 0 10px 3px 0;
+}
+
+.imglinkabs1 .media
+{
+    display: inline;
+    line-height: 1.5em;
+}
+
+.imglinkabs1 p
+{
+    margin: 0.2em 0 0 0;
+}/* ------------------------------------------------------------------
+Source File: imagelinkabstract_layout\gtl_02.css 
+Image right of text
+---------------------------------------------------------------------*/
+
+.imglinkabs2 a img 
+{
+    border: solid 1px;
+}
+
+.imglinkabs2 img
+{
+    float: right;
+    margin: 0 0 3px 10px;
+}
+
+.imglinkabs2 .media
+{
+    line-height: 1.2em;
+}
+
+.imglinkabs2 p
+{
+    margin: 0.2em 0 0 0;
+}/* ------------------------------------------------------------------
+Source File: imagelinkabstract_layout\gtl_03.css 
+Image left of text, link bordered
+---------------------------------------------------------------------*/
+
+.imglinkabs3 a img 
+{
+    border: solid 1px;
+}
+
+.imglinkabs3 img
+{
+    float: left;
+    margin: 0 10px 3px 0;
+}
+
+.imglinkabs3 .media
+{
+    display: inline;
+    line-height: 1.5em;
+}
+
+.imglinkabs3 p
+{
+    border-top: solid 1px;
+    margin: 0.2em 0 0 0;
+    padding: 0.3em 0 0 0;
+}/* ------------------------------------------------------------------
+Source File: imagelinkabstract_layout\gtl_04.css 
+Image right of text, link bordered
+---------------------------------------------------------------------*/
+
+.imglinkabs4 a img 
+{
+    border: solid 1px;
+}
+
+.imglinkabs4 img
+{
+    float: right;
+    margin: 0 0 3px 10px;
+}
+
+.imglinkabs4 .media
+{
+    line-height: 1.2em;
+}
+
+.imglinkabs4 p
+{
+    border-top: solid 1px;
+    margin: 0.2em 0 0 0;
+    padding: 0.3em 0 0 0;
+}/* ------------------------------------------------------------------
+Source File: imagelinkabstract_layout\gtl_05.css 
+Image above text
+---------------------------------------------------------------------*/
+
+.imglinkabs5 a img 
+{
+    border: solid 1px;
+}
+
+.imglinkabs5 a,
+.imglinkabs5 img
+{
+    display: block;
+    margin: 0 0 3px 0;
+}
+
+.imglinkabs5 .media
+{
+    line-height: 1.2em;
+}
+
+.imglinkabs5 p
+{
+    margin: 0;
+}/* ------------------------------------------------------------------
+Source File: imagelinkabstract_layout\gtl_06.css 
+Image above text, link bordered
+---------------------------------------------------------------------*/
+
+.imglinkabs6 a img 
+{
+    border: solid 1px;
+}
+
+.imglinkabs6 a,
+.imglinkabs6 img
+{
+    display: block;
+    margin: 0 0 3px 0;
+}
+
+.imglinkabs6 .media
+{
+    line-height: 1.2em;
+}
+
+.imglinkabs6 p 
+{
+    border-top: solid 1px;
+    margin: 0;
+    padding: 0.3em 0 0 0;
+}/* ------------------------------------------------------------------
+Source File: imagelinkabstractlist_layout\gtl_01.css 
+Stacked, image left of text
+---------------------------------------------------------------------*/
+
+.imglinkabslist1 
+{
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+}
+
+.imglinkabslist1 a img 
+{
+    border: solid 1px;
+}
+
+.imglinkabslist1 img
+{
+    float: left;
+    margin: 0 6px 3px 0;
+}
+
+.imglinkabslist1 li
+{
+    margin: 0 0 0.9em 0;
+}
+
+.imglinkabslist1 li.last
+{
+    margin: 0;
+}
+
+.imglinkabslist1 .media
+{
+    display: inline;
+    line-height: 1.5em;
+}
+
+.imglinkabslist1 p
+{
+    margin: 0.2em 0 0 0;
+}/* ------------------------------------------------------------------
+Source File: imagelinkabstractlist_layout\gtl_02.css
+Stacked, image right of text
+---------------------------------------------------------------------*/
+
+.imglinkabslist2
+{
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+}
+
+.imglinkabslist2 a img 
+{
+    border: solid 1px;
+}
+
+.imglinkabslist2 img
+{
+    float: right;
+    margin: 0 0 3px 6px;
+}
+
+.imglinkabslist2 li
+{
+    margin: 0 0 0.9em 0;
+}
+
+.imglinkabslist2 li.last
+{
+    margin: 0;
+}
+
+.imglinkabslist2 .media
+{
+    line-height: 1.2em;
+}
+
+.imglinkabslist2 p
+{
+    margin: 0.2em 0 0 0;
+}/* ------------------------------------------------------------------
+Source File: imagelinkabstractlist_layout\gtl_03.css 
+Stacked, image left of text, link bordered
+---------------------------------------------------------------------*/
+
+.imglinkabslist3
+{
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+}
+
+.imglinkabslist3 a img 
+{
+    border: solid 1px;
+}
+
+.imglinkabslist3 img
+{
+    float: left;
+    margin: 0 6px 3px 0;
+}
+
+.imglinkabslist3 li
+{
+    margin: 0 0 0.9em 0;
+}
+
+.imglinkabslist3 li.last
+{
+    margin: 0;
+}
+
+.imglinkabslist3 .media
+{
+    display: inline;
+    line-height: 1.5em;
+}
+
+.imglinkabslist3 p
+{
+    border-top: solid 1px;
+    margin: 0.2em 0 0 0;
+    padding: 0.3em 0 0 0;
+}/* ------------------------------------------------------------------
+Source File: imagelinkabstractlist_layout\gtl_04.css 
+Stacked, image right of text, link bordered
+---------------------------------------------------------------------*/
+
+.imglinkabslist4
+{
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+}
+
+.imglinkabslist4 a img 
+{
+    border: solid 1px;
+}
+
+.imglinkabslist4 img
+{
+    float: right;
+    margin: 0 0 3px 6px;
+}
+
+.imglinkabslist4 li
+{
+    margin: 0 0 0.9em 0;
+}
+
+.imglinkabslist4 li.last
+{
+    margin: 0;
+}
+
+.imglinkabslist4 .media
+{
+    line-height: 1.2em;
+}
+
+.imglinkabslist4 p
+{
+    border-top: solid 1px;
+    margin: 0.2em 0 0 0;
+    padding: 0.3em 0 0 0;
+}/* ------------------------------------------------------------------
+Source File: imagelinkabstractlist_layout\gtl_05.css 
+Stacked, image above text
+---------------------------------------------------------------------*/
+
+.imglinkabslist5 
+{
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+}
+
+.imglinkabslist5 a img 
+{
+    border: solid 1px;
+}
+
+.imglinkabslist5 a,
+.imglinkabslist5 img
+{
+    display: block;
+    margin: 0 0 3px 0;
+}
+
+.imglinkabslist5 li
+{
+    margin: 0 0 0.9em 0;
+}
+
+.imglinkabslist5 li.last
+{
+    margin: 0;
+}
+
+.imglinkabslist5 .media
+{
+    line-height: 1.2em; 
+}
+
+.imglinkabslist5 p
+{
+    margin: 0;
+}/* ------------------------------------------------------------------
+Source File: imagelinkabstractlist_layout\gtl_06.css 
+Stacked, image above text, link bordered
+---------------------------------------------------------------------*/
+
+.imglinkabslist6 
+{
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+}
+
+.imglinkabslist6 a img 
+{
+    border: solid 1px;
+}
+
+.imglinkabslist6 a,
+.imglinkabslist6 img
+{
+    display: block;
+    margin: 0 0 3px 0;
+}
+
+.imglinkabslist6 li
+{
+    margin: 0 0 0.9em 0;
+}
+
+.imglinkabslist6 li.last
+{
+    margin: 0;
+}
+
+.imglinkabslist6 .media
+{
+    line-height: 1.2em;
+}
+
+.imglinkabslist6 p
+{
+    border-top: solid 1px;
+    margin: 0;
+    padding: 0.3em 0 0 0;
+}/* ------------------------------------------------------------------
+Source File: imagelinkabstractlist_layout\gtl_07.css 
+2 column, image left of text
+---------------------------------------------------------------------*/
+
+.imglinkabslist7
+{
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+}
+
+.imglinkabslist7 a img 
+{
+    border: solid 1px;
+}
+
+.imglinkabslist7 img
+{
+    float: left;
+    margin: 0 6px 3px 0;
+}
+
+.imglinkabslist7 li
+{
+    display: block;
+    float: left;
+    margin: 0 3% 0.9em 0;
+    width: 47%;
+}
+
+.imglinkabslist7 .media
+{
+    display: inline;
+    line-height: 1.5em;
+}
+
+.imglinkabslist7 p
+{
+    margin: 0.2em 0 0 0;
+}/* ------------------------------------------------------------------
+Source File: imagelinkabstractlist_layout\gtl_08.css
+2 column, image right of text
+---------------------------------------------------------------------*/
+
+.imglinkabslist8
+{
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+}
+
+.imglinkabslist8 a img 
+{
+    border: solid 1px;
+}
+
+.imglinkabslist8 img
+{
+    float: right;
+    margin: 0 0 3px 6px;
+}
+
+.imglinkabslist8 li
+{
+    display: block;
+    float: left;
+    margin: 0 3% 0.9em 0;
+    width: 47%;
+}
+
+.imglinkabslist8 .media
+{
+    line-height: 1.2em;
+}
+
+.imglinkabslist8 p
+{
+    margin: 0.2em 0 0 0;
+}/* ------------------------------------------------------------------
+Source File: imagelinkabstractlist_layout\gtl_09.css 
+2 column, image right of text, link bordered
+---------------------------------------------------------------------*/
+
+.imglinkabslist9 
+{
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+}
+
+.imglinkabslist9 a img 
+{
+    border: solid 1px;
+}
+
+.imglinkabslist9 img
+{
+    float: left;
+    margin: 0 6px 3px 0;
+}
+
+.imglinkabslist9 li
+{
+    display: block;
+    float: left;
+    margin: 0 3% 0.9em 0;
+    width: 47%;
+}
+
+.imglinkabslist9 .media
+{
+    display: inline;
+    line-height: 1.5em;
+}
+
+.imglinkabslist9 p
+{
+    border-top: solid 1px;
+    margin: 0.2em 0 0 0;
+    padding: 0.3em 0 0 0;
+}/* ------------------------------------------------------------------
+Source File: imagelinkabstractlist_layout\gtl_10.css 
+2 column, image right of text, link bordered
+---------------------------------------------------------------------*/
+
+.imglinkabslist10
+{
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+}
+
+.imglinkabslist10 a img 
+{
+    border: solid 1px;
+}
+
+.imglinkabslist10 img
+{
+    float: right;
+    margin: 0 0 3px 6px;
+}
+
+.imglinkabslist10 li
+{
+    display: block;
+    float: left;
+    margin: 0 3% 0.9em 0;
+    width: 47%;
+}
+
+.imglinkabslist10 .media
+{
+    line-height: 1.2em;
+}
+
+.imglinkabslist10 p
+{
+    border-top: solid 1px;
+    margin: 0.2em 0 0 0;
+    padding: 0.3em 0 0 0;
+}/* ------------------------------------------------------------------
+Source File: imagelinkabstractlist_layout\gtl_11.css 
+2 column, image above text
+---------------------------------------------------------------------*/
+
+.imglinkabslist11
+{
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+}
+
+.imglinkabslist11 a img 
+{
+    border: solid 1px;
+}
+
+.imglinkabslist11 a,
+.imglinkabslist11 img
+{
+    display: block;
+    margin: 0 0 3px 0;
+}
+
+.imglinkabslist11 li
+{
+    display: block;
+    float: left;
+    margin: 0 3% 0.9em 0;
+    width: 47%;
+}
+
+.imglinkabslist11 .media
+{
+    line-height: 1.2em;
+}
+
+.imglinkabslist11 p
+{
+    margin: 0;
+}/* ------------------------------------------------------------------
+Source File: imagelinkabstractlist_layout\gtl_12.css 
+2 column, image above text, link bordered
+---------------------------------------------------------------------*/
+
+.imglinkabslist12
+{
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+}
+
+.imglinkabslist12 a img 
+{
+    border: solid 1px;
+}
+
+.imglinkabslist12 a,
+.imglinkabslist12 img
+{
+    display: block;
+    margin: 0 0 3px 0;
+}
+
+.imglinkabslist12 li
+{
+    display: block;
+    float: left;
+    margin: 0 3% 0.9em 0;
+    width: 47%;
+}
+
+.imglinkabslist12 .media
+{
+    line-height: 1.2em;
+}
+
+.imglinkabslist12 p 
+{
+    border-top: solid 1px;
+    margin: 0;
+    padding: 0.3em 0 0 0;
+}/* ------------------------------------------------------------------
+Source File: imagelinkabstractlist_layout\gtl_13.css 
+3 column, image left of text
+---------------------------------------------------------------------*/
+
+.imglinkabslist13
+{
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+}
+
+.imglinkabslist13 a img 
+{
+    border: solid 1px;
+}
+
+.imglinkabslist13 img
+{
+    float: left;
+    margin: 0 6px 3px 0;
+}
+
+.imglinkabslist13 li
+{
+    display: block;
+    float: left;
+    margin: 0 3% 0.9em 0;
+    min-width: 90px; /* Override to Content Width */
+    width: 28%;
+}
+
+.imglinkabslist13 .media
+{
+    display: inline;
+    line-height: 1.5em;
+}
+
+.imglinkabslist13 p
+{
+    margin: 0.2em 0 0 0;
+}/* ------------------------------------------------------------------
+Source File: imagelinkabstractlist_layout\gtl_14.css
+3 column, image right of text
+---------------------------------------------------------------------*/
+
+.imglinkabslist14
+{
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+}
+
+.imglinkabslist14 a img 
+{
+    border: solid 1px;
+}
+
+.imglinkabslist14 img
+{
+    float: right;
+    margin: 0 0 3px 6px;
+}
+
+.imglinkabslist14 li
+{
+    display: block;
+    float: left;
+    margin: 0 3% 0.9em 0;
+    min-width: 90px; /* Override to Content Width */
+    width: 28%;
+}
+
+.imglinkabslist14 .media
+{
+    line-height: 1.2em;
+}
+
+.imglinkabslist14 p
+{
+    margin: 0.2em 0 0 0;
+}/* ------------------------------------------------------------------
+Source File: imagelinkabstractlist_layout\gtl_15.css 
+3 column, image right of text, link bordered
+---------------------------------------------------------------------*/
+
+.imglinkabslist15
+{
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+}
+
+.imglinkabslist15 a img 
+{
+    border: solid 1px;
+}
+
+.imglinkabslist15 img
+{
+    float: left;
+    margin: 0 6px 3px 0;
+}
+
+.imglinkabslist15 li
+{
+    display: block;
+    float: left;
+    margin: 0 3% 0.9em 0;
+    min-width: 90px; /* Override to Content Width */
+    width: 28%;
+}
+
+.imglinkabslist15 .media
+{
+    display: inline;
+    line-height: 1.5em;
+}
+
+.imglinkabslist15 p
+{
+    border-top: solid 1px;
+    margin: 0.2em 0 0 0;
+    padding: 0.3em 0 0 0;
+}/* ------------------------------------------------------------------
+Source File: imagelinkabstractlist_layout\gtl_16.css 
+3 column, image right of text, link bordered
+---------------------------------------------------------------------*/
+
+.imglinkabslist16
+{
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+}
+
+.imglinkabslist16 a img 
+{
+    border: solid 1px;
+}
+
+.imglinkabslist16 img
+{
+    float: right;
+    margin: 0 0 3px 6px;
+}
+
+.imglinkabslist16 li
+{
+    display: block;
+    float: left;
+    margin: 0 3% 0.9em 0;
+    min-width: 90px; /* Override to Content Width */
+    width: 28%;
+}
+
+.imglinkabslist16 .media
+{
+    line-height: 1.2em;
+}
+
+.imglinkabslist16 p
+{
+    border-top: solid 1px;
+    margin: 0.2em 0 0 0;
+    padding: 0.3em 0 0 0;
+}/* ------------------------------------------------------------------
+Source File: imagelinkabstractlist_layout\gtl_17.css 
+3 column, image above text
+---------------------------------------------------------------------*/
+
+.imglinkabslist17
+{
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+}
+
+.imglinkabslist17 a img 
+{
+    border: solid 1px;
+}
+
+.imglinkabslist17 a,
+.imglinkabslist17 img
+{
+    display: block;
+    margin: 0 0 3px 0;
+}
+
+.imglinkabslist17 li
+{
+    display: block;
+    float: left;
+    margin: 0 3% 0.9em 0;
+    min-width: 90px; /* Override to Content Width */
+    width: 28%;
+}
+
+.imglinkabslist17 .media
+{
+    line-height: 1.2em;
+}
+
+.imglinkabslist17 p
+{
+    margin: 0;
+}/* ------------------------------------------------------------------
+Source File: imagelinkabstractlist_layout\gtl_18.css 
+3 column, image above text, link bordered
+---------------------------------------------------------------------*/
+
+.imglinkabslist18
+{
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+}
+
+.imglinkabslist18 a img 
+{
+    border: solid 1px;
+}
+
+.imglinkabslist18 a,
+.imglinkabslist18 img
+{
+    display: block;
+    margin: 0 0 3px 0;
+}
+
+.imglinkabslist18 li
+{
+    display: block;
+    float: left;
+    margin: 0 3% 0.9em 0;
+    min-width: 90px; /* Override to Content Width */
+    width: 28%;
+}
+
+.imglinkabslist18 .media
+{
+    line-height: 1.2em;
+}
+
+.imglinkabslist18 p 
+{
+    border-top: solid 1px;
+    margin: 0;
+    padding: 0.3em 0 0 0;
+}/* ------------------------------------------------------------------
+Source File: imagelinkabstractlist_layout\gtl_19.css 
+4 column, image left of text
+---------------------------------------------------------------------*/
+
+.imglinkabslist19
+{
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+}
+
+.imglinkabslist19 a img 
+{
+    border: solid 1px;
+}
+
+.imglinkabslist19 img
+{
+    float: left;
+    margin: 0 6px 3px 0;
+}
+
+.imglinkabslist19 li
+{
+    display: block;
+    float: left;
+    margin: 0 3% 0.9em 0;
+    min-width: 90px; /* Override to Content Width */
+    width: 21%;
+}
+
+.imglinkabslist19 .media
+{
+    display: inline;
+    line-height: 1.5em;
+}
+
+.imglinkabslist19 p
+{
+    margin: 0.2em 0 0 0;
+}/* ------------------------------------------------------------------
+Source File: imagelinkabstractlist_layout\gtl_20.css
+4 column, image right of text
+---------------------------------------------------------------------*/
+
+.imglinkabslist20
+{
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+}
+
+.imglinkabslist20 a img 
+{
+    border: solid 1px;
+}
+
+.imglinkabslist20 img
+{
+    float: right;
+    margin: 0 0 3px 6px;
+}
+
+.imglinkabslist20 li
+{
+    display: block;
+    float: left;
+    margin: 0 3% 0.9em 0;
+    min-width: 90px; /* Override to Content Width */
+    width: 21%;
+}
+
+.imglinkabslist20 .media
+{
+    line-height: 1.2em;
+}
+
+.imglinkabslist20 p
+{
+    margin: 0.2em 0 0 0;
+}/* ------------------------------------------------------------------
+Source File: imagelinkabstractlist_layout\gtl_21.css 
+4 column, image right of text, link bordered
+---------------------------------------------------------------------*/
+
+.imglinkabslist21
+{
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+}
+
+.imglinkabslist21 a img 
+{
+    border: solid 1px;
+}
+
+.imglinkabslist21 img
+{
+    float: left;
+    margin: 0 6px 3px 0;
+}
+
+.imglinkabslist21 li
+{
+    display: block;
+    float: left;
+    margin: 0 3% 0.9em 0;
+    min-width: 90px; /* Override to Content Width */
+    width: 21%;
+}
+
+.imglinkabslist21 .media
+{
+    display: inline;
+    line-height: 1.5em;
+}
+
+.imglinkabslist21 p
+{
+    border-top: solid 1px;
+    margin: 0.2em 0 0 0;
+    padding: 0.3em 0 0 0;
+}/* ------------------------------------------------------------------
+Source File: imagelinkabstractlist_layout\gtl_22.css 
+4 column, image right of text, link bordered
+---------------------------------------------------------------------*/
+
+.imglinkabslist22
+{
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+}
+
+.imglinkabslist22 a img 
+{
+    border: solid 1px;
+}
+
+.imglinkabslist22 img
+{
+    float: right;
+    margin: 0 0 3px 6px;
+}
+
+.imglinkabslist22 li
+{
+    display: block;
+    float: left;
+    margin: 0 3% 0.9em 0;
+    min-width: 90px; /* Override to Content Width */
+    width: 21%;
+}
+
+.imglinkabslist22 .media
+{
+    line-height: 1.2em;
+}
+
+.imglinkabslist22 p
+{
+    border-top: solid 1px;
+    margin: 0.2em 0 0 0;
+    padding: 0.3em 0 0 0;
+}/* ------------------------------------------------------------------
+Source File: imagelinkabstractlist_layout\gtl_23.css 
+4 column, image above text
+---------------------------------------------------------------------*/
+
+.imglinkabslist23
+{
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+}
+
+.imglinkabslist23 a img 
+{
+    border: solid 1px;
+}
+
+.imglinkabslist23 a,
+.imglinkabslist23 img
+{
+    display: block;
+    margin: 0 0 3px 0;
+}
+
+.imglinkabslist23 li
+{
+    display: block;
+    float: left;
+    margin: 0 3% 0.9em 0;
+    min-width: 90px; /* Override to Content Width */
+    width: 21%;
+}
+
+.imglinkabslist23 .media
+{
+    line-height: 1.2em;
+}
+
+.imglinkabslist23 p
+{
+    margin: 0;
+}/* ------------------------------------------------------------------
+Source File: imagelinkabstractlist_layout\gtl_24.css 
+4 column, image above text, link bordered
+---------------------------------------------------------------------*/
+
+.imglinkabslist24
+{
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+}
+
+.imglinkabslist24 a img 
+{
+    border: solid 1px;
+}
+
+.imglinkabslist24 a,
+.imglinkabslist24 img
+{
+    display: block;
+    margin: 0 0 3px 0;
+}
+
+.imglinkabslist24 li
+{
+    display: block;
+    float: left;
+    margin: 0 3% 0.9em 0;
+    width: 21%;
+}
+
+.imglinkabslist24 .media
+{
+    line-height: 1.2em;
+}
+
+.imglinkabslist24 p 
+{
+    border-top: solid 1px;
+    margin: 0;
+    padding: 0.3em 0 0 0;
+}/* ------------------------------------------------------------------
+Source File: imagelinklist_layout\gtl_01.css 
+Image left of link
+---------------------------------------------------------------------*/
+
+.imglinklist1
+{
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+}
+
+.imglinklist1 a 
+{
+    display: block;
+    /*width: 60%; Override to Content Width */
+}
+
+.imglinklist1 img
+{
+    display: block;
+    float: left;
+    margin: 0 6px 3px 0;
+}
+
+.imglinklist1 li
+{
+    margin: 0 0 0.9em 0;
+}
+
+.imglinklist1 li.last
+{
+    margin: 0;
+}
+
+.imglinklist1 span.media
+{
+    display: block;
+    float: left;
+}
+/* ------------------------------------------------------------------
+Source File: imagelinklist_layout\gtl_02.css 
+Image right of link
+---------------------------------------------------------------------*/
+
+.imglinklist2 
+{
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+}
+
+.imglinklist2 a
+{
+    display: block;
+}
+
+.imglinklist2 img
+{
+    display: block;
+    float: right;
+    margin: 0 0 3px 6px;
+}
+
+.imglinklist2 li
+{
+    margin: 0 0 0.9em 0;
+}
+
+.imglinklist2 li.last
+{
+    margin: 0;
+}/* ------------------------------------------------------------------
+Source File: imagelinklist_layout\gtl_03.css 
+Image above link
+---------------------------------------------------------------------*/
+
+.imglinklist3
+{
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+}
+
+.imglinklist3 a,
+.imglinklist3 img
+{
+    display: block;
+}
+
+.imglinklist3 img
+{
+    margin: 0 0 3px 0;
+}
+
+.imglinklist3 li
+{
+    margin: 0 0 0.9em 0;
+}
+
+.imglinklist3 li.last
+{
+    margin: 0;
+}/* ------------------------------------------------------------------
+Source File: imagelinklist_layout\gtl_04.css 
+2 column, image left of link
+---------------------------------------------------------------------*/
+
+.imglinklist4
+{
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+}
+
+.imglinklist4 a
+{
+    display: block;
+}
+
+.imglinklist4 img
+{
+    margin: 0 6px 3px 0;
+}
+
+.imglinklist4 img,
+.imglinklist4 span.media
+{
+    float: left;
+}
+
+.imglinklist4 li
+{
+    display: block;
+    float: left;
+    margin: 0 3% 0.9em 0;
+    width: 47%;
+}/* ------------------------------------------------------------------
+Source File: imagelinklist_layout\gtl_05.css 
+3 column, image left of link
+---------------------------------------------------------------------*/
+
+.imglinklist5
+{
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+}
+
+.imglinklist5 a
+{
+    display: block;
+}
+
+.imglinklist5 img
+{
+    margin: 0 6px 3px 0;
+}
+
+.imglinklist5 img,
+.imglinklist5 span.media
+{
+    float: left;
+}
+
+.imglinklist5 li
+{
+    display: block;
+    float: left;
+    margin: 0 3% 0.9em 0;
+    width: 29%;
+}/* ------------------------------------------------------------------
+Source File: imagelinklist_layout\gtl_06.css 
+4 column, image left of link
+---------------------------------------------------------------------*/
+
+.imglinklist6 
+{
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+}
+
+.imglinklist6 a
+{
+    display: block;
+}
+
+.imglinklist6 img
+{
+    margin: 0 6px 3px 0;
+}
+
+.imglinklist6 img,
+.imglinklist6 span.media
+{
+    float: left;
+}
+
+.imglinklist6 li
+{
+    display: block;
+    float: left;
+    margin: 0 3% 0.9em 0;
+    width: 21%;
+}
+/* ------------------------------------------------------------------
+Source File: imagelinklist_layout\gtl_07.css 
+2 column, image above link
+---------------------------------------------------------------------*/
+
+.imglinklist7
+{
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+}
+
+.imglinklist7 a,
+.imglinklist7 img
+{
+    display: block;
+}
+
+.imglinklist7 img
+{
+    margin: 0 0 3px 0;
+}
+
+.imglinklist7 li
+{
+    display: block;
+    float: left;
+    margin: 0 3% 0.9em 0;
+    width: 47%;
+}
+
+.imglinklist7 span.media
+{
+    float: left;
+}/* ------------------------------------------------------------------
+Source File: imagelinklist_layout\gtl_08.css 
+3 column, image above link
+---------------------------------------------------------------------*/
+
+.imglinklist8 
+{
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+}
+
+.imglinklist8 a,
+.imglinklist8 img
+{
+    display: block;
+}
+
+.imglinklist8 img
+{
+    margin: 0 0 3px 0;
+}
+
+.imglinklist8 li
+{
+    display: block;
+    float: left;
+    margin: 0 3% 0.9em 0;
+    width: 29%;
+}
+
+.imglinklist8 span.media
+{
+    float: left;
+}/* ------------------------------------------------------------------
+Source File: imagelinklist_layout\gtl_09.css 
+4 column, image above link
+---------------------------------------------------------------------*/
+
+.imglinklist9 
+{
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+}
+
+.imglinklist9 a,
+.imglinklist9 img
+{
+    display: block;
+}
+
+.imglinklist9 img
+{
+    margin: 0 0 3px 0;
+}
+
+.imglinklist9 li
+{
+    display: block;
+    float: left;
+    margin: 0 3% 0.9em 0;
+    width: 21%;
+}
+
+.imglinklist9 span.media
+{
+    float: left;
+}/* ------------------------------------------------------------------
+Source File: imagelist_layout\gtl_01.css 
+Horizontal Floated
+---------------------------------------------------------------------*/
+
+.imglist1
+{
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+}
+
+.imglist1 img 
+{
+  margin: 0 9px 7px 0;
+}
+
+.imglist1 li
+{
+  display: block;
+  float: left;
+  margin: 0;
+  padding: 0;
+}/* ------------------------------------------------------------------
+Source File: imagelist_layout\gtl_02.css 
+2 column
+---------------------------------------------------------------------*/
+
+.imglist2
+{
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+}
+
+.imglist2 img
+{
+  margin: 0 9px 7px 0;
+}
+
+.imglist2 li
+{
+  display: block;
+  float: left;
+  margin: 0;
+  padding: 0;
+  width: 47%;
+}/* ------------------------------------------------------------------
+Source File: imagelist_layout\gtl_03.css 
+3 column
+---------------------------------------------------------------------*/
+
+.imglist3
+{
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+}
+
+.imglist3 img 
+{
+  margin: 0 9px 7px 0;
+}
+
+.imglist3 li
+{
+  display: block;
+  float: left;
+  margin: 0;
+  padding: 0;
+  width: 29%;
+}/* ------------------------------------------------------------------
+Source File: imagelist_layout\gtl_04.css 
+4 column
+---------------------------------------------------------------------*/
+
+.imglist4
+{
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+}
+
+.imglist4 img
+{
+  margin: 0 9px 7px 0;
+}
+
+.imglist4 li
+{
+  display: block;
+  float: left;
+  margin: 0;
+  padding: 0;
+  width: 21%;
+}/* ------------------------------------------------------------------
+Source File: imagelist_layout\gtl_05.css 
+Stacked
+---------------------------------------------------------------------*/
+
+.imglist5
+{
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+}
+
+.imglist5 img 
+{
+  margin: 0 9px 7px 0;
+}
+
+.imglist5 li
+{
+  margin: 0;
+  padding: 0;
+}/* ------------------------------------------------------------------
+Source File: linkabstract_layout\gtl_01.css 
+Link above abstract
+---------------------------------------------------------------------*/
+
+.linkabs1 p
+{
+  margin: 0.2em 0 0 0;
+}/* ------------------------------------------------------------------
+Source File: linkabstract_layout\gtl_02.css 
+Link above abstract, bordered
+---------------------------------------------------------------------*/
+
+.linkabs2 p
+{
+  border-top: solid 1px;
+  margin: 0.2em 0 0 0;
+  padding: 0.3em 0 0 0;
+}/* ------------------------------------------------------------------
+Source File: linkabstract_layout\gtl_03.css 
+Link inline with abstract
+---------------------------------------------------------------------*/
+
+.linkabs3 .media,
+.linkabs3 p
+{
+  display: inline;
+}
+
+.linkabs3 .media a
+{
+  line-height: 1.5em;
+}
+
+.linkabs3 p
+{
+  margin: 0 0 0 1.8em;
+}/* ------------------------------------------------------------------
+Source File: linkabstract_layout\gtl_04.css 
+Link left of abstract
+---------------------------------------------------------------------*/
+
+.linkabs4 p
+{
+  margin: 0 0 0 30%; /* Override to Content Width */
+}
+
+.linkabs4 span
+{
+  float: left;
+  width: 15%; /* Override to Content Width */
+}/* ------------------------------------------------------------------
+Source File: linkabstractlist_layout\gtl_01.css 
+Stacked, link above abstract
+---------------------------------------------------------------------*/
+
+.linkabslist1 
+{
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+}
+
+.linkabslist1 li
+{
+  margin: 0 0 0.9em 0;
+}
+
+.linkabslist1 li.last
+{
+  margin: 0;
+}
+
+.linkabslist1 p
+{
+  margin: 0.2em 0 0 0;
+}/* ------------------------------------------------------------------
+Source File: linkabstractlist_layout\gtl_02.css 
+Stacked, link above abstract, bordered
+---------------------------------------------------------------------*/
+
+.linkabslist2
+{
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+}
+
+.linkabslist2 li
+{
+  margin: 0 0 0.9em 0;
+}
+
+.linkabslist2 li.last
+{
+  margin: 0;
+}
+
+.linkabslist2 p
+{
+  border-top: solid 1px;
+  margin: 0.2em 0 0 0;
+  padding: 0.3em 0 0 0;
+}/* ------------------------------------------------------------------
+Source File: linkabstractlist_layout\gtl_03.css 
+Stacked, link inline with abstract
+---------------------------------------------------------------------*/
+
+.linkabslist3
+{
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+}
+
+.linkabslist3 li
+{
+  margin: 0 0 0.9em 0;
+}
+
+.linkabslist3 li.last
+{
+  margin: 0;
+}
+
+.linkabslist3 p
+{
+  display: inline;
+  margin: 0 0 0 1.8em;
+}/* ------------------------------------------------------------------
+Source File: linkabstractlist_layout\gtl_04.css
+Stacked, link left of abstract 
+---------------------------------------------------------------------*/
+
+.linkabslist4
+{
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+}
+
+.linkabslist4 li
+{
+  margin: 0 0 0.9em 0;
+}
+
+.linkabslist4 li.last
+{
+  margin: 0;
+}
+
+.linkabslist4 p
+{
+  margin: 0 0 0 30%;
+}
+
+.linkabslist4 span
+{
+  float: left;
+  width: 15%; /* Override to Content Width */
+}/* ------------------------------------------------------------------
+Source File: linkabstractlist_layout\gtl_05.css 
+2 column, link above abstract
+---------------------------------------------------------------------*/
+
+.linkabslist5 
+{
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+}
+
+.linkabslist5 li
+{
+  display: block;
+  float: left;
+  margin: 0 3% 0.9em 0;
+  width: 47%;
+}
+
+.linkabslist5 p
+{
+  margin: 0.2em 0 0 0;
+}/* ------------------------------------------------------------------
+Source File: linkabstractlist_layout\gtl_06.css 
+2 column, link above abstract, bordered
+---------------------------------------------------------------------*/
+
+.linkabslist6 
+{
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+}
+
+.linkabslist6 li
+{
+  display: block;
+  float: left;
+  margin: 0 3% 0.9em 0;
+  width: 47%;
+}
+
+.linkabslist6 p
+{
+  border-top: solid 1px;
+  margin: 0.2em 0 0 0;
+  padding: 0.3em 0 0 0;
+}/* ------------------------------------------------------------------
+Source File: linkabstractlist_layout\gtl_07.css 
+2 column, link inline with abstract
+---------------------------------------------------------------------*/
+
+.linkabslist7 
+{
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+}
+
+.linkabslist7 li
+{
+  display: block;
+  float: left;
+  margin: 0 3% 0.9em 0;
+  width: 47%;
+}
+
+.linkabslist7 p
+{
+  display: inline;
+  margin: 0 0 0 1.8em;
+}/* ------------------------------------------------------------------
+Source File: linkabstractlist_layout\gtl_08.css 
+3 column, link above abstract
+---------------------------------------------------------------------*/
+
+.linkabslist8 
+{
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+}
+
+.linkabslist8 li
+{
+  display: block;
+  float: left;
+  margin: 0 3% 0.9em 0;
+  width: 29%;
+}
+
+.linkabslist8 p
+{
+  margin: 0.2em 0 0 0;
+}/* ------------------------------------------------------------------
+Source File: linkabstractlist_layout\gtl_09.css 
+3 column, link above abstract, bordered
+---------------------------------------------------------------------*/
+
+.linkabslist9
+{
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+}
+
+.linkabslist9 li
+{
+  display: block;
+  float: left;
+  margin: 0 3% 0.9em 0;
+  width: 29%;
+}
+
+.linkabslist9 p
+{
+  border-top: solid 1px;
+  margin: 0.2em 0 0 0;
+  padding: 0.3em 0 0 0;
+}/* ------------------------------------------------------------------
+Source File: linkabstractlist_layout\gtl_10.css 
+3 column, link left of abstract
+---------------------------------------------------------------------*/
+
+.linkabslist10
+{
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+}
+
+.linkabslist10 li
+{
+  display: block;
+  float: left;
+  margin: 0 3% 0.9em 0;
+  width: 29%;
+}
+
+.linkabslist10 p
+{
+  display: inline;
+  margin: 0 0 0 1.8em;
+}/* ------------------------------------------------------------------
+Source File: linkabstractlist_layout\gtl_11.css 
+4 column, link above abstract
+---------------------------------------------------------------------*/
+
+.linkabslist11 
+{
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+}
+
+.linkabslist11 li
+{
+  display: block;
+  float: left;
+  margin: 0 3% 0.9em 0;
+  width: 21%;
+}
+
+.linkabslist11 p
+{
+  margin: 0.2em 0 0 0;
+}/* ------------------------------------------------------------------
+Source File: linkabstractlist_layout\gtl_12.css 
+4 column, link above abstract, bordered
+---------------------------------------------------------------------*/
+
+.linkabslist12
+{
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+}
+
+.linkabslist12 li
+{
+  display: block;
+  float: left;
+  margin: 0 3% 0.9em 0;
+  width: 21%;
+}
+
+.linkabslist12 p
+{
+  border-top: solid 1px;
+  margin: 0.2em 0 0 0;
+  padding: 0.3em 0 0 0;
+}/* ------------------------------------------------------------------
+Source File: linkabstractlist_layout\gtl_13.css 
+4 column, link left of abstract
+---------------------------------------------------------------------*/
+
+.linkabslist13
+{
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+}
+
+.linkabslist13 li
+{
+  display: block;
+  float: left;
+  margin: 0 3% 0.9em 0;
+  width: 21%;
+}
+
+.linkabslist13 p
+{
+  display: inline;
+  margin: 0 0 0 1.8em;
+}/* ------------------------------------------------------------------
+Source File: linkedimageabstract_layout\gtl_01.css 
+Image left of abstract
+---------------------------------------------------------------------*/
+
+.linkedimgabs1
+{
+  margin: 0;
+  padding: 0;
+}
+
+.linkedimgabs1 a img
+{
+  border: solid 1px;
+  float: left;
+  margin: 0 10px 3px 0;
+}/* ------------------------------------------------------------------
+Source File: linkedimageabstract_layout\gtl_02.css 
+Image right of abstract
+---------------------------------------------------------------------*/
+
+.linkedimgabs2
+{
+  margin: 0;
+  padding: 0;
+}
+
+.linkedimgabs2 a img
+{
+  border: solid 1px;
+  float: right;
+  margin: 0 0 3px 10px;
+}/* ------------------------------------------------------------------
+Source File: linkedimageabstract_layout\gtl_03.css 
+Image above abstract
+---------------------------------------------------------------------*/
+
+.linkedimgabs3
+{
+  margin: 0;
+  padding: 0;
+}
+
+.linkedimgabs3 a img
+{
+  border: solid 1px;
+  margin: 0 0 3px 0;
+  padding: 0;
+}
+
+.linkedimgabs3 span
+{
+  display: block;
+}/* ------------------------------------------------------------------
+Source File: linkedimageabstractlist_layout\gtl_01.css
+Stacked, image left of abstract
+---------------------------------------------------------------------*/
+
+.linkedimgabslist1
+{
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+}
+
+.linkedimgabslist1 img
+{
+  border: solid 1px;
+  float: left;
+  margin: 0 6px 3px 0;
+}
+
+.linkedimgabslist1 li
+{
+  margin: 0 0 0.9em 0;
+}
+
+.linkedimgabslist1 li.last
+{
+  margin: 0;
+}/* ------------------------------------------------------------------
+Source File: linkedimageabstractlist_layout\gtl_02.css 
+Stacked, image right of abstract
+---------------------------------------------------------------------*/
+
+.linkedimgabslist2
+{
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+}
+
+.linkedimgabslist2 img
+{
+  border: solid 1px;
+  float: right;
+  margin: 0 0 3px 6px;
+}
+
+.linkedimgabslist2 li
+{
+  margin: 0 0 0.9em 0;
+}
+
+.linkedimgabslist2 li.last
+{
+  margin: 0;
+}/* ------------------------------------------------------------------
+Source File: linkedimageabstractlist_layout\gtl_03.css 
+Stacked, image above abstract
+---------------------------------------------------------------------*/
+
+.linkedimgabslist3
+{
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+}
+
+.linkedimgabslist3 img
+{
+  border: solid 1px;
+  margin: 0 0 3px 0;
+  padding: 0;
+}
+
+.linkedimgabslist3 li
+{
+  margin: 0 0 0.9em 0;
+}
+
+.linkedimgabslist3 li.last
+{
+  margin: 0;
+}
+
+.linkedimgabslist3 span
+{
+  display: block;
+}/* ------------------------------------------------------------------
+Source File: linkedimageabstractlist_layout\gtl_04.css 
+2 column, image left of abstract
+---------------------------------------------------------------------*/
+
+.linkedimgabslist4
+{
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+}
+
+.linkedimgabslist4 img
+{
+  border: solid 1px;
+  float: left;
+  margin: 0 6px 3px 0;
+}
+
+.linkedimgabslist4 li
+{
+  display: block;
+  float: left;
+  margin: 0 1% 0.9em 0;
+  width: 45%; 
+}/* ------------------------------------------------------------------
+Source File: linkedimageabstractlist_layout\gtl_05.css 
+2 column, image right of abstract
+---------------------------------------------------------------------*/
+
+.linkedimgabslist5
+{
+  list-style-type: none;
+  margin: 0 0 0.9em 0;
+  padding: 0;
+}
+
+.linkedimgabslist5 img
+{
+  border: solid 1px;
+  float: right;
+  margin: 0 0 3px 6px;
+}
+
+.linkedimgabslist5 li
+{
+  display: block;
+  float: left;
+  margin: 0 1% 0.9em 0;
+  width: 45%;
+}/* ------------------------------------------------------------------
+Source File: linkedimageabstractlist_layout\gtl_06.css 
+2 column, image above abstract
+---------------------------------------------------------------------*/
+
+.linkedimgabslist6
+{
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+}
+
+.linkedimgabslist6 img
+{
+  border: solid 1px;
+  margin: 0 0 3px 0;
+  padding: 0;
+}
+
+.linkedimgabslist6 li
+{
+  display: block;
+  float: left;
+  margin: 0 1% 0.9em 0;
+  width: 45%;
+}
+
+.linkedimgabslist6 span
+{
+  display: block;
+}/* ------------------------------------------------------------------
+Source File: linkedimageabstractlist_layout\gtl_07.css 
+3 column, image right of abstract
+---------------------------------------------------------------------*/
+
+.linkedimgabslist7
+{
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+}
+
+.linkedimgabslist7 img
+{
+  border: solid 1px;
+  float: left;
+  margin: 0 6px 3px 0;
+}
+
+.linkedimgabslist7 li
+{
+  display: block;
+  float: left;
+  margin: 0 1% 0.9em 0;
+  width: 29%;
+}/* ------------------------------------------------------------------
+Source File: linkedimageabstractlist_layout\gtl_08.css 
+3 column, image left of abstract
+---------------------------------------------------------------------*/
+
+.linkedimgabslist8
+{
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+}
+
+.linkedimgabslist8 img
+{
+  border: solid 1px;
+  float: right;
+  margin: 0 0 3px 6px;
+}
+
+.linkedimgabslist8 li
+{
+  display: block;
+  float: left;
+  margin: 0 1% 0.9em 0;
+  width: 29%;
+}/* ------------------------------------------------------------------
+Source File: linkedimageabstractlist_layout\gtl_09.css 
+3 column, image left of abstract
+---------------------------------------------------------------------*/
+
+.linkedimgabslist9
+{
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+}
+
+.linkedimgabslist9 img
+{
+  border: solid 1px;
+  margin: 0 0 3px 0;
+  padding: 0;
+}
+
+.linkedimgabslist9 li
+{
+  display: block;
+  float: left;
+  margin: 0 1% 0.9em 0;
+  width: 29%;
+}
+  
+.linkedimgabslist9 span
+{
+  display: block;
+}/* ------------------------------------------------------------------
+Source File: linkedimageabstractlist_layout\gtl_10.css 
+4 column, image left of abstract
+---------------------------------------------------------------------*/
+
+.linkedimgabslist10
+{
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+}
+
+.linkedimgabslist10 img
+{
+  border: solid 1px;
+  float: left;
+  margin: 0 6px 3px 0;
+}
+
+.linkedimgabslist10 li
+{
+  display: block;
+  float: left;
+  margin: 0 1% 0.9em 0;
+  width: 21%;
+}/* ------------------------------------------------------------------
+Source File: linkedimageabstractlist_layout\gtl_11.css 
+4 column, image left of abstract
+---------------------------------------------------------------------*/
+
+.linkedimgabslist11
+{
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+}
+
+.linkedimgabslist11 img
+{
+  border: solid 1px;
+  float: right;
+  margin: 0 0 3px 6px;
+}
+
+.linkedimgabslist11 li
+{
+  display: block;
+  float: left;
+  margin: 0 1% 0.9em 0;
+  width: 21%;
+}/* ------------------------------------------------------------------
+Source File: linkedimageabstractlist_layout\gtl_12.css 
+4 column, image left of abstract
+---------------------------------------------------------------------*/
+
+.linkedimgabslist12
+{
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+}
+
+.linkedimgabslist12 img
+{
+  border: solid 1px;
+  margin: 0 0 3px 0;
+}
+
+.linkedimgabslist12 li
+{
+  display: block;
+  float: left;
+  margin: 0 1% 0.9em 0;
+  width: 21%;
+}
+
+.linkedimgabslist12 span
+{
+  display: block;
+}/* ------------------------------------------------------------------
+Source File: linkedimagelinklist_layout\gtl_01.css 
+Stacked, Image left of link
+---------------------------------------------------------------------*/
+
+.linkedimglinklist1 
+{
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+}
+
+.linkedimglinklist1 a
+{
+  display: block;
+}
+
+.linkedimglinklist1 a:after
+{
+  content: ".";
+  clear: both;
+  display: block;
+  height: 0;
+  visibility: hidden;
+}
+
+.linkedimglinklist1 img
+{
+  border: none;
+  float: left;
+  margin: 0 0.4em 0.4em 0;
+}
+
+.linkedimglinklist1 li
+{
+  margin-bottom: 0.9em;
+}
+
+.linkedimglinklist1 li.last
+{
+  margin-bottom: 0;
+}
+
+.linkedimglinklist1 a span
+{
+  cursor: pointer;
+  float: left;
+  padding-top: 6px;
+}
+
+.linkedimglinklist1 a span span
+{
+  padding-top: 0;
+}
+/* ------------------------------------------------------------------
+Source File: linkedimagelinklist_layout\gtl_02.css 
+Stacked, Image right of link
+---------------------------------------------------------------------*/
+
+.linkedimglinklist2 
+{
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+}
+
+.linkedimglinklist2 a
+{
+  display: block;
+}
+
+.linkedimglinklist2 a:after
+{
+  content: ".";
+  clear: both;
+  display: block;
+  height: 0;
+  visibility: hidden;
+}
+
+.linkedimglinklist2 img
+{
+  float: right;
+  margin: 0 0 0.4em 0.4em;
+}
+
+.linkedimglinklist2 li
+{
+  margin-bottom: 0.9em;
+}
+
+.linkedimglinklist2 li.last
+{
+  margin-bottom: 0;
+}
+
+.linkedimglinklist2 img
+{
+  border: none;
+}
+
+.linkedimglinklist2 a span
+{
+  cursor: pointer; 
+  float: right;
+  padding-top: 6px;
+  text-align: right;
+}/* ------------------------------------------------------------------
+Source File: linkedimagelinklist_layout\gtl_03.css 
+Stacked, Image above link
+---------------------------------------------------------------------*/
+
+.linkedimglinklist3 
+{
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+}
+
+.linkedimglinklist3 a, 
+.linkedimglinklist3 img
+{
+  display: block;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.linkedimglinklist3 img
+{
+  border: none;
+  margin-bottom: 0.4em;
+}
+
+.linkedimglinklist3 li
+{
+  margin-bottom: 0.9em;
+}
+
+.linkedimglinklist3 li.last
+{
+  margin-bottom: 0;
+}/* ------------------------------------------------------------------
+Source File: linkedimagelinklist_layout\gtl_04.css 
+Stacked, bordered, Image left of link
+---------------------------------------------------------------------*/
+
+/* REVIEW: appears to move when hovered */
+/* REVIEW: should link be underlined?  even if color changes on hover? */
+/* REVIEW: gap appears on top of hovered item */
+
+.linkedimglinklist4 
+{
+  border: solid 1px;
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+}
+
+.linkedimglinklist4 a
+{
+  margin: 0;
+  padding: 0.4em;
+  display: block;
+}
+
+.linkedimglinklist4 a span
+{
+  float: left;
+  padding-top: 6px;
+}
+
+.linkedimglinklist4 li
+{
+  list-style-type: none;
+  border-bottom: solid 1px;
+}
+
+.linkedimglinklist4 li.last
+{
+  border-bottom: none;
+}
+
+.linkedimglinklist4 img
+{
+  border: none;
+  float: left;
+  margin: 0 0.9em 0 0;
+}/* ------------------------------------------------------------------
+Source File: linkedimagelinklist_layout\gtl_05.css 
+Stacked, bordered, Image above link
+---------------------------------------------------------------------*/
+
+/* REVIEW: appears to move when hovered */
+/* REVIEW: should link be underlined?  even if color changes on hover? */
+
+.linkedimglinklist5 
+{
+  border: solid 1px;
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+}
+
+.linkedimglinklist5 a, 
+.linkedimglinklist5 img
+{
+  display: block;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.linkedimglinklist5 a
+{
+  margin: 0;
+  padding: 0.4em;
+}
+
+.linkedimglinklist5 a:hover
+{
+  text-decoration: none;
+}
+
+.linkedimglinklist5 img
+{
+  border: none;
+  margin-bottom: 0.4em;
+}
+
+.linkedimglinklist5 li
+{
+  border-bottom: solid 1px;
+  margin: 0;
+  padding: 0;
+  width: 100%;
+}
+
+.linkedimglinklist5 li.last
+{
+  border-bottom: none;
+}/* ------------------------------------------------------------------
+Source File: linkedimagelinklist_layout\gtl_06.css 
+Horizontal, Image left of link
+---------------------------------------------------------------------*/
+
+.linkedimglinklist6 
+{
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+}
+
+.linkedimglinklist6 a,
+.linkedimglinklist6 img
+{
+  float: left;
+  margin: 0 0.4em 0.4em 0;
+}
+
+.linkedimglinklist6 img
+{
+  border: none;
+}
+
+.linkedimglinklist6 li
+{
+  float: left;
+  margin: 0 1.4em 0.9em 0;
+}
+
+.linkedimglinklist6 a span
+{
+  clear: right;
+  cursor: pointer;
+  display: block;
+  float: left;
+  padding-top: 6px;
+  white-space: nowrap;
+}/* ------------------------------------------------------------------
+Source File: linkedimagelinklist_layout\gtl_07.css 
+Horizontal, right-border delimiter, Image left of link
+---------------------------------------------------------------------*/
+
+.linkedimglinklist7 
+{
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+}
+
+.linkedimglinklist7 a
+{
+    float: left;
+    margin: 0 0 0.4em 0;
+}
+
+.linkedimglinklist7 img
+{
+  border: none;
+  float: left;
+  margin: 0 0.4em 0.4em 0;
+}
+
+.linkedimglinklist7 li
+{
+  border-right: solid 1px;
+  float: left;
+  margin-right: 0.7em;
+  padding-right: 0.7em;
+}
+
+.linkedimglinklist7 li.last
+{
+  border-right: none;
+  margin-right: 0;
+  padding-right: 0;
+}
+
+.linkedimglinklist7 a span
+{
+  clear: right;
+  cursor: pointer;
+  display: block;
+  float: left;
+  padding-top: 6px;
+  white-space: nowrap;
+}/* ------------------------------------------------------------------
+Source File: linkedimagelinklist_layout\gtl_08.css 
+Horizontal, Image above link
+---------------------------------------------------------------------*/
+
+.linkedimglinklist8 
+{
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+}
+
+.linkedimglinklist8 a 
+{
+  float: left;
+}
+
+.linkedimglinklist8 a:hover
+{
+  text-decoration: none;
+}
+
+.linkedimglinklist8 img
+{
+  border: none;
+  margin-bottom: 0.4em;
+}
+
+.linkedimglinklist8 li
+{
+  float: left;
+  margin: 0 auto;
+  padding: 0 0.5em;
+  text-align: center;
+}
+
+.linkedimglinklist8 a span
+{
+  display: block;
+}/* ------------------------------------------------------------------
+Source File: linkedimagelinklist_layout\gtl_09.css 
+Horizontal, right-border delimiter, Image above link
+---------------------------------------------------------------------*/
+
+.linkedimglinklist9 
+{
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+}
+
+.linkedimglinklist9 a 
+{
+  float: left;
+}
+
+.linkedimglinklist9 a:hover
+{
+  text-decoration: none;
+}
+
+.linkedimglinklist9 img
+{
+  border: none;
+  margin-bottom: 0.4em;
+}
+
+.linkedimglinklist9 li
+{
+  border-right: solid 1px;
+  float: left;
+  margin: 0 auto;
+  padding: 0 0.7em;
+  text-align: center;
+}
+
+.linkedimglinklist9 li.last
+{
+  border-right: none;
+  margin-right: 0;
+  padding-right: 0;
+}
+
+.linkedimglinklist9 a span
+{
+  display: block;
+}/* ------------------------------------------------------------------
+Source File: linkedimagelinklist_layout\gtl_10.css 
+Horizontal, bordered, Image left of link, hoverable
+---------------------------------------------------------------------*/
+
+/* REVIEW: appears to move when hovered */
+/* REVIEW: should link be underlined?  even if color changes on hover? */
+
+.linkedimglinklist10
+{
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+  white-space: nowrap;
+}
+
+.linkedimglinklist10 a
+{
+  float: left;
+  margin: 0;
+  padding: 0.4em 0.7em 0.4em 0.4em;
+}
+
+.linkedimglinklist10 a:hover,
+.linkedimglinklist10 a:hover span
+{
+  text-decoration: none;
+}
+
+.linkedimglinklist10 img
+{
+  border: none;
+  float: left;
+  margin: 0 0.4em 0.4em 0.35em;
+  
+}
+
+.linkedimglinklist10 li 
+{
+  border: solid 1px;
+  border-right: none;
+  float: left;
+  margin: 0;
+  padding: 0;
+}
+
+.linkedimglinklist10 li.last
+{
+  border-right: solid 1px;
+  margin-right: 1px;
+}
+
+.linkedimglinklist10 a span
+{
+  clear: right;
+  cursor: pointer; 
+  display: block;
+  float: left;
+  padding-top: 6px;
+  white-space: nowrap;
+}/* ------------------------------------------------------------------
+Source File: linkedimagelinklist_layout\gtl_11.css 
+Horizontal, bordered, Image above link, hoverable
+---------------------------------------------------------------------*/
+
+/* REVIEW: appears to move when hovered */
+/* REVIEW: should link be underlined?  even if color changes on hover? */
+
+.linkedimglinklist11 
+{
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+  white-space: nowrap;
+}
+
+.linkedimglinklist11 a 
+{
+  float: left;
+  margin: 0;
+  padding: 0.4em 0.7em;
+}
+
+.linkedimglinklist11 a:hover
+{
+  text-decoration: none;
+}
+
+.linkedimglinklist11 img
+{
+  border: none;
+  margin-bottom: 0.4em;
+}
+
+.linkedimglinklist11 li 
+{
+  border: solid 1px;
+  border-right: none;
+  float: left;
+  margin: 0;
+  padding: 0;
+  text-align: center;
+}
+
+.linkedimglinklist11 li.last
+{
+  border-right: solid 1px;
+  margin-right: 1px;
+}
+
+.linkedimglinklist11 a span
+{
+  display: block;
+}/* ------------------------------------------------------------------
+Source File: linkedimagelinklist_layout\gtl_12.css 
+Horizontal tabs, Image left of link
+---------------------------------------------------------------------*/
+
+.linkedimglinklist12 
+{
+  border-bottom: solid 1px;
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+  width: 100%;
+}
+
+.linkedimglinklist12 a
+{
+  float: left;
+}
+
+.linkedimglinklist12 img
+{
+  border: none;
+  float: left;
+  margin: 0 0.4em 0 0;
+}
+
+.linkedimglinklist12 li
+{
+  border: solid 1px;
+  float: left;
+  margin: 0 2px -1px 0;
+  padding: 0.5em 0.7em;
+  position: relative;
+  white-space: nowrap;
+}
+
+.linkedimglinklist12 li.selected
+{
+  font-weight: bold;
+}
+
+.linkedimglinklist12 a span
+{
+  cursor: pointer; 
+  display: block;
+  float: left;
+  padding-top: 6px;
+}/* ------------------------------------------------------------------
+Source File: linkedimagelinklist_layout\gtl_13.css 
+2 column, Image left of link
+---------------------------------------------------------------------*/
+
+.linkedimglinklist13 
+{
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+}
+
+.linkedimglinklist13 li
+{
+  display: block;
+  float: left;
+  margin: 0 3% 0.9em 0;
+  position: relative;
+  width: 47%;
+}
+
+.linkedimglinklist13 a
+{
+  display: block;
+}
+
+.linkedimglinklist13 a:after
+{
+  content: ".";
+  clear: both;
+  display: block;
+  height: 0;
+  visibility: hidden;
+}
+
+.linkedimglinklist13 img
+{
+  border: none;
+  float: left;
+  margin: 0 0.4em 0.4em 0;
+}
+
+.linkedimglinklist13 a span
+{
+  cursor: pointer; 
+  float: left;
+  padding-top: 6px;
+}/* ------------------------------------------------------------------
+Source File: linkedimagelinklist_layout\gtl_14.css 
+3 column, Image left of link
+---------------------------------------------------------------------*/
+
+.linkedimglinklist14
+{
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+}
+
+.linkedimglinklist14 a
+{
+  display: block;
+}
+
+.linkedimglinklist14 a:after
+{
+  content: ".";
+  clear: both;
+  display: block;
+  height: 0;
+  visibility: hidden;
+}
+
+.linkedimglinklist14 img
+{
+  border: none;
+  float: left;
+  margin: 0 0.4em 0.4em 0;
+}
+
+.linkedimglinklist14 li
+{
+  display: block;
+  float: left;
+  margin: 0 3% 0.9em 0;
+  position: relative;
+  width: 29%;
+}
+
+.linkedimglinklist14 a span
+{
+  cursor: pointer; 
+  float: left;
+  padding-top: 6px;
+}/* ------------------------------------------------------------------
+Source File: linkedimagelinklist_layout\gtl_15.css 
+4 column, Image left of link
+---------------------------------------------------------------------*/
+
+.linkedimglinklist15 
+{
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+}
+
+.linkedimglinklist15 a
+{
+  display: block;
+}
+
+.linkedimglinklist15 a:after
+{
+  content: ".";
+  clear: both;
+  display: block;
+  height: 0;
+  visibility: hidden;
+}
+
+.linkedimglinklist15 img
+{
+  border: none;
+  float: left;
+  margin: 0 0.4em 0.4em 0;
+}
+
+.linkedimglinklist15 li
+{
+  display: block;
+  float: left;
+  margin: 0 3% 0.9em 0;
+  position: relative;
+  width: 21%;
+}
+
+.linkedimglinklist15 a span
+{
+  cursor: pointer; 
+  float: left;
+  padding-top: 6px;
+}/* ------------------------------------------------------------------
+Source File: linkedimagelinklist_layout\gtl_16.css 
+2 column, Image above link
+---------------------------------------------------------------------*/
+
+.linkedimglinklist16 
+{
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+}
+
+.linkedimglinklist16 a, 
+.linkedimglinklist16 img
+{
+  display: block;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.linkedimglinklist16 img
+{
+  border: none;
+  margin-bottom: 0.4em;
+}
+
+.linkedimglinklist16 li
+{
+  display: block;
+  float: left;
+  margin: 0 3% 0.9em 0;
+  position: relative;
+  width: 47%;
+}/* ------------------------------------------------------------------
+Source File: linkedimagelinklist_layout\gtl_17.css 
+3 column, Image above link
+---------------------------------------------------------------------*/
+
+.linkedimglinklist17 
+{
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+}
+
+.linkedimglinklist17 a, 
+.linkedimglinklist17 img
+{
+  display: block;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.linkedimglinklist17 img
+{
+  border: none;
+  margin-bottom: 0.4em;
+}
+
+.linkedimglinklist17 li
+{
+  display: block;
+  float: left;
+  margin: 0 3% 0.9em 0;
+  position: relative;
+  width: 29%;
+}/* ------------------------------------------------------------------
+Source File: linkedimagelinklist_layout\gtl_18.css 
+4 column, Image above link
+---------------------------------------------------------------------*/
+
+.linkedimglinklist18 
+{
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+}
+
+.linkedimglinklist18 a, 
+.linkedimglinklist18 img
+{
+  display: block;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.linkedimglinklist18 img
+{
+  border: none;
+  margin-bottom: 0.4em;
+}
+
+.linkedimglinklist18 li
+{
+  display: block;
+  float: left;
+  margin: 0 3% 0.9em 0;
+  position: relative;
+  width: 21%;
+}/* ------------------------------------------------------------------
+Source File: linkedimagelinklist_layout\gtl_19.css 
+Horizontal, left-border delimited, Image left of link
+---------------------------------------------------------------------*/
+
+.linkedimglinklist19 
+{
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+}
+
+.linkedimglinklist19 a
+{
+    float: left;
+    margin: 0 0 0.4em 0;
+}
+
+.linkedimglinklist19 img
+{
+  border: none;
+  float: left;
+  margin: 0 0.4em 0.4em 0.2em;
+}
+
+.linkedimglinklist19 li
+{
+  border-left: solid 1px;
+  float: left;
+  margin-left: 0.7em;
+  padding-left: 0.7em;
+}
+
+.linkedimglinklist19 li.first
+{
+  border-left: none;
+  margin-left: 0;
+  padding-left: 0;
+}
+
+.linkedimglinklist19 a span
+{
+  clear: right;
+  cursor: pointer; 
+  display: block;
+  float: left;
+  padding-top: 6px;
+  white-space: nowrap; 
+}/* ------------------------------------------------------------------
+Source File: linkedimagelinklist_layout\gtl_20.css 
+Horizontal, left-border delimited, Image above link
+---------------------------------------------------------------------*/
+
+.linkedimglinklist20 
+{
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+}
+
+.linkedimglinklist20 a 
+{
+  float: left;
+  margin-left: 0.3em;
+}
+
+.linkedimglinklist20 a:hover 
+{
+  text-decoration: none;  
+}
+
+.linkedimglinklist20 img
+{
+  border: none;
+  margin-bottom: 0.4em;
+}
+
+.linkedimglinklist20 li
+{
+  border-left: solid 1px;
+  float: left;
+  margin: 0 auto;
+  padding: 0 0.7em;
+  text-align: center;
+}
+
+.linkedimglinklist20 li.first
+{
+  border-left: none;
+  margin-left: 0;
+  padding-left: 0;
+}
+
+.linkedimglinklist20 a span 
+{
+  display: block;
+}/* ------------------------------------------------------------------
+Source File: linkedimagelinklist_layout\gtl_21.css 
+Stacked, Bordered Image above link
+---------------------------------------------------------------------*/
+
+.linkedimglinklist21
+{
+  list-style-type: none;
+  margin-left: 0;
+  padding-left: 0;
+}
+
+.linkedimglinklist21 a,
+.linkedimglinklist21 img
+{
+  display: block;
+  margin: 0 0 0.9em 0;
+}
+
+.linkedimglinklist21 a:hover
+{
+  text-decoration: none;
+}
+
+.linkedimglinklist21 img
+{
+  border: solid 1px;
+  margin: 0 0 0.4em 0;
+}/* ------------------------------------------------------------------
+Source File: linkedimagelinklist_layout\gtl_22.css 
+2 column, Bordered Image above link
+---------------------------------------------------------------------*/
+
+.linkedimglinklist22
+{
+  margin-left: 0;
+  padding-left: 0;
+}
+
+.linkedimglinklist22 a,
+.linkedimglinklist22 img
+{
+  display: block;
+  margin: 0 0 0.9em 0;
+}
+
+.linkedimglinklist22 a:hover 
+{
+  text-decoration: none;
+}
+
+.linkedimglinklist22 img
+{
+  border: solid 1px;
+  margin: 0 0 0.4em 0;
+}
+
+.linkedimglinklist22 li
+{
+  display: block;
+  float: left;
+  margin: 0 3% 0.9em 0;
+  min-width: 90px; /* Override to Content Width */
+  position: relative;
+  width: 47%;
+}/* ------------------------------------------------------------------
+Source File: linkedimagelinklist_layout\gtl_23.css 
+3 column, Bordered Image above link
+---------------------------------------------------------------------*/
+
+.linkedimglinklist23
+{
+  margin-left: 0;
+  padding-left: 0;
+}
+
+.linkedimglinklist23 a,
+.linkedimglinklist23 img
+{
+  display: block;
+  margin: 0 0 0.9em 0;
+}
+
+.linkedimglinklist23 a:hover 
+{
+  text-decoration: none;
+}
+
+.linkedimglinklist23 img
+{
+  border: solid 1px;
+  margin: 0 0 0.4em 0;
+}
+
+.linkedimglinklist23 li
+{
+  display: block;
+  float: left;
+  margin: 0 3% 0.9em 0;
+  min-width: 90px; /* Override to Content Width */
+  position: relative;
+  width: 29%;
+}/* ------------------------------------------------------------------
+Source File: linkedimagelinklist_layout\gtl_24.css 
+4 column, Bordered Image above link
+---------------------------------------------------------------------*/
+
+.linkedimglinklist24
+{
+  margin-left: 0;
+  padding-left: 0;
+}
+
+.linkedimglinklist24 a,
+.linkedimglinklist24 img
+{
+  display: block;
+  margin: 0 0 0.9em 0;
+}
+
+.linkedimglinklist24 a:hover
+{
+  text-decoration: none;
+}
+
+.linkedimglinklist24 img
+{
+  border: solid 1px;
+  margin: 0 0 0.4em 0;
+}
+
+.linkedimglinklist24 li
+{
+  display: block;
+  float: left;
+  margin: 0 3% 0.9em 0;
+  min-width: 90px; /* Override to Content Width */
+  position: relative;
+  width: 21%;
+}/* ------------------------------------------------------------------
+Source File: linkedimagelink_layout\gtl_01.css 
+Image left of link
+---------------------------------------------------------------------*/
+
+.linkedimglink1
+{
+  display: block;
+  margin: 0;
+  padding: 0;
+}
+
+.linkedimglink1 a
+{
+  clear: right;
+  display: block;
+  float: left;
+}
+
+.linkedimglink1 a span
+{
+  cursor: pointer;
+  float: left;
+  padding-top: 8px; 
+}
+
+.linkedimglink1 img
+{
+  border: none;
+  float: left;
+  margin: 0 6px 0 0;
+}/* ------------------------------------------------------------------
+Source File: linkedimagelink_layout\gtl_02.css 
+Image right of link
+---------------------------------------------------------------------*/
+
+.linkedimglink2 
+{
+  margin: 0;
+  padding: 0;
+}
+
+.linkedimglink2 a
+{
+  display: block;
+}
+
+.linkedimglink2 a span
+{
+  cursor: pointer;
+  float: right;
+  text-align: right;
+  padding-top: 8px;
+}
+
+.linkedimglink2 img
+{
+  border: none;
+  margin: 0 0 0 6px;
+  float: right;
+}/* ------------------------------------------------------------------
+Source File: linkedimagelink_layout\gtl_03.css 
+Image above link
+---------------------------------------------------------------------*/
+
+.linkedimglink3 a,
+.linkedimglink3 a span, 
+.linkedimglink3 img
+{
+  display: block;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.linkedimglink3 img
+{
+  border: none;
+  margin: 0 auto 3px auto;
+}/* ------------------------------------------------------------------
+Source File: linkedimagelink_layout\gtl_04.css 
+Bordered Image above link
+---------------------------------------------------------------------*/
+
+.linkedimglink4
+{
+  margin: 0;
+  padding: 0;
+}
+
+.linkedimglink4 a,
+.linkedimglink4 img
+{
+  display: block;
+}
+
+.linkedimglink4 a span
+{
+  cursor: pointer;
+}
+
+.linkedimglink4 img
+{
+  border: solid 1px;
+  margin: 0 0 3px 0;
+}/* ------------------------------------------------------------------
+Source File: linkedimagelist_layout\gtl_01.css 
+4 column
+---------------------------------------------------------------------*/
+
+.linkedimglist1
+{
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+}
+
+.linkedimglist1 img
+{
+  border: solid 1px;
+  margin: 0 9px 7px 0;
+}
+
+.linkedimglist1 li
+{
+  display: block;
+  float: left;
+  margin: 0;
+  padding: 0;
+}/* ------------------------------------------------------------------
+Source File: linkedimagelist_layout\gtl_02.css 
+2 column
+---------------------------------------------------------------------*/
+
+.linkedimglist2
+{
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+}
+
+.linkedimglist2 img
+{
+  border: solid 1px;
+  margin: 0 9px 7px 0;
+}
+
+.linkedimglist2 li
+{
+  display: block;
+  float: left;
+  margin: 0;
+  padding: 0;
+  width: 47%;
+}/* ------------------------------------------------------------------
+Source File: linkedimagelist_layout\gtl_03.css 
+3 column
+---------------------------------------------------------------------*/
+
+.linkedimglist3
+{
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+}
+
+.linkedimglist3 img
+{
+  border: solid 1px;
+  margin: 0 9px 7px 0;
+}
+
+.linkedimglist3 li
+{
+  display: block;
+  float: left;
+  margin: 0;
+  padding: 0;
+  width: 29%;
+}/* ------------------------------------------------------------------
+Source File: linkedimagelist_layout\gtl_04.css 
+Horizontal floated
+---------------------------------------------------------------------*/
+
+.linkedimglist4
+{
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+}
+
+.linkedimglist4 img
+{
+  border: solid 1px;
+  margin: 0 9px 7px 0;
+}
+
+.linkedimglist4 li
+{
+  display: block;
+  float: left;
+  margin: 0;
+  padding: 0;
+  width: 21%;
+}/* ------------------------------------------------------------------
+Source File: linkedimagelist_layout\gtl_05.css 
+Stacked
+---------------------------------------------------------------------*/
+
+.linkedimglist5
+{
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+}
+
+.linkedimglist5 img
+{
+  border: solid 1px;
+  margin: 0 9px 7px 0;
+ }
+
+.linkedimglist5 li
+{
+  margin: 0;
+  padding: 0;
+}/* ------------------------------------------------------------------
+Source File: linkimageabstract_layout\gtl_01.css 
+Image left of abstract
+---------------------------------------------------------------------*/
+
+.linkimgabs1 a
+{
+  display: block;
+  margin: 0 0 0.4em 0;
+}
+
+.linkimgabs1 br
+{
+  display: none;
+}
+
+.linkimgabs1 img
+{
+  display: block;
+  float: left;
+  margin: 0 6px 3px 0;
+}
+
+.linkimgabs1 p
+{
+  margin: 0;
+  padding: 0;
+}/* ------------------------------------------------------------------
+Source File: linkimageabstract_layout\gtl_02.css 
+Default
+---------------------------------------------------------------------*/
+
+.linkimgabs2 a, 
+.linkimgabs2 img 
+{
+  display: block;
+}
+
+.linkimgabs2 br /* exists for unstyled experience only */
+{
+  display: none;
+}
+
+.linkimgabs2 img
+{
+  margin: 0.4em 0 3px 0;
+}
+
+.linkimgabs2 p
+{
+  margin: 0;
+  padding: 0;
+}/* ------------------------------------------------------------------
+Source File: linkimageabstractlist_layout\gtl_01.css 
+Stacked, image left of abstract
+---------------------------------------------------------------------*/
+
+.linkimgabslist1 
+{
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+}
+
+.linkimgabslist1 a
+{
+  display: block;
+  margin: 0 0 0.4em 0;
+}
+
+.linkimgabslist1 br /* exists for unstyled experience only */
+{
+  display: none;
+}
+
+.linkimgabslist1 img
+{
+  display: block;
+  float: left;
+  margin: 0 0.9em 0.2em 0;
+}
+
+.linkimgabslist1 li
+{
+  margin: 0 0 0.9em 0;
+}
+
+.linkimgabslist1 li.last
+{
+  margin: 0;
+}
+
+.linkimgabslist1 p
+{
+  margin: 0;
+  padding: 0;
+}/* ------------------------------------------------------------------
+Source File: linkimageabstractlist_layout\gtl_02.css 
+Stacked, image above abstract
+---------------------------------------------------------------------*/
+
+.linkimgabslist2 
+{
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+}
+
+.linkimgabslist2 a, 
+.linkimgabslist2 img 
+{
+  display: block;
+}
+
+.linkimgabslist2 br /* exists for unstyled experience only */
+{
+  display: none;
+}
+
+.linkimgabslist2 img
+{
+  margin: 0.4em 0;
+  padding: 0;
+}
+
+.linkimgabslist2 li
+{
+  margin: 0 0 0.9em 0;
+}
+
+.linkimgabslist2 li.last
+{
+  margin: 0;
+}
+
+.linkimgabslist2 p
+{
+  clear: both;
+  margin: 0;
+  padding: 0;
+}/* ------------------------------------------------------------------
+Source File: linkimageabstractlist_layout\gtl_03.css 
+2 column, image left of abstract
+---------------------------------------------------------------------*/
+
+.linkimgabslist3 
+{
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+}
+
+.linkimgabslist3 a
+{
+  display: block;
+  margin: 0 0 0.4em 0;
+}
+
+.linkimgabslist3 br /* exists for unstyled experience only */
+{
+  display: none;
+}
+
+.linkimgabslist3 img
+{
+  display: block;
+  float: left;
+  margin: 0 0.9em 0.2em 0;
+}
+
+.linkimgabslist3 li
+{
+  display: block;
+  float: left;
+  margin: 0 3% 0.9em 0;
+  width: 47%;
+}
+
+.linkimgabslist3 p
+{
+  margin: 0;
+  padding: 0;
+}/* ------------------------------------------------------------------
+Source File: linkimageabstractlist_layout\gtl_04.css 
+2 column, image above abstract
+---------------------------------------------------------------------*/
+
+.linkimgabslist4 
+{
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+}
+
+.linkimgabslist4 a, 
+.linkimgabslist4 img 
+{
+  display: block;
+}
+
+.linkimgabslist4 br /* exists for unstyled experience only */
+{
+  display: none;
+}
+
+.linkimgabslist4 img
+{
+  margin: 0.4em 0;
+  padding: 0;
+}
+
+.linkimgabslist4 li
+{
+  display: block;
+  float: left;
+  margin: 0 3% 0.9em 0;
+  width: 47%;
+}
+
+.linkimgabslist4 p
+{
+  clear: both;
+  margin: 0;
+  padding: 0;
+}/* ------------------------------------------------------------------
+Source File: linkimageabstractlist_layout\gtl_05.css 
+3 column, image left of abstract
+---------------------------------------------------------------------*/
+
+.linkimgabslist5 
+{
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+}
+
+.linkimgabslist5 a
+{
+  display: block;
+  margin: 0 0 0.4em 0;
+}
+
+.linkimgabslist5 br /* exists for unstyled experience only */
+{
+  display: none;
+}
+
+.linkimgabslist5 img
+{
+  display: block;
+  float: left;
+  margin: 0 0.9em 0.2em 0;
+}
+
+.linkimgabslist5 li
+{
+  display: block;
+  float: left;
+  margin: 0 3% 0.9em 0;
+  width: 29%;
+}
+
+.linkimgabslist5 p
+{
+  margin: 0;
+  padding: 0;
+}/* ------------------------------------------------------------------
+Source File: linkimageabstractlist_layout\gtl_06.css 
+3 column, image above abstract
+---------------------------------------------------------------------*/
+
+.linkimgabslist6 
+{
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+}
+
+.linkimgabslist6 a, 
+.linkimgabslist6 img 
+{
+  display: block;
+}
+
+.linkimgabslist6 br /* exists for unstyled experience only */
+{
+  display: none;
+}
+
+.linkimgabslist6 img
+{
+  margin: 0.4em 0;
+  padding: 0;
+}
+
+.linkimgabslist6 li
+{
+  display: block;
+  float: left;
+  margin: 0 3% 0.9em 0;
+  width: 29%;
+}
+
+.linkimgabslist6 p
+{
+  clear: both;
+  margin: 0;
+  padding: 0;
+}/* ------------------------------------------------------------------
+Source File: linkimageabstractlist_layout\gtl_07.css 
+4 column, image left of abstract
+---------------------------------------------------------------------*/
+
+.linkimgabslist7 
+{
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+}
+
+.linkimgabslist7 a
+{
+  display: block;
+  margin: 0 0 0.4em 0;
+}
+
+.linkimgabslist7 br /* exists for unstyled experience only */
+{
+  display: none;
+}
+
+.linkimgabslist7 img
+{
+  display: block;
+  float: left;
+  margin: 0 0.9em 0.2em 0;
+}
+
+.linkimgabslist7 li
+{
+  display: block;
+  float: left;
+  margin: 0 3% 0.9em 0;
+  width: 21%;
+}
+
+.linkimgabslist7 p
+{
+  margin: 0;
+  padding: 0;
+}/* ------------------------------------------------------------------
+Source File: linkimageabstractlist_layout\gtl_08.css 
+4 column, image above abstract
+---------------------------------------------------------------------*/
+
+.linkimgabslist8 
+{
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+}
+
+.linkimgabslist8 a, 
+.linkimgabslist8 img 
+{
+  display: block;
+}
+
+.linkimgabslist8 br /* exists for unstyled experience only */
+{
+  display: none;
+}
+
+.linkimgabslist8 img
+{
+  margin: 0.4em 0;
+  padding: 0;
+}
+
+.linkimgabslist8 li
+{
+  display: block;
+  float: left;
+  margin: 0 3% 0.9em 0;
+  width: 21%;
+}
+
+.linkimgabslist8 p
+{
+  clear: both;
+  margin: 0;
+  padding: 0;
+}/* ------------------------------------------------------------------
+Source File: linkimagelist_layout\gtl_01.css 
+Stacked, Link over image
+---------------------------------------------------------------------*/
+.linkimglist1
+{
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+}
+
+.linkimglist1 img
+{
+  display: block;
+  margin: 3px 0 0 0;
+}
+
+.linkimglist1 li
+{
+  margin: 0 0 0.9em 0;
+}/* ------------------------------------------------------------------
+Source File: linkimagelist_layout\gtl_02.css 
+2 column, Link over image
+---------------------------------------------------------------------*/
+.linkimglist2
+{
+  margin: 0;
+  padding: 0;
+}
+
+.linkimglist2 img
+{
+  display: block;
+  margin: 3px 0 0 0;
+}
+
+.linkimglist2 li
+{
+  display: block;
+  float: left;
+  margin: 0 3% 0.9em 0;
+  min-width: 90px; /* Override to Content Width */
+  width: 47%;
+}/* ------------------------------------------------------------------
+Source File: linkimagelist_layout\gtl_03.css 
+3 column, Link over image
+---------------------------------------------------------------------*/
+.linkimglist3
+{
+  margin: 0;
+  padding: 0;
+}
+
+.linkimglist3 img
+{
+  display: block;
+  margin: 3px 0 0 0;
+}
+
+.linkimglist3 li
+{
+  display: block;
+  float: left;
+  margin: 0 3% 0.9em 0;
+  min-width: 90px; /* Override to Content Width */
+  width: 28%;
+}/* ------------------------------------------------------------------
+Source File: linkimagelist_layout\gtl_04.css 
+4 column, Link over image
+---------------------------------------------------------------------*/
+.linkimglist4
+{
+  margin: 0;
+  padding: 0;
+}
+
+.linkimglist4 img
+{
+  display: block;
+  margin: 3px 0 0 0;
+}
+
+.linkimglist4 li
+{
+  display: block;
+  float: left;
+  margin: 0 3% 0.9em 0;
+  min-width: 90px; /* Override to Content Width */
+  width: 21%;
+}/* ------------------------------------------------------------------
+Source File: linkimage_layout\gtl_01.css 
+Link over image
+---------------------------------------------------------------------*/
+.linkimg1 img
+{
+  display: block;
+  margin: 3px 0 0 0;
+}/* ------------------------------------------------------------------
+Source File: linklist_layout\gtl_01.css 
+Stacked
+---------------------------------------------------------------------*/
+
+.linklist1 
+{
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+}
+
+.linklist1 li 
+{
+  margin: 0;
+  padding: 0.25em 0 0.2em 0; 
+}/* ------------------------------------------------------------------
+Source File: linklist_layout\gtl_02.css 
+Stacked, square bullets
+---------------------------------------------------------------------*/
+
+.linklist2
+{
+  list-style-type: square;
+  margin: 0 0 0 18px;
+  padding: 0;
+}
+
+.linklist2 li
+{
+  margin: 0;
+  padding: 0.25em 0 0.2em 0; 
+}/* ------------------------------------------------------------------
+Source File: linklist_layout\gtl_03.css 
+Stacked, horizontal bordered
+---------------------------------------------------------------------*/
+
+.linklist3
+{
+  border-top: solid 1px;
+  border-bottom: solid 1px;
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+}
+
+.linklist3 a
+{
+  padding: 0 0 0 0.25em;
+} 
+
+.linklist3 li
+{
+  border-bottom: solid 1px;
+  padding: 0.41em 0;
+  width: 100%;
+} 
+
+.linklist3 li.last
+{
+  border-bottom: none;
+}
+
+/* ------------------------------------------------------------------
+Source File: linklist_layout\gtl_04.css 
+Stacked, bordered, hoverable
+---------------------------------------------------------------------*/
+
+/* REVIEW: Appears to move when hovered */
+
+.linklist4 
+{
+  border: solid 1px;
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+}
+
+.linklist4 a
+{
+  display: block;
+  padding: 0.41em 0.7em;
+}
+
+.linklist4 a:active,
+.linklist4 a:active span,
+.linklist4 a:hover, 
+.linklist4 a:hover span
+{
+  text-decoration: none;
+}
+
+.linklist4 li 
+{
+  border-bottom: solid 1px;
+}
+
+.linklist4 li.last
+{
+  border-bottom: none;
+}/* ------------------------------------------------------------------
+Source File: linklist_layout\gtl_05.css 
+Stacked, bordered 2, hoverable
+---------------------------------------------------------------------*/
+
+/* REVIEW: Appears to move when hovered */
+
+.linklist5 
+{
+  border: solid 1px;
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+}
+
+.linklist5 a
+{
+  border-left: solid 0.9em;
+  display: block;
+  padding: 0.41em 0.7em;
+  margin: 0;
+}
+
+.linklist5 a:active,
+.linklist5 a:active span,
+.linklist5 a:hover, 
+.linklist5 a:hover span
+{
+  text-decoration: none;
+}
+
+.linklist5 li 
+{
+  border-bottom: solid 1px;
+  display: block;
+}
+
+.linklist5 li.last
+{
+  border-bottom: none;
+}/* ------------------------------------------------------------------
+Source File: linklist_layout\gtl_06.css 
+Horizontal
+---------------------------------------------------------------------*/
+
+.linklist6
+{
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+}
+  
+.linklist6 a
+{
+  white-space: pre;
+}
+
+.linklist6 li 
+{
+  float: left;
+  padding: 0 1.4em 0 0;
+}
+
+.linklist6 li.last
+{
+  padding: 0;
+}/* ------------------------------------------------------------------
+Source File: linklist_layout\gtl_07.css 
+Horizontal, breadcrumb delimiter
+---------------------------------------------------------------------*/
+
+.linklist7
+{
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+}
+  
+.linklist7 a
+{
+  white-space: pre;
+}
+
+.linklist7 li 
+{
+  background-position: 100% 50%;
+  background-repeat: no-repeat;
+  float: left;
+  margin: 0 0.7em 0 0; 
+  padding: 0 1.2em 0 0;
+}
+
+.linklist7 li.last
+{
+  margin: 0;
+  padding: 0;
+}/* ------------------------------------------------------------------
+Source File: linklist_layout\gtl_08.css 
+Horizontal, bullet image delimiter
+---------------------------------------------------------------------*/
+
+.linklist8
+{
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+}
+
+.linklist8 a
+{
+  white-space: pre;
+}
+
+.linklist8 li 
+{
+  background-position: 100% 0.5em;
+  background-repeat: no-repeat;
+  float: left;
+  margin: 0 0.7em 0 0;
+  padding: 0 0.8em 0 0;
+}
+
+.linklist8 li.last
+{
+  margin: 0;
+  padding: 0;
+}/* ------------------------------------------------------------------
+Source File: linklist_layout\gtl_09.css 
+Horizontal, border delimiter
+---------------------------------------------------------------------*/
+
+.linklist9
+{
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+}
+
+.linklist9 a
+{
+  white-space: pre;
+}
+
+.linklist9 li 
+{
+  background-position: 100% 0;
+  background-repeat: repeat-y;
+  float: left;
+  margin: 0 0.7em 2px 0;
+  padding: 0 0.7em 0 0;
+}
+
+.linklist9 li.last
+{
+  margin: 0;
+  padding: 0;
+}/* ------------------------------------------------------------------
+Source File: linklist_layout\gtl_10.css 
+Horizontal, bordered, hoverable
+---------------------------------------------------------------------*/
+
+/* REVIEW: Appears to move when hovered */
+
+.linklist10 
+{
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+  white-space: nowrap;
+}
+
+.linklist10 a
+{
+  display: block;
+  padding: 0.2em 0.7em;
+}
+
+.linklist10 a:active,
+.linklist10 a:active span,
+.linklist10 a:hover, 
+.linklist10 a:hover span
+{
+  text-decoration: none;
+}
+
+.linklist10 li
+{
+  border: solid 1px;
+  border-right: none;
+  display: block;
+  float: left;
+  padding: 0;
+  text-align: center;
+}
+
+.linklist10 li.last
+{
+  border-right: solid 1px;
+  margin-right: 1px;
+}/* ------------------------------------------------------------------
+Source File: linklist_layout\gtl_11.css 
+Horizontal tabs
+---------------------------------------------------------------------*/
+
+/* REVIEW: first tab renders differently when there's not enough width for list */
+
+.linklist11 
+{
+  border-bottom: solid 1px;
+  list-style-type: none;
+  margin: 0;
+  padding: 0.45em 0;
+  width: 100%;
+}
+
+.linklist11 li
+{
+  border: solid 1px;
+  display: inline;
+  margin: -1px 2px 0 0;
+  padding: 0.45em 0.7em;
+  position: relative;
+  white-space: nowrap;
+}
+
+.linklist11 li.selected
+{
+  border-bottom: solid 1px;
+  font-weight: bold;
+  margin: 0 2px 0 0;
+}
+
+.linklist11 big,
+.linklist11 small
+{
+  font-size: 100%;
+}/* ------------------------------------------------------------------
+Source File: linklist_layout\gtl_12.css 
+2 column
+---------------------------------------------------------------------*/
+
+.linklist12 
+{
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+}
+
+.linklist12 li
+{
+  display: block;
+  float: left;
+  margin: 0 1% 0 0;
+  padding: 0.25em 0 0.2em 0; 
+  width: 44%;
+}/* ------------------------------------------------------------------
+Source File: linklist_layout\gtl_13.css 
+3 column
+---------------------------------------------------------------------*/
+
+.linklist13 
+{
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+}
+
+.linklist13 li
+{
+  display: block;
+  float: left;
+  margin: 0 1% 0 0;
+  padding: 0.25em 0 0.2em 0; 
+  width: 29%;
+}/* ------------------------------------------------------------------
+Source File: linklist_layout\gtl_14.css 
+2 column, bullet images
+---------------------------------------------------------------------*/
+
+.linklist14 
+{
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+}
+
+.linklist14 li
+{
+  background-position: 0 0.7em;
+  background-repeat: no-repeat;
+  display: block;
+  float: left;
+  margin: 0 1% 0 0;
+  padding: 0.25em 0 0.2em 9px; 
+  width: 44%;
+}/* ------------------------------------------------------------------
+Source File: linklist_layout\gtl_15.css 
+3 column, bullet images
+---------------------------------------------------------------------*/
+
+.linklist15 
+{
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+}
+
+.linklist15 li
+{
+  background-position: 0 0.7em;
+  background-repeat: no-repeat;
+  display: block;
+  float: left;
+  margin: 0 1% 0 0;
+  padding: 0.25em 0 0.2em 9px; 
+  width: 27%;
+}/* ------------------------------------------------------------------
+Source File: linklist_layout\gtl_16.css 
+Stacked, bullet images
+---------------------------------------------------------------------*/
+
+.linklist16
+{
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+}
+
+.linklist16 li
+{
+  background-position: 0 0.7em;
+  background-repeat: no-repeat;
+  margin: 0;
+  padding: 0.25em 0 0.2em 9px; 
+}/* ------------------------------------------------------------------
+Source File: linklist_layout\gtl_17.css 
+Media Link List
+---------------------------------------------------------------------*/
+
+.linklist17
+{
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+}
+
+.linklist17 li 
+{
+    margin: 0.12em 0;
+}
+
+.linklist17 li 
+{
+  background-position: 0 0.12em;
+  background-repeat: no-repeat;
+  margin: 0;
+  padding: 0.12em 0 0.12em 19px; 
+}
+
+.linklist17 li .media 
+{
+  margin-left: -19px;
+}
+/* ------------------------------------------------------------------
+Source File: linklist_layout\gtl_18.css 
+Horizontal, RTL
+---------------------------------------------------------------------*/
+
+.linklist18
+{
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+  text-align: right;
+}
+  
+.linklist18 a
+{
+  white-space: pre;
+}
+
+.linklist18 li 
+{
+  float: right;
+  padding: 0 0 0 1.4em;
+}
+
+.linklist18 li.last
+{
+  padding: 0;
+}/* ------------------------------------------------------------------
+Source File: linklist_layout\gtl_19.css 
+Horizontal, breadcrumb delimiter, RTL
+---------------------------------------------------------------------*/
+
+.linklist19
+{
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+  text-align: right;
+}
+  
+.linklist19 a
+{
+  white-space: pre;
+}
+
+.linklist19 li 
+{
+  background-position: 0 50%;
+  background-repeat: no-repeat;
+  float: right;
+  margin: 0 0 0 0.7em; 
+  padding: 0 0 0 1.4em;
+}
+
+.linklist19 li.last
+{
+  padding: 0;
+}/* ------------------------------------------------------------------
+Source File: linklist_layout\gtl_20.css 
+Horizontal, bullet image delimiter, RTL
+---------------------------------------------------------------------*/
+
+.linklist20
+{
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+  text-align: right;
+}
+  
+.linklist20 a
+{
+  white-space: pre;
+}
+
+.linklist20 li 
+{
+  background-position: 0.6em 0.5em;
+  background-repeat: no-repeat;
+  float: right;
+  padding: 0 0 0 1.4em;
+}
+
+.linklist20 li.last
+{
+  padding: 0;
+}/* ------------------------------------------------------------------
+Source File: linklist_layout\gtl_21.css 
+Horizontal, border delimiter, RTL
+---------------------------------------------------------------------*/
+
+.linklist21
+{
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+  text-align: right;
+}
+  
+.linklist21 a
+{
+  white-space: pre;
+}
+
+.linklist21 li 
+{
+  background-position: 0 0;
+  background-repeat: repeat-y;
+  float: right;
+  margin: 0 0 2px 0.7em;
+  padding: 0 0 0 0.7em;
+}
+
+.linklist21 li.last
+{
+  margin: 0;
+  padding: 0;
+}/* ------------------------------------------------------------------
+Source File: linknestedlist_layout\gtl_01.css 
+Default
+---------------------------------------------------------------------*/
+
+.nested1 
+{
+  border-bottom: solid 1px;
+}
+
+.nested1 ul
+{
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+}
+
+.nested1 ul li 
+{
+  border-top: solid 1px;
+  clear: left;
+  line-height: 2em;
+  font-weight: bold;
+  padding: 0 0 0 0.35em;
+  margin-top: 2px;
+}
+
+.nested1 ul li.first
+{
+  margin-top: 0;
+}
+
+
+.nested1 ul ul
+{
+  border: none;
+  padding: 0 0 0.4em 0;
+}
+
+.nested1 ul ul li
+{
+  background-position: 100% 0.6em;
+  background-repeat: no-repeat;
+  border: none;  
+  clear: none;
+  float: left;
+  font-weight: normal;
+  line-height: 1.4em;
+  margin: 0 0.7em 0 0;
+  padding: 0 0.8em 0 0;
+}
+
+.nested1 ul ul li.last
+{
+  margin: 0;
+  padding: 0 0 5px 0;
+}
+
+.nested1 ul ul li a
+{
+  white-space: pre;
+}/* ------------------------------------------------------------------
+Source File: linkorderedlist_layout\gtl_01.css 
+Numbers
+---------------------------------------------------------------------*/
+
+.orderedlist1
+{
+  list-style-type: decimal;
+  margin: 0 0 0 3em; /* Override to Characters of Numbering */
+  padding: 0;
+}
+
+.orderedlist1 li 
+{
+  margin: 0;
+  padding: 0.25em 0 0.2em 0; 
+}
+
+/* Override to Characters of Numbering: 
+=======================================
+We default to a left margin that allows for 3 characters of numbering. 
+In other words, for lists containing up to 999 items. This is implemented 
+with a margin of 3em. If your list is limited to 99 or fewer items, you 
+could override the margin to 2em. Likewise, if your limit is 9 or 9999, you 
+could override to 1em or 4em, respectively. *//* ------------------------------------------------------------------
+Source File: linkorderedlist_layout\gtl_02.css 
+Lowercase Letters
+---------------------------------------------------------------------*/
+
+.orderedlist2
+{
+  list-style-type: lower-alpha;
+  margin: 0 0 0 3em; /* Override to Characters of Numbering */
+  padding: 0;
+}
+
+.orderedlist2 li 
+{
+  margin: 0;
+  padding: 0.25em 0 0.2em 0; 
+}
+
+/* Override to Characters of Numbering: 
+=======================================
+We default to a left margin that allows for 3 characters of numbering. 
+In other words, for lists containing up to 999 items. This is implemented 
+with a margin of 3em. If your list is limited to 99 or fewer items, you 
+could override the margin to 2em. Likewise, if your limit is 9 or 9999, you 
+could override to 1em or 4em, respectively. *//* ------------------------------------------------------------------
+Source File: linkorderedlist_layout\gtl_03.css 
+Uppercase Letters
+---------------------------------------------------------------------*/
+
+.orderedlist3
+{
+  list-style-type: upper-alpha;
+  margin: 0 0 0 3em; /* Override to Characters of Numbering */
+  padding: 0;
+}
+
+.orderedlist3 li 
+{
+  margin: 0;
+  padding: 0.25em 0 0.2em 0; 
+}
+
+/* Override to Characters of Numbering: 
+=======================================
+We default to a left margin that allows for 3 characters of numbering. 
+In other words, for lists containing up to 999 items. This is implemented 
+with a margin of 3em. If your list is limited to 99 or fewer items, you 
+could override the margin to 2em. Likewise, if your limit is 9 or 9999, you 
+could override to 1em or 4em, respectively. *//* ------------------------------------------------------------------
+Source File: linkorderedlist_layout\gtl_04.css 
+Lowercase Roman Numerals
+---------------------------------------------------------------------*/
+
+.orderedlist4
+{
+  list-style-type: lower-roman;
+  margin: 0 0 0 3em; /* Override to Characters of Numbering */
+  padding: 0;
+}
+
+.orderedlist4 li 
+{
+  margin: 0;
+  padding: 0.25em 0 0.2em 0; 
+}
+
+/* Override to Characters of Numbering: 
+=======================================
+We default to a left margin that allows for 3 characters of numbering. 
+In other words, for lists containing up to 999 items. This is implemented 
+with a margin of 3em. If your list is limited to 99 or fewer items, you 
+could override the margin to 2em. Likewise, if your limit is 9 or 9999, you 
+could override to 1em or 4em, respectively. *//* ------------------------------------------------------------------
+Source File: linkorderedlist_layout\gtl_05.css 
+Uppercase Roman Numerals
+---------------------------------------------------------------------*/
+
+.orderedlist5
+{
+  list-style-type: upper-roman;
+  margin: 0 0 0 3em; /* Override to Characters of Numbering */
+  padding: 0;
+}
+
+.orderedlist5 li 
+{
+  margin: 0;
+  padding: 0.25em 0 0.2em 0; 
+}
+
+/* Override to Characters of Numbering: 
+=======================================
+We default to a left margin that allows for 3 characters of numbering. 
+In other words, for lists containing up to 999 items. This is implemented 
+with a margin of 3em. If your list is limited to 99 or fewer items, you 
+could override the margin to 2em. Likewise, if your limit is 9 or 9999, you 
+could override to 1em or 4em, respectively. *//* ------------------------------------------------------------------
+Source File: navigation_layout\gtl_01.css 
+Vertical, nested support
+---------------------------------------------------------------------*/
+
+.nav1 a
+{
+  display: block;
+  margin: 0 0 0 0.5em;
+  padding: 0.2em 0;
+}
+
+.nav1 a:hover
+{
+  text-decoration: underline;
+}
+
+.nav1 li 
+{
+  border-top: solid 1px;
+  line-height: 1.3em;
+}
+
+.nav1 li.first
+{
+  border-top: none;
+}
+
+.nav1 li.last
+{
+  border-bottom: solid 1px;
+}
+
+.nav1 ul ul li.last 
+{
+  border-bottom: none;
+}
+
+.nav1 li.first
+{
+    border-top: solid 6px;
+}
+
+.nav1 ul ul li.first
+{
+    border-top: none;
+}
+
+.nav1 ul
+{
+  list-style-type: none;
+  margin: 0 0.5em 0 0;
+  padding: 0 0 0 0.5em;
+}
+
+.nav1 ul ul
+{
+  margin: 0;
+  padding: 0 0 0 1em;
+}
+
+.nav1 ul ul li
+{
+  border: none;  
+}
+/* ------------------------------------------------------------------
+Source File: navigation_layout\gtl_01.css 
+Horizontal, No Nested Support
+---------------------------------------------------------------------*/
+
+.nav2 ul
+{
+  background-repeat: repeat-x;
+  border-top: solid 1px;
+  border-bottom: solid 1px;
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+}
+
+.nav2 li 
+{
+  background-position: 100% 0;
+  background-repeat: repeat-y;
+  display: inline; 
+  line-height: 2em;
+}
+ 
+.nav2 li a
+{
+    padding: 0 1em 0 1em;
+}
+ 
+.nav2 ul ul
+{
+  display: none;
+}
+
+.nav2 li.first
+{
+    margin-left: 0.5em;
+}
+
+.nav2 li.selected
+{
+    border: solid 1px;
+    border-bottom: none;
+    background-image: none;
+    font-weight: bold;
+    padding: 0.2em 0 0.5em 0;
+}
+
+.nav2 li.pretab
+{
+    background-image: none;
+}
+/* ------------------------------------------------------------------
+Source File: navigation_layout\gtl_03.css 
+Horizontal, nested support
+---------------------------------------------------------------------*/
+.nav3 ul
+{
+    border-bottom: solid 1px;
+}
+
+.nav3 li a 
+{
+    background-position: 100% 0;
+    background-repeat: repeat-y;
+    padding: 0 1em 0 0.7em;
+    margin: 0;
+}
+
+.nav3 li.expanded a,
+.nav3 li.selected a,
+.nav3 li.notselected a  
+{
+    padding: 0 0.7em;
+}
+
+.nav3 ul ul li a,
+.nav3 ul li.expanded ul li a, 
+.nav3 ul li.selected ul li a,
+.nav3 ul li.notselected ul li a  
+{
+    margin: 0 0.5em;
+    padding: 0;
+}
+
+.nav3 ul li ul li.first a 
+{
+    margin-left: 0;
+    padding-left: 0.7em;
+}
+
+.nav3 li
+{
+    display: inline;
+    line-height: 1.7em;
+    padding: 0.25em 0;
+}
+
+.nav3 li.first 
+{
+    margin-left: 0.2em;
+}
+
+.nav3 li.expanded,
+.nav3 li.selected,
+.nav3 li.notselected
+{
+     font-weight: bold;
+}
+
+.nav3 li.selected a,
+.nav3 li.notselected a
+{
+    border: solid 1px;
+    background-image: none;
+    padding-bottom: 0.3em;
+    position: relative;
+    z-index: 10; /* review: good idea? */
+}
+
+.nav3 li.selected li a,
+.nav3 li.notselected li a
+{
+    border: none;
+}
+
+.nav3 li li.selected  a
+{
+    font-weight: normal;
+    border: none;
+}
+
+.nav3 li.pretab
+{
+    background-image: none;
+}
+
+.nav3 ul ul li
+{
+    font-weight: normal;
+    margin: 0;
+    padding: 0;
+}
+
+.nav3 ul ul li.first a 
+{
+    margin-left: 0;
+    padding-left: 0.7em;
+}
+
+.nav3 ul
+{
+    border-top: solid 1px;
+    display: block;
+    float: left;
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    width: 100%;
+}
+
+.nav3 ul ul
+{
+    border-top: solid 1px;
+    border-bottom: none;
+}/* ------------------------------------------------------------------
+Source File: networkfooter_layout\gtl_01.css 
+---------------------------------------------------------------------*/
+
+.msnfoot1
+{
+    padding-top: 0.6em;
+}
+
+.msnfoot1 .primary li
+{
+    float: left;
+    padding: 0 1.4em 0 0;
+}
+
+.msnfoot1 .secondary
+{
+    text-align: right;
+}
+
+.msnfoot1 .secondary a
+{
+    white-space: pre;
+}
+
+.msnfoot1 .secondary li
+{
+    float: right;
+    padding: 0 0 0 1.4em;
+}
+
+.msnfoot1 ul
+{
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+}
+
+.msnfoot1 ul li.last
+{
+    padding: 0;
+}
+
+.msnfoot1 .copyright
+{
+    background-position: 100% 50%; /* image is 123x20 */
+    background-repeat: no-repeat; /* image is 123x20 */
+    clear: both;
+    float: right;
+    margin-top: 1.5em;
+}
+
+.msnfoot1 .copyright span
+{
+    border-right: solid 1px;
+    display: block;
+    line-height: 20px;
+    margin-right: 133px;
+    padding-right: 10px;
+}
+/* ------------------------------------------------------------------
+Source File: networkheader_layout\gtl_01.css 
+header to spec 
+---------------------------------------------------------------------*/
+#head .parent.chrome6 .child
+{
+    margin: 0;
+}
+
+.msnhead1 a img
+{
+    border: none;
+}
+
+#big3
+{
+    float: right;
+}
+
+.msnhead1 .linklist9 li 
+{
+    margin: 0.5em 0.7em 0 0;
+}
+
+#xnav
+{
+    list-style-type: none;
+    margin: 0 0 0 4px;
+    padding: 0;
+}
+
+#xnav li
+{
+    background-position: 0 50%;
+    border: solid 1px;
+    display: inline;
+    line-height: 2.6em;
+    margin: 0 4px 0 0;
+    padding: 0.25em 0.60em 0.35em 0.8em;
+}
+
+#xnav li.empty 
+{
+    display: none;
+}
+
+#xnav li.last
+{
+    background-position: 0 0;
+    background-repeat: repeat-x;
+    border: solid 1px;
+    border-bottom: none;
+    padding-bottom: 0.35em;
+    position: relative;
+    z-index: 10;
+}
+
+#xnav li a.collapse
+{
+    background-position: 100% 34%;
+    background-repeat: no-repeat;
+    padding-right: 1.35em;
+}
+
+#xnav li a.expand 
+{
+    background-position: 100% 65%;
+    background-repeat: no-repeat;
+    padding-right: 1.35em;
+}
+
+#xnav li.selected
+{
+    background-position: 0 50%;
+}
+
+/* ------------------------------------------------------------------
+More link "expanded" styles
+---------------------------------------------------------------------*/
+#more
+{
+    border: solid 1px;
+    margin: -0.4em 2px 0 2px;
+    padding: 0.35em 10px 0.6em 0;
+    position: relative;
+    z-index: 5; /* review:  good idea? */
+}
+
+#more ul
+{
+    float: left;
+    margin: 0 1% 0 0;
+}
+
+.msnhead1 .col2 ul
+{
+    width: 38%;
+}
+
+.msnhead1 .col3 ul
+{
+    width: 25.5%;
+}
+
+.msnhead1 .col5 ul
+{
+    width: 15%;
+}
+ .msnhead1 .col6 ul
+ {
+    width: 12%;
+}
+
+.msnhead1 .col4 ul,
+#more ul.linkedimglinklist1
+{
+    width: 18.5%;
+}
+
+#more .linklist1
+{
+    padding-top: 0.2em;
+}
+
+#more .linklist1 li
+{
+    line-height: 0.9em; 
+}
+
+#more .linklist1 li img,
+#more .linkedimglinklist1 li img
+{
+     vertical-align: text-bottom;
+}
+
+#more ul li.first
+{
+    margin-left: 0; /*overrides #xnav li.first */
+}
+
+#more .linkedimglinklist1,
+#more .linkedimglinklist1 li,
+#more .linkedimglinklist1 li img
+{
+    margin: 0;
+}
+
+#more .linkedimglinklist1
+{
+    font-weight: bold;
+    margin-top: -0.2em;
+}
+
+/* ------------------------------------------------------------------
+brand div
+---------------------------------------------------------------------*/
+
+#brand
+{
+    background-position: 0 0;
+    background-repeat: no-repeat;
+    height: 9.85ex;
+}
+
+#brand #optlinks
+{
+    float: right;
+    margin: 3.3em 0.7em 0 0;
+    text-align: right;
+}
+
+/* ------------------------------------------------------------------
+logo
+---------------------------------------------------------------------*/
+
+#logo
+{
+    float: left;
+    padding-top: 1.2em;
+    width: 39%;
+}
+
+#logo img
+{
+    float: left;
+    padding-left: 0;
+    width: 118px;
+}
+
+#logo .name
+{
+    float: left;
+    font: normal 200% "Segoe UI", tahoma, arial, sans-serif;
+    line-height: 0.9em;
+    padding: 0.7em 0 0.2em 0;
+    width: 61%; /* this allows FF to wrap the link under itself rather than returning the link under the logo img */
+}
+
+/* ------------------------------------------------------------------
+form
+---------------------------------------------------------------------*/
+
+#search
+{
+    margin-top: 2.5em;
+    float: left;
+
+}
+
+.msnhead1 .linklist9 li
+{
+    background-position: 100% 0;
+    background-repeat: repeat-y;
+}
+
+#head .linklist9 li.last
+{
+    background-image: none;
+}
+
+#search label
+{
+    display: none;
+}
+
+#q /* search textbox */
+{
+    background: #fff url(../img/shadow2.gif) repeat-y 100% 0;
+    display: block;
+    float: left;
+    padding: 3px;
+    width: 208px;
+}
+
+#site, /* site search button */
+#web /* web search button */
+{
+    background: #fff url(../img/search2.gif) repeat-x 0 45%;
+    color: #07519a;
+    padding: 2px;
+}
+
+#site /* site search button */
+{
+    margin-right: 4px;
+}/* ------------------------------------------------------------------
+Source File: richtext_layout\gtl_01.css 
+Rich text standard layout
+---------------------------------------------------------------------*/
+
+.richtext a,
+.richtext a:link,
+.richtext a:visited
+{
+  text-decoration: underline;
+}
+
+.richtext cite,
+.richtext dfn
+{
+	font-style: normal;
+}
+
+.richtext h4
+{
+    background-color: transparent;
+    color: #333;
+    line-height: 1.2em;
+	margin: 0 0 3px 0;
+	padding-top: 5px;
+}
+
+.richtext p
+{
+	line-height: 1.2em;
+	margin: 0 0 1em 0;
+}
+
+.richtext span.custom 
+{
+    background-color: transparent;
+    color: #e85f17;
+}/* ------------------------------------------------------------------
+Source File: article_layout\gtl_01.css 
+Article standard layout
+---------------------------------------------------------------------*/
+
+.article a,
+.article a:link,
+.article a:visited
+{
+  text-decoration: underline;
+}
+
+.article cite,
+.article dfn
+{
+	font-style: normal;
+}
+
+.article h4
+{
+    background-color: transparent;
+    color: #333;
+    line-height: 1.2em;
+	margin: 0 0 3px 0;
+	padding-top: 5px;
+}
+
+.article p
+{
+	line-height: 1.2em;
+	margin: 0 0 1em 0;
+}
+
+.article span.custom 
+{
+    background-color: transparent;
+    color: #e85f17;
+}/* ------------------------------------------------------------------
+Source File: simpleform_layout\gtr_01.css 
+Stacked, button on same line as input
+---------------------------------------------------------------------*/
+
+.simple1,
+.simple1 p
+{
+  margin: 0;
+  padding: 0;
+}
+
+.simple1 cite
+{
+  font-style: normal;
+}
+
+.simple1 cite,
+.simple1 label
+{
+  display: block;
+}
+
+.simple1 cite,
+.simple1 div
+{
+  margin: 0.5em 0 0 0;
+}
+
+.simple1 input.button
+{
+  margin: 0 0 0 0.2em;
+}/* ------------------------------------------------------------------
+Source File: simpleform_layout\gtr_02.css 
+Stacked, button on same line as input, fields indented
+---------------------------------------------------------------------*/
+
+.simple2,
+.simple2 p
+{
+  margin: 0;
+  padding: 0;
+}
+
+.simple2 cite
+{
+  font-style: normal;
+  margin: 0.5em 0 0 -0.9em;
+}
+
+.simple2 cite,
+.simple2 label
+{
+  display: block;
+}
+
+.simple2 div
+{
+  margin: 0.5em 0 0 0.9em;
+}
+
+.simple2 input.button
+{
+  margin: 0 0 0 0.2em;
+}/* ------------------------------------------------------------------
+Source File: simpleform_layout\gtr_03.css 
+Stacked, fields indented
+---------------------------------------------------------------------*/
+
+.simple3,
+.simple3 p
+{
+  margin: 0;
+  padding: 0;
+}
+
+.simple3 cite
+{
+  font-style: normal;
+  margin: 0.5em 0 0 -0.9em;
+}
+
+.simple3 cite,
+.simple3 input,
+.simple3 label
+{
+  display: block;
+}
+
+.simple3 div
+{
+  margin: 0.5em 0 0 0.9em;
+}
+
+.simple3 input.button
+{
+  margin: 0.2em 0 0 0;
+}/* ------------------------------------------------------------------
+Source File: simpleform_layout\gtr_04.css 
+Stacked, label, button and attribution on same line as input
+---------------------------------------------------------------------*/
+
+.simple4,
+.simple4 p
+{
+  margin: 0;
+  padding: 0;
+}
+
+.simple4 cite
+{
+  font-style: normal;
+  margin: 0 0 0 0.6em;
+}
+
+.simple4 div
+{
+  margin: 0.5em 0;
+}
+
+.simple4 input.button
+{
+  margin: 0 0 0 0.2em;
+}/* ------------------------------------------------------------------
+Source File: simpleform_layout\gtr_05.css 
+Stacked, label and button on same line as input
+---------------------------------------------------------------------*/
+
+.simple5,
+.simple5 p
+{
+  margin: 0;
+  padding: 0;
+}
+
+.simple5 cite
+{
+  display: block;
+  font-style: normal;
+}
+
+.simple5 cite,
+.simple5 div
+{
+  margin: 0.5em 0 0 0;
+}
+
+.simple5 input.button
+{
+  margin: 0 0 0 0.2em;
+}/* ------------------------------------------------------------------
+Source File: simpleform_layout\gtr_06.css
+Stacked, label and button on same line as input, button background image
+---------------------------------------------------------------------*/
+
+.simple6,
+.simple6 p
+{
+    margin: 0;
+    padding: 0;
+}
+
+.simple6 cite
+{
+    display: block;
+    font-style: normal;
+}
+
+.simple6 cite,
+.simple6 div
+{
+    margin: 0.5em 0 0 0;
+}
+
+.simple6 input.button
+{
+    background-image: url(../img/search.gif);
+    background-position: 0 45%;
+    background-repeat: repeat;
+    border: solid 1px;
+    margin: 0 0 0 0.2em;
+    vertical-align: bottom;
+}/* ------------------------------------------------------------------
+Source File: simpleform_layout\gtr_07.css 
+Stacked
+---------------------------------------------------------------------*/
+
+.simple7,
+.simple7 p
+{
+  margin: 0;
+  padding: 0;
+}
+
+.simple7 cite
+{
+  font-style: normal;
+}
+
+.simple7 cite,
+.simple7 input,
+.simple7 label
+{
+  clear: left;
+  display: block;
+}
+
+.simple7 cite,
+.simple7 div
+{
+  margin: 0.5em 0 0 0;
+}
+
+.simple7 input.button
+{
+  margin: 0.2em 0 0 0;
+}/* ------------------------------------------------------------------
+Source File: SingletonList_layout\gtl_01.css 
+Stacked, bullet images
+---------------------------------------------------------------------*/
+
+.singlelist1
+{
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+}
+
+.singlelist1 li
+{
+  background-position: 0 0.7em;
+  background-repeat: no-repeat;
+  padding: 0.25em 0 0.2em 9px; 
+}/* ------------------------------------------------------------------
+Source File: SingletonList_layout\gtl_02.css 
+Stacked
+---------------------------------------------------------------------*/
+
+.singlelist2 
+{
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+}
+
+.singlelist2 li 
+{
+  padding: 0.25em 0 0.2em 0; 
+}/* ------------------------------------------------------------------
+Source File: SingletonList_layout\gtl_03.css 
+Stacked, square bullets
+
+Note:  this list option should only be used with abstract and link examples ?
+---------------------------------------------------------------------*/
+
+.singlelist3
+{
+  list-style-type: square;
+  margin: 0 0 0 18px;
+  padding: 0;
+}
+
+.singlelist3 li
+{
+  padding: 0.25em 0 0.2em 0; 
+}/* ------------------------------------------------------------------
+Source File: SingletonList_layout\gtl_04.css 
+Horizontal, bullet image delimiter
+---------------------------------------------------------------------*/
+
+.singlelist4
+{
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+}
+
+.singlelist4 a
+{
+  white-space: pre;
+}
+
+.singlelist4 li 
+{
+  background-position: 100% 0.7em;
+  background-repeat: no-repeat;
+  float: left;
+  margin: 0 0.7em 0 0;
+  padding: 0.25em 9px 0.2em 0;
+}
+
+.singlelist4 li.last
+{
+  padding-right: 0;
+}/* ------------------------------------------------------------------
+Source File: SingletonList_layout\gtl_05.css 
+Horizontal
+---------------------------------------------------------------------*/
+
+.singlelist5
+{
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+}
+  
+.singlelist5 li 
+{
+  float: left;
+  padding: 0.25em 1.4em 0.2em 0;
+}
+
+.singlelist5 li.last
+{
+  padding-right: 0;
+}/* ------------------------------------------------------------------
+Source File: linknestedlist_layout\gtl_02.css 
+Site Maps
+---------------------------------------------------------------------*/
+.sitemaplinks1 ul
+{
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+}
+
+.sitemaplinks1 li
+{
+  background-position: 0 0.7em;
+  background-repeat: no-repeat;
+  padding: 0.25em 0 0.2em 9px; 
+}
+
+.sitemaplinks1 ul ul
+{
+  margin: 0;
+  padding: 0 0 0 1em;
+}
+
+.sitemaplinks1 ul ul li
+{
+  padding: 0.25em 0 0.2em 0; 
+}
+
+.sitemaplinks1 ul ul li.last
+{
+    padding: 0.25em 0 0 0; 
+}/* ------------------------------------------------------------------
+Source File: slideplayer_layout\gtl_01.css 
+Slideshow Player
+---------------------------------------------------------------------*/
+.slides .parent
+{
+    border: solid 1px;
+}
+
+.slides.player1 .parent,
+.slides.player4 .parent
+{
+    border-top: none;
+    margin-top: 0;
+}
+
+.slides.player2 .parent
+ {
+    border-bottom: none;
+ }
+ 
+.slides .controls
+{
+    margin: 12px 6px;
+    padding: 0;
+}
+
+.slides .controls.after 
+{
+    margin-top: -12px;
+}
+
+.slides .controls span 
+{
+    margin: 0 0.5em;
+}
+
+.slides .controls .next,
+.slides .controls .prev
+{
+    display: block;
+    float: left;
+    width: 50%;
+}
+
+.slides .controls .next 
+{
+    text-align: right;
+}
+
+.slides .count
+{
+    margin: 6px 0 0 0;
+    padding: 0.2em 0;
+}
+
+.slides.collapsed h2
+{
+    display: none;
+    position: static;
+}
+
+.slides.collapsed .controls 
+{
+    margin: 0 6px;
+}
+
+.player2 .chrome5 h2
+{
+    border: none;
+}
+
+.player1 .controls,
+.player2 .controls,
+.player4 .controls
+{
+    background-repeat: repeat-x;
+    border: solid 1px;
+    padding: 3px 6px;
+}
+
+.player4 .controls
+{
+    border-bottom: none;
+}
+
+.slides.chrome1 .child
+{
+    margin: 0;
+    padding: 0;
+}
+
+.slides.player3 
+{
+    padding-top: 1.8em;
+    position: relative;
+}
+
+.slides.player3  .parent
+{
+    border: none;
+}
+
+.slides.player3 .controls,
+.slides.player3 .count 
+{
+    left: 0;
+    margin: 0;
+    padding: 0 6px;
+    position: absolute;
+    top: 0;
+    width: 45%;
+}
+
+.slides.player3 .controls 
+{
+    left: auto;
+    right: 0;
+    text-align: right;
+}
+
+.slides.player3 .controls .next,
+.slides.player3 .controls .prev
+{
+    display: inline;
+    float: none;
+    padding: 0 0.75em;
+    width: auto;
+}
+
+.slides.player3 .controls .next
+{
+    padding-right: 0;
+    border-left: solid 1px;
+}
+
+#wrapper .slides.player3 h2
+{
+    position: static;
+}
+
+#slides4 .controls
+{
+    padding-top: 6px;
+    padding-bottom: 6px;
+}
+
+﻿/* ------------------------------------------------------------------
+Source File: inlinevideov2_layout\gtl_01.css 
+default inlinevideo v2 layout
+---------------------------------------------------------------------*/
+.video1 a.ad img
+{
+	border: none;
+	display: block;
+	text-align: center;
+}
+
+.video1 a.linkback
+{
+	background-position: 100% 0;
+	background-repeat: repeat-y; 
+	line-height: 2em;
+	margin: 0 0.7em 0 0;
+	padding: 0 0.7em 0 0;
+}
+
+.video1 a.linkback.last
+{
+	background-image: none;
+	margin: 0;
+	padding: 0;
+}
+
+.video1 h3
+{
+	padding-bottom: 2px;
+}
+
+/*
+     FILE ARCHIVED ON 20:00:33 Jul 11, 2011 AND RETRIEVED FROM THE
+     INTERNET ARCHIVE ON 12:48:33 Nov 22, 2026.
+     JAVASCRIPT APPENDED BY WAYBACK MACHINE, COPYRIGHT INTERNET ARCHIVE.
+
+     ALL OTHER CONTENT MAY ALSO BE PROTECTED BY COPYRIGHT (17 U.S.C.
+     SECTION 108(a)(3)).
+*/
+/*
+playback timings (ms):
+  capture_cache.get: 1.285
+  load_resource: 72.773
+  PetaboxLoader3.resolve: 52.043
+  PetaboxLoader3.datanode: 19.397
+*/

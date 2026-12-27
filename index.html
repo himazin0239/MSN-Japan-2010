@@ -1,0 +1,1553 @@
+﻿<html xml:lang="ja-jp" xmlns="http://www.w3.org/1999/xhtml" style="--wm-toolbar-height: 1px;" lang="ja-jp">
+
+<head>
+  <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=7">
+  <link rel="SHORTCUT ICON" href="./img/favicon.ico" type="image/x-icon">
+  <meta name="ROBOTS" content="NOODP">
+  <meta name="description" content="Hotmail (ホットメール）、Messenger (メッセンジャー)、ニュースなど　－　総合ポータルサイト MSN Japan">
+  <meta name="keywords" content="MSN, Hotmail, Messenger, ホットメール, メッセンジャー">
+  <title>MSN Japan</title>
+  <style type="text/css">
+    @import url("./sitedata/css/jphp.css");
+    @import url("./sitedata/css/ovr.css");
+  </style>
+  <link type="text/css" rel="stylesheet" id="csslink" href="./sitedata/css/blu.css">
+  <style type="text/css" id="seasonalHeader">
+    body {
+      background-image: none;
+      /* background: url(./img/A9638BE17356BFEB5276F8F3B8CC.jpg); */
+      background-color: #fff;
+      background-repeat: no-repeat;
+      background-position: center top
+    }
+
+    #header .col1 .c1 {
+      background-image: url(./sitedata/img/243CBC933ED03B45CA91CBC992738A.jpg)
+        /* background-image: url(./img/AA57BD5E166D3EDF8B98949E4AF46.jpg); */
+    }
+  </style>
+  <script type="text/javascript">
+    function updateSeasonalBackground() {
+      var now = new Date();
+      var month = now.getMonth();
+
+      if (month == 11) {
+        document.body.style.backgroundImage =
+          "url('./sitedata/img/A9638BE17356BFEB5276F8F3B8CC.jpg')";
+
+        var header = document.getElementById("header");
+
+        if (header) {
+          var col1 = header.getElementsByTagName("div");
+
+          for (var i = 0; i < col1.length; i++) {
+            if (col1[i].className == "c1") {
+              col1[i].style.backgroundImage =
+                "url('./sitedata/img/AA57BD5E166D3EDF8B98949E4AF46.jpg')";
+              break;
+            }
+          }
+        }
+      }
+    }
+
+    updateSeasonalBackground();
+  </script>
+
+  <style type="text/css">
+    /* MSNニュース表示欄。既存の .photolistset / .list には影響させない */
+    #slide1 .news-box {
+      width: 100%;
+      overflow: hidden;
+    }
+
+    #slide1 .news-image {
+      float: left;
+      width: 156px;
+      margin: 0 12px 6px 0;
+      padding: 0;
+    }
+
+    #slide1 .news-image img {
+      display: block;
+      width: 156px;
+      height: 120px;
+      border: 0;
+    }
+
+    #slide1 .news-noimage {
+      width: 156px;
+      height: 120px;
+      line-height: 120px;
+      text-align: center;
+      background: #e0e0e0;
+      color: #888;
+      font-size: 12px;
+      border: 1px solid #c8c8c8;
+      display: block;
+    }
+
+    #slide1 .news-list {
+      margin-left: 168px;
+      padding: 0;
+      overflow: hidden;
+    }
+
+    #slide1 .news-list a {
+      display: block;
+      width: 100%;
+      height: 16px;
+      line-height: 16px;
+      margin: 0 0 1px 0;
+      padding: 0;
+      font-size: 12px;
+      color: #0066a7;
+      text-decoration: none;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      word-wrap: normal;
+    }
+
+    #slide1 .news-list a:hover {
+      text-decoration: underline;
+    }
+
+    #slide1 .news-list a.main {
+      height: 18px;
+      line-height: 18px;
+      font-size: 14px;
+      font-weight: bold;
+      margin-bottom: 1px;
+    }
+
+    #slide1 .news-loading,
+    #slide1 .news-error {
+      font-size: 12px;
+      color: #666;
+      padding: 4px;
+    }
+
+    #slide1 .news-clear {
+      clear: both;
+      height: 0;
+      overflow: hidden;
+    }
+  </style>
+</head>
+
+<body>
+  <div id="wrapper" class="page7 region9">
+    <div id="head">
+      <div id="promo" class="parent chrome1 triple1 cf">
+        <div class="child c1 first"><span>[PR]</span>
+          <div class="advertisement" id="ad1">
+          </div>
+        </div>
+        <div id="date" class="child c2">
+          <div class="link">
+            <div id="dateDisplay"></div>
+            <script type="text/javascript">
+              function updateClock() {
+                var now = new Date();
+
+                var year = now.getFullYear();
+                var month = now.getMonth() + 1;
+                var day = now.getDate();
+
+                var hours = now.getHours();
+                var minutes = now.getMinutes();
+                var seconds = now.getSeconds();
+
+                var weekdays = ["日", "月", "火", "水", "木", "金", "土"];
+
+                if (minutes < 10) minutes = "0" + minutes;
+                if (seconds < 10) seconds = "0" + seconds;
+
+                var dateText =
+                  year + "年" +
+                  month + "月" +
+                  day + "日(" +
+                  weekdays[now.getDay()] + ")";
+
+                var element = document.getElementById("dateDisplay");
+
+                if (element) {
+                  element.innerHTML = dateText;
+                }
+              }
+
+              updateClock();
+              window.setInterval(updateClock, 1000);
+            </script>
+          </div>
+        </div>
+        <div id="rhpt" class="child c3 last">
+          <ul>
+            <li id="signin"><a class="dMSNME_1">サインイン</a></li>
+            <li class="setdefault"><a id="rpt" title="rhtad">はできません</a></li>
+          </ul>
+        </div>
+      </div>
+      <div id="header" class="cf">
+        <div id="msnlogo" class="col1">
+          <div id="logo" class="child c1 first" title="MSN Japan"></div>
+          <div class="hide" id="logonavid"><span class="closenav">Japan</span></div>
+        </div>
+        <div class="col2">
+          <div id="vtl" class="child c1">
+            <ul class="linklist9 cf">
+              <li class="first selected"><a href="https://www.bing.com/search?q=&amp;mkt=ja-jp">ウェブ</a>
+              </li>
+              <li><a href="https://www.bing.com/images/search?q=&amp;FORM=MSNH&amp;mkt=ja-jp">画像</a>
+              </li>
+              <li><a href="https://www.bing.com/video/search?q=&amp;FORM=MSNH&amp;mkt=ja-jp">動画</a>
+              </li>
+              <li><a href="https://www.bing.com/maps/default.aspx?q=&amp;mkt=ja-JP">地図</a>
+              </li>
+            </ul>
+          </div>
+          <div id="sbmt" class="child c2">
+            <div class="kvlc" xmlns:cp.request="urn:CP.Request"></div>
+            <div class="kvwrap" xmlns:cp.request="urn:CP.Request">
+              <form action="https://www.bing.com/search" method="get" class="simple1" id="srchfrm">
+                <div class="frmwrp"><input id="f1" type="text" name="q" size="35" maxlength="150" accesskey="S" value=""
+                    class="" title=""><input type="hidden" name="FORM" value="MSNH69"><input type="submit"
+                    class="button" value=""></div>
+              </form>
+            </div>
+            <div class="kvrc" xmlns:cp.request="urn:CP.Request"></div>
+          </div>
+          <div id="kwrd" class="child c3">
+            <ul class="linklist6 cf">
+              <li class="first"><strong style="color: #fff;">気になる言葉：</strong>
+              </li>
+              <li><a href="https://www.bing.com/search?q=Windows+7&amp;FORM=JPPOPU&amp;cc=jp">Windows 7</a>
+              </li>
+              <li><a href="https://www.bing.com/search?q=iPhone+4&amp;FORM=JPPOPU&amp;cc=jp">iPhone 4</a>
+              </li>
+              <li><a href="https://www.bing.com/search?q=Microsoft&amp;FORM=JPPOPU&amp;cc=jp">Microsoft</a>
+              </li>
+              <li><a href="https://www.bing.com/search?q=Roblox&amp;FORM=JPPOPU&amp;cc=jp">Roblox</a>
+              </li>
+            </ul>
+          </div>
+        </div>
+        <div class="col3">
+          <div id="big3" class="child c1">
+            <ul class="linkedimglinklist18 cf">
+              <li class="first"><a href="http://mail.live.com/ " id="mainicon"><img
+                    src="./sitedata/img/24FAC1B3F52F2AAEDBA6F6A6D3456.gif" alt="Hotmail" width="40"
+                    height="52"><span>Hotmail</span></a></li>
+              <li><a href="https://onedrive.live.com/"><img src="./sitedata/img/373D7D59BAACDDD27CDE3B1C5DF.gif" alt="SkyDrive"
+                    width="40" height="52"><span>SkyDrive</span></a></li>
+              <li class="last"><a
+                  href="https://explore.microsoft.com/ja-jp/edge"><img
+                    src="./sitedata/img/B35AEA3183A0C24131CBE66F494A7.gif"
+                    alt="MSN版IE8" width="40" height="52"><span><small>MSN版IE8</small></span></a></li>
+            </ul>
+          </div>
+          <div id="toolbar3" class="cf">
+            <div id="om" class="child c2">
+              <h3>ページオプション</h3>
+            </div>
+          </div>
+          <div id="index" class="slink">
+            <div class="link"><a href="./sitemap/index.html">サービス一覧</a>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div id="navcontent" class="parent chrome5 single1 hide">
+        <div class="child c1 first msn">
+          <h3>他の MSN サイト</h3>
+          <ul class="linklist6 cf">
+            <li class="first"><a href="https://web.archive.org/web/20100529194316/http://www.msn.com/?st=1">米国版 MSN
+                ホーム</a></li>
+            <li class="last"><a href="#"></a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <div id="page">
+      <div id="nav">
+        <div id="navi" class="parent chrome1 single1">
+          <div class=" nvbg cf">
+            <div class="first"><span id="navctg1"><strong>知る</strong></span>
+              <div class="navctg1">
+                <ul>
+                  <li><a href="https://web.archive.org/web/20100529194316/http://sankei.jp.msn.com/">ニュース</a></li>
+                  <li><a href="https://web.archive.org/web/20100529194316/http://sports.jp.msn.com/">スポーツ</a></li>
+                  <li><a href="https://web.archive.org/web/20100529194316/http://money.jp.msn.com/">マネー</a></li>
+                  <li><a href="https://web.archive.org/web/20100529194316/http://weather.jp.msn.com/">天気</a></li>
+                  <li class="last"><a
+                      href="https://web.archive.org/web/20100529194316/http://fortune.jp.msn.com/">占い</a></li>
+                </ul>
+              </div><span id="navctg2"><strong>楽しむ</strong></span>
+              <div class="navctg2">
+                <ul>
+                  <li><a href="https://web.archive.org/web/20100529194316/http://entertainment.jp.msn.com/">エンタメ</a>
+                  </li>
+                  <li><a href="https://web.archive.org/web/20100529194316/http://video.jp.msn.com/">動画</a></li>
+                  <li><a href="https://web.archive.org/web/20100529194316/http://movies.jp.msn.com/">映画</a></li>
+                  <li><a href="https://web.archive.org/web/20100529194316/http://music.jp.msn.com/">音楽</a></li>
+                  <li><a href="https://web.archive.org/web/20100529194316/http://tv.jp.msn.com/">TV</a></li>
+                  <li class="last"><a href="https://web.archive.org/web/20100529194316/http://games.msn.co.jp/">ゲーム</a>
+                  </li>
+                </ul>
+              </div><span id="navctg3"><strong>買う</strong></span>
+              <div class="navctg3">
+                <ul>
+                  <li><a
+                      href="https://web.archive.org/web/20100529194316/http://www.bingshopping.jp/?FORM=JPSHMH">ショッピング</a>
+                  </li>
+                  <li class="last"><a
+                      href="https://web.archive.org/web/20100529194316/http://auction.jp.msn.com/">オークション</a></li>
+                </ul>
+              </div>
+            </div>
+            <div class="last"><span id="navctg4"><strong>暮らす</strong></span>
+              <div class="navctg1">
+                <ul>
+                  <li><a href="https://web.archive.org/web/20100529194316/http://car.jp.msn.com/">自動車</a></li>
+                  <li><a href="https://web.archive.org/web/20100529194316/http://travel.jp.msn.com/">旅行</a></li>
+                  <li><a href="https://web.archive.org/web/20100529194316/http://beautystyle.jp.msn.com/">ビューティ </a>
+                  </li>
+                  <li class="last"><a
+                      href="https://web.archive.org/web/20100529194316/http://gourmet.jp.msn.com/">グルメ</a></li>
+                </ul>
+              </div><span id="navctg5"><strong>探す</strong></span>
+              <div class="navctg2">
+                <ul>
+                  <li><a href="https://web.archive.org/web/20100529194316/http://jj.jp.msn.com/">不動産</a></li>
+                  <li><a href="https://web.archive.org/web/20100529194316/http://career.jp.msn.com/">求人</a></li>
+                  <li><a href="https://web.archive.org/web/20100529194316/http://skill.jp.msn.com/">学び</a></li>
+                  <li><a
+                      href="https://web.archive.org/web/20100529194316/http://partner.jp.msn.com/channel/index.aspx?trackingid=1046405&amp;avo=1">恋人探し</a>
+                  </li>
+                  <li class="last"><a href="https://web.archive.org/web/20100529194316/http://love.jp.msn.com/">結婚</a>
+                  </li>
+                </ul>
+              </div><span id="navctg6"><strong>調べる</strong></span>
+              <div class="navctg3">
+                <ul>
+                  <li><a
+                      href="https://web.archive.org/web/20100529194316/http://maps.live.com/Default.aspx?FORM=MSNH&amp;mkt=ja-JP&amp;enc=0">地図</a>
+                  </li>
+                  <li><a href="https://web.archive.org/web/20100529194316/http://transit.jp.msn.com/">路線</a></li>
+                  <li class="last"><a
+                      href="https://web.archive.org/web/20100529194316/http://questionbox.jp.msn.com/">相談箱</a></li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div id="content">
+        <div id="subhead"></div>
+        <div id="areal">
+          <div id="hmm" class="parent chrome5 single1">
+            <h2><a href="https://web.archive.org/web/20100529194316/http://mail.live.com/">Hotmail</a></h2>
+          </div>
+          <div id="mixi" class="parent chrome5 single1">
+            <h2><a href="https://web.archive.org/web/20100529194316/http://mixi.jp/">mixi</a></h2>
+            <div class="child c1 first msn hide"></div>
+          </div>
+          <div id="weather" class="parent chrome5 triple4">
+            <h2><a href="https://web.archive.org/web/20100529194316/http://weather.jp.msn.com/">天気</a></h2>
+            <div class="child c1 first">
+              <ul class="forecast1">
+                <li class="cf">
+                  <h4><a rel="wc:JAXX0085"
+                      href="https://web.archive.org/web/20100529194316/http://weather.jp.msn.com/local.aspx?wealocations=wc:JAXX0085&amp;q=%e6%9d%b1%e4%ba%ac%e9%83%bd+%e6%9d%b1%e4%ba%ac">東京都
+                      東京</a></h4>雨, 12°C<ul class="cf">
+                    <li>
+                      <h5>日曜日</h5><img
+                        src="https://web.archive.org/web/20100529194316im_/http://stjp.msn.com/as/wea3/i/ja/saw/52.gif"
+                        alt="曇時々雨" title="曇時々雨" width="35" height="21">17°c / 14°c
+                    </li>
+                    <li>
+                      <h5>月曜日</h5><img
+                        src="https://web.archive.org/web/20100529194316im_/http://stjp.msn.com/as/wea3/i/ja/saw/26.gif"
+                        alt="曇り" title="曇り" width="35" height="21">21°c / 13°c
+                    </li>
+                    <li>
+                      <h5>火曜日</h5><img
+                        src="https://web.archive.org/web/20100529194316im_/http://stjp.msn.com/as/wea3/i/ja/saw/51.gif"
+                        alt="曇時々晴" title="曇時々晴" width="35" height="21">23°c / 14°c
+                    </li>
+                    <li>
+                      <h5>水曜日</h5><img
+                        src="https://web.archive.org/web/20100529194316im_/http://stjp.msn.com/as/wea3/i/ja/saw/48.gif"
+                        alt="晴時々曇" title="晴時々曇" width="35" height="21">25°c / 16°c
+                    </li>
+                  </ul>
+                </li>
+              </ul>
+            </div>
+            <div class="child c2">
+              <form action="#" method="get" class="simple6" xmlns:cp.request="urn:CP.Request">
+                <div><input id="wesdaser" type="text" name="wea" size="15" maxlength="250" accesskey="" value="地域名を入力"
+                    class="hint" title=""><input type="hidden" name="地域名を入力" value="地域名を入力"><input type="submit"
+                    class="button" value="検索"></div>
+              </form>
+            </div>
+            <div id="expl" class="child c3 last cf">
+              <div class="linkabs2"><span><a
+                    href="https://web.archive.org/web/20100529194316/http://jp.msn.com/">使いかたを見る</a></span>
+                <p>地域名を入力し、登録してください。（最大3地域まで。）登録は右上の削除ボタンで解除できます。</p>
+              </div>
+            </div>
+          </div>
+          <div id="stock" class="parent chrome5 double2 money">
+            <h2><a href="https://web.archive.org/web/20100529194316/http://money.jp.msn.com/investor">マーケット情報</a></h2>
+            <div class="child c1 first">
+              <table summary="This table" class="stock1">
+                <caption>Caption</caption>
+                <thead>
+                  <tr>
+                    <th abbr="Index" id="th1">Index</th>
+                    <th class="currency" abbr="Last" id="th2">Last</th>
+                    <th class="currency" abbr="Change" id="th3">Change</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td headers="th1" class="title"><a
+                        href="https://web.archive.org/web/20100529194316/http://jp.moneycentral.msn.com/investor/quotes/quotes.asp?symbol=JP%3A100000018">日経平均</a>
+                    </td>
+                    <td class="currency" headers="th2">9,762.98</td>
+                    <td headers="th3" class="up">+123.26</td>
+                  </tr>
+                  <tr>
+                    <td headers="th1" class="title"><a
+                        href="https://web.archive.org/web/20100529194316/http://jp.moneycentral.msn.com/investor/quotes/quotes.asp?symbol=%24US%3AINDU">NY
+                        ダウ</a></td>
+                    <td class="currency" headers="th2">10,136.63</td>
+                    <td headers="th3" class="dn">-122.36</td>
+                  </tr>
+                  <tr>
+                    <td headers="th1" class="title"><a
+                        href="https://web.archive.org/web/20100529194316/http://jp.moneycentral.msn.com/investor/quotes/quotes.asp?symbol=/jpyusd">米ドル</a>
+                    </td>
+                    <td class="currency" headers="th2" colspan="2">91.24</td>
+                  </tr>
+                  <tr>
+                    <td headers="th1" class="title"><a
+                        href="https://web.archive.org/web/20100529194316/http://jp.moneycentral.msn.com/investor/quotes/quotes.asp?symbol=/jpyeur">ユーロ</a>
+                    </td>
+                    <td class="currency" headers="th2" colspan="2">111.77</td>
+                  </tr>
+                </tbody>
+              </table>
+              <div id="money_lastupdate_time">更新 5月30日 04:37</div>
+            </div>
+            <div class="child c2 last">
+              <form
+                action="https://web.archive.org/web/20100529194316/http://jp.moneycentral.msn.com/investor/common/find.aspx"
+                method="get" class="simple6" xmlns:cp.request="urn:CP.Request">
+                <div><label for="getquote" class="showformlabel">株価検索</label><input id="getquote" type="text"
+                    name="Company" size="24" maxlength="140" accesskey="" value="銘柄名かコード" class="hint"
+                    title="株価検索"><input type="hidden" name="adv" value="1"><input type="submit" class="button"
+                    value="検索"></div>
+              </form>
+            </div>
+          </div>
+          <div id="horos" class="parent chrome5 single1">
+            <h2><a href="https://web.archive.org/web/20100529194316/http://fortune.jp.msn.com/">占い</a></h2>
+          </div>
+          <div id="transit" class="parent chrome5 single1">
+            <h2><a href="https://web.archive.org/web/20100529194316/http://transit.jp.msn.com/">路線</a></h2>
+            <div class="child c1 first msn">
+              <div id="route">
+                <form action="https://web.archive.org/web/20100529194316/http://r.jp.msn.com/8toS/redirector.aspx"
+                  method="get">
+                  <div id="trs0">路線検索</div>
+                  <div id="trstrdt"><label for="trdt" id="trptd">出発地 </label>(クリックで履歴)<input id="trdt" type="text"
+                      name="dpt" size="15" maxlength="25" title="駅名を入力" value="駅名を入力" class="hint"></div>
+                  <div id="trstrat"><label for="trat">到着地 </label>(クリックで履歴)<input id="trat" type="text" name="arv"
+                      size="15" maxlength="25" title="駅名を入力" value="駅名を入力" class="hint"></div>
+                  <div id="trs1">日付</div>
+                  <div id="trstros"><select id="tros" name="mm">
+                      <option value="1">1</option>
+                      <option value="2">2</option>
+                      <option value="3">3</option>
+                      <option value="4">4</option>
+                      <option value="5">5</option>
+                      <option value="6">6</option>
+                      <option value="7">7</option>
+                      <option value="8">8</option>
+                      <option value="9">9</option>
+                      <option value="10">10</option>
+                      <option value="11">11</option>
+                      <option value="12">12</option>
+                    </select><label>月</label></div>
+                  <div id="trstrds"><select id="trds" name="dd">
+                      <option value="1">1</option>
+                      <option value="2">2</option>
+                      <option value="3">3</option>
+                      <option value="4">4</option>
+                      <option value="5">5</option>
+                      <option value="6">6</option>
+                      <option value="7">7</option>
+                      <option value="8">8</option>
+                      <option value="9">9</option>
+                      <option value="10">10</option>
+                      <option value="11">11</option>
+                      <option value="12">12</option>
+                      <option value="13">13</option>
+                      <option value="14">14</option>
+                      <option value="15">15</option>
+                      <option value="16">16</option>
+                      <option value="17">17</option>
+                      <option value="18">18</option>
+                      <option value="19">19</option>
+                      <option value="20">20</option>
+                      <option value="21">21</option>
+                      <option value="22">22</option>
+                      <option value="23">23</option>
+                      <option value="24">24</option>
+                      <option value="25">25</option>
+                      <option value="26">26</option>
+                      <option value="27">27</option>
+                      <option value="28">28</option>
+                      <option value="29">29</option>
+                      <option value="30">30</option>
+                      <option value="31">31</option>
+                    </select><label>日</label></div>
+                  <div id="trstrhs"><select id="trhs" name="hh">
+                      <option value="0">0</option>
+                      <option value="1">1</option>
+                      <option value="2">2</option>
+                      <option value="3">3</option>
+                      <option value="4">4</option>
+                      <option value="5">5</option>
+                      <option value="6">6</option>
+                      <option value="7">7</option>
+                      <option value="8">8</option>
+                      <option value="9">9</option>
+                      <option value="10">10</option>
+                      <option value="11">11</option>
+                      <option value="12">12</option>
+                      <option value="13">13</option>
+                      <option value="14">14</option>
+                      <option value="15">15</option>
+                      <option value="16">16</option>
+                      <option value="17">17</option>
+                      <option value="18">18</option>
+                      <option value="19">19</option>
+                      <option value="20">20</option>
+                      <option value="21">21</option>
+                      <option value="22">22</option>
+                      <option value="23">23</option>
+                    </select><label>時</label></div>
+                  <div id="trstrms"><select id="trms" name="mi">
+                      <option value="0">0</option>
+                      <option value="1">1</option>
+                      <option value="2">2</option>
+                      <option value="3">3</option>
+                      <option value="4">4</option>
+                      <option value="5">5</option>
+                      <option value="6">6</option>
+                      <option value="7">7</option>
+                      <option value="8">8</option>
+                      <option value="9">9</option>
+                      <option value="10">10</option>
+                      <option value="11">11</option>
+                      <option value="12">12</option>
+                      <option value="13">13</option>
+                      <option value="14">14</option>
+                      <option value="15">15</option>
+                      <option value="16">16</option>
+                      <option value="17">17</option>
+                      <option value="18">18</option>
+                      <option value="19">19</option>
+                      <option value="20">20</option>
+                      <option value="21">21</option>
+                      <option value="22">22</option>
+                      <option value="23">23</option>
+                      <option value="24">24</option>
+                      <option value="25">25</option>
+                      <option value="26">26</option>
+                      <option value="27">27</option>
+                      <option value="28">28</option>
+                      <option value="29">29</option>
+                      <option value="30">30</option>
+                      <option value="31">31</option>
+                      <option value="32">32</option>
+                      <option value="33">33</option>
+                      <option value="34">34</option>
+                      <option value="35">35</option>
+                      <option value="36">36</option>
+                      <option value="37">37</option>
+                      <option value="38">38</option>
+                      <option value="39">39</option>
+                      <option value="40">40</option>
+                      <option value="41">41</option>
+                      <option value="42">42</option>
+                      <option value="43">43</option>
+                      <option value="44">44</option>
+                      <option value="45">45</option>
+                      <option value="46">46</option>
+                      <option value="47">47</option>
+                      <option value="48">48</option>
+                      <option value="49">49</option>
+                      <option value="50">50</option>
+                      <option value="51">51</option>
+                      <option value="52">52</option>
+                      <option value="53">53</option>
+                      <option value="54">54</option>
+                      <option value="55">55</option>
+                      <option value="56">56</option>
+                      <option value="57">57</option>
+                      <option value="58">58</option>
+                      <option value="59">59</option>
+                    </select><label>分</label></div>
+                  <div id="trs2"><input type="radio" name="mode" id="trdr" value="1" checked="checked"><label
+                      for="trdr"><span>出発</span></label><input type="radio" name="mode" id="trar" value="2"><label
+                      for="trar"><span>到着</span></label><input type="radio" name="mode" id="trlr" value="3"><label
+                      for="trlr"><span>終電</span></label></div>
+                  <div id="trs3"><input type="submit" class="button" value="検索" id="trsb"><a
+                      href="https://web.archive.org/web/20100529194316/http://transit.jp.msn.com/">詳細条件</a><input
+                      type="hidden" name="rt" value="6"></div>
+                </form>
+              </div>
+            </div>
+          </div>
+          <div id="wm1" class="parent chrome1 single1">
+            <div class="linkedimg"><a
+                href="https://web.archive.org/web/20100529194316/http://o.jp.msn.com/ie8/?ocid=west"><img
+                  src="https://web.archive.org/web/20100529194316im_/http://kaw.stb00.s-msn.com/i/58/4B0C67A97B3A74225033D2EFAFD5.jpg"
+                  alt="MSN版IE8無料ダウンロード" width="158" height="40"></a></div>
+          </div>
+          <div id="wm2" class="parent chrome1 single1 wm2">
+            <div class="linkedimg"><a
+                href="https://web.archive.org/web/20100529194316/http://event.jp.msn.com/tsuyu2010/default.htm"><img
+                  src="https://web.archive.org/web/20100529194316im_/http://kaw.stb00.s-msn.com/i/50/51405F6991E7AC984AE2C11F95DC8.jpg"
+                  alt="快適梅雨ライフ特集" width="158" height="40"></a></div>
+          </div>
+          <div id="wm4" class="parent chrome1 single1 wm4">
+            <div class="linkedimg"><a
+                href="https://web.archive.org/web/20100529194316/http://event.jp.msn.com/bonus2010/default.htm"><img
+                  src="https://web.archive.org/web/20100529194316im_/http://kaw.stb01.s-msn.com/i/F3/3D8B156B7FE2F68F1BCAA248F2A61.jpg"
+                  alt="ボーナス特集" width="158" height="40"></a></div>
+          </div>
+        </div>
+        <div id="arear">
+          <div id="area1">
+            <div id="hpws" class=" hslice">
+              <div class="wbsl">
+                <div class="entry-title">今日のMSN</div><span class="ttl">15</span><a rel="entry-content"
+                  href="https://web.archive.org/web/20100529194316/http://jp.msn.com/webslices/wsinfopane.aspx"></a>
+              </div>
+              <div id="infp" class="parent chrome7 single0 cf entry-content">
+                <div class="child c1 first deck">
+                  <div>
+                    <div id="slide1" class="slide first">
+                      <div class="photolistset">
+                        <div class="news-box">
+                          <div class="news-image">
+                            <a id="newsMainLink" href="#" target="_blank">
+                              <img id="mainImage" src="" alt="ニュース画像" width="156" height="120" style="display:none;">
+                              <div id="newsNoImage" class="news-noimage">No Image</div>
+                            </a>
+                          </div>
+                          <div class="news-list" id="newsList">
+                            <div class="news-loading">ニュースを読み込んでいます...</div>
+                          </div>
+                        </div>
+                        <div class="news-clear"></div>
+                      </div>
+                    </div>
+
+                    <script type="text/javascript">
+                      (function () {
+                        var rssUrl = "https://news.google.com/rss?hl=ja&gl=JP&ceid=JP:ja";
+                        var apiUrl = "https://api.rss2json.com/v1/api.json?rss_url=" + encodeURIComponent(rssUrl);
+
+                        function setText(element, value) {
+                          if (typeof element.textContent != "undefined") {
+                            element.textContent = value;
+                          } else {
+                            element.innerText = value;
+                          }
+                        }
+
+                        function showError() {
+                          var list = document.getElementById("newsList");
+                          if (list) {
+                            list.innerHTML = '<div class="news-error">ニュースを読み込めませんでした。</div>';
+                          }
+                        }
+
+                        function loadNews(data) {
+                          var items, list, mainImage, mainLink, noImage, i, a, imageUrl;
+                          if (!data || !data.items || !data.items.length) {
+                            showError();
+                            return;
+                          }
+
+                          items = data.items;
+                          list = document.getElementById("newsList");
+                          mainImage = document.getElementById("mainImage");
+                          mainLink = document.getElementById("newsMainLink");
+                          noImage = document.getElementById("newsNoImage");
+                          if (!list || !mainImage || !mainLink || !noImage) return;
+
+                          list.innerHTML = "";
+                          mainLink.href = items[0].link || "#";
+
+                          imageUrl = items[0].thumbnail || items[0].enclosure && items[0].enclosure.link || "";
+                          if (imageUrl) {
+                            mainImage.onerror = function () {
+                              this.style.display = "none";
+                              noImage.style.display = "block";
+                            };
+                            mainImage.onload = function () {
+                              this.style.display = "block";
+                              noImage.style.display = "none";
+                            };
+                            mainImage.src = imageUrl;
+                          } else {
+                            mainImage.style.display = "none";
+                            noImage.style.display = "block";
+                          }
+
+                          a = document.createElement("a");
+                          a.href = items[0].link || "#";
+                          a.target = "_blank";
+                          a.className = "main";
+                          setText(a, items[0].title || "ニュース");
+                          list.appendChild(a);
+
+                          for (i = 1; i < items.length && i < 6; i++) {
+                            a = document.createElement("a");
+                            a.href = items[i].link || "#";
+                            a.target = "_blank";
+                            setText(a, items[i].title || "ニュース");
+                            list.appendChild(a);
+                          }
+                        }
+
+                        function parseResponse(text) {
+                          var data;
+                          if (window.JSON && window.JSON.parse) {
+                            data = window.JSON.parse(text);
+                          } else {
+                            data = eval("(" + text + ")");
+                          }
+                          loadNews(data);
+                        }
+
+                        function requestNews() {
+                          var xhr;
+                          if (window.XDomainRequest) {
+                            xhr = new XDomainRequest();
+                            xhr.onload = function () {
+                              try { parseResponse(xhr.responseText); } catch (e) { showError(); }
+                            };
+                            xhr.onerror = showError;
+                            xhr.ontimeout = showError;
+                            xhr.timeout = 15000;
+                            xhr.open("GET", apiUrl);
+                            xhr.send();
+                          } else if (window.XMLHttpRequest) {
+                            xhr = new XMLHttpRequest();
+                            xhr.onreadystatechange = function () {
+                              if (xhr.readyState == 4) {
+                                if (xhr.status >= 200 && xhr.status < 300) {
+                                  try { parseResponse(xhr.responseText); } catch (e) { showError(); }
+                                } else {
+                                  showError();
+                                }
+                              }
+                            };
+                            xhr.open("GET", apiUrl, true);
+                            xhr.send(null);
+                          } else {
+                            showError();
+                          }
+                        }
+
+                        requestNews();
+                      })();
+                    </script>
+
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div id="nsws" class=" hslice">
+              <div class="wbsl">
+                <div class="entry-title">MSN産経ニュース＆トピックス</div><span class="ttl">15</span><a rel="entry-content"
+                  href="https://web.archive.org/web/20100529194316/http://jp.msn.com/webslices/wsnews.aspx"></a>
+              </div>
+              <div class="parent chrome1 tabmod entry-content">
+                <div>
+                  <ul class="linklist11">
+                    <li class="first selected"><a
+                        href="https://web.archive.org/web/20100529194316/http://sankei.jp.msn.com/" id="newtt">ニュース</a>
+                    </li>
+                    <li><a href="https://web.archive.org/web/20100529194316/http://topics.jp.msn.com/economy/"
+                        id="eco">経済</a></li>
+                    <li><a href="https://web.archive.org/web/20100529194316/http://topics.jp.msn.com/digital/"
+                        id="dig">デジタル</a></li>
+                    <li><a href="https://web.archive.org/web/20100529194316/http://topics.jp.msn.com/sports/"
+                        id="spo">スポーツ</a></li>
+                    <li class="last"><a
+                        href="https://web.archive.org/web/20100529194316/http://topics.jp.msn.com/entertainment/">エンタメ</a>
+                    </li>
+                  </ul>
+                </div>
+                <div class="content">
+                  <div id="news" class="child tab">
+                    <div class="child c1 first">
+                      <div class="imglistset1 cf">
+                        <div class="linkedimg"><a
+                            href="https://web.archive.org/web/20100529194316/http://sankei.jp.msn.com/topics/entertainments/8321/ent8321-t.htm"><img
+                              src="https://web.archive.org/web/20100529194316im_/http://kaw.stb01.s-msn.com/i/88/2B11674FF9B1B0E92E5A4167B77FE1.jpg"
+                              alt="吉川ひなの大人かわいい♪" width="54" height="90"></a>
+                          <div class="caption hot"><a
+                              href="https://web.archive.org/web/20100529194316/http://sankei.jp.msn.com/topics/entertainments/8321/ent8321-t.htm">吉川ひなの大人かわいい♪<span
+                                class="icon"> </span></a></div>
+                        </div>
+                        <ul class="linklist16">
+                          <li class="first"><a
+                              href="https://web.archive.org/web/20100529194316/http://sankei.jp.msn.com/topics/politics/1427/plt1427-t.htm">社民、連立離脱固まる　３０日決定</a><span
+                              class="new">&nbsp;</span></li>
+                          <li><a
+                              href="https://web.archive.org/web/20100529194316/http://sankei.jp.msn.com/topics/life/1541/lif1541-t.htm">少子化問題に顔を背ける鳩山政権</a><span
+                              class="updated">&nbsp;</span></li>
+                          <li><a
+                              href="https://web.archive.org/web/20100529194316/http://sankei.jp.msn.com/topics/affairs/2441/afr2441-t.htm">旧小沢事務所　福田組が賃借、提供</a><span
+                              class="new">&nbsp;</span></li>
+                          <li><a
+                              href="https://web.archive.org/web/20100529194316/http://sankei.jp.msn.com/topics/affairs/5261/afr5261-t.htm">車内で焼き肉、親子が中毒死　愛知</a><span
+                              class="new">&nbsp;</span></li>
+                          <li><a
+                              href="https://web.archive.org/web/20100529194316/http://sankei.jp.msn.com/topics/affairs/2221/afr2221-t.htm">元文相妻“セレブ”からの転落人生</a><span>&nbsp;</span>
+                          </li>
+                          <li><a
+                              href="https://web.archive.org/web/20100529194316/http://sankei.jp.msn.com/topics/affairs/11112/afr11112-t.htm">九死に一生…小４男児９階から転落</a><span>&nbsp;</span>
+                          </li>
+                          <li class="last"><a
+                              href="https://web.archive.org/web/20100529194316/http://sankei.jp.msn.com/topics/culture/2481/clt2481-t.htm">「実は買ってなかった」ＮＨＫ謝罪</a><span>&nbsp;</span>
+                          </li>
+                        </ul>
+                      </div>
+                      <div class="time_stamp">更新 5/30 03:28</div><a class="more"
+                        href="https://web.archive.org/web/20100529194316/http://topics.jp.msn.com/">トピックス一覧</a>
+                    </div>
+                  </div>
+                  <div id="economy" class="child tab hide">
+                    <div class="child c1 first">
+                      <div class="imglistset1 cf">
+                        <div class="linkedimg"><a
+                            href="https://web.archive.org/web/20100529194316/http://topics.jp.msn.com/economy/topics.aspx?topicId=511"><img
+                              src="https://web.archive.org/web/20100529194316im_/http://kaw.stc.s-msn.com/br/hp11_5/ja-jp/css/30/i/null.gif"
+                              alt="パパも元気に！ポロシャツギフト" width="90" height="90"><input type="hidden"
+                              value="http://kaw.stb01.s-msn.com/i/3B/A331361B150755A74CEAE4EF3DCA.jpg"></a>
+                          <div class="caption "><a
+                              href="https://web.archive.org/web/20100529194316/http://topics.jp.msn.com/economy/topics.aspx?topicId=511">パパも元気に！ポロシャツギフト</a>
+                          </div>
+                        </div>
+                        <ul class="linklist16">
+                          <li class="first"><a
+                              href="https://web.archive.org/web/20100529194316/http://topics.jp.msn.com/economy/topics.aspx?topicId=271">OECD、財政緊縮実施に向け協調へ</a><span>&nbsp;</span>
+                          </li>
+                          <li><a
+                              href="https://web.archive.org/web/20100529194316/http://topics.jp.msn.com/economy/topics.aspx?topicId=448">JTB、10年3月期は過去最大の赤字</a><span>&nbsp;</span>
+                          </li>
+                          <li><a
+                              href="https://web.archive.org/web/20100529194316/http://topics.jp.msn.com/economy/topics.aspx?topicId=255">米消費動向で可処分所得が大幅増</a><span
+                              class="updated">&nbsp;</span></li>
+                          <li><a
+                              href="https://web.archive.org/web/20100529194316/http://topics.jp.msn.com/economy/topics.aspx?topicId=622">消費者物価指数
+                              4月は1．5%下落</a><span>&nbsp;</span></li>
+                          <li><a
+                              href="https://web.archive.org/web/20100529194316/http://topics.jp.msn.com/economy/topics.aspx?topicId=133">6月のG20会議、注目ポイントは</a><span>&nbsp;</span>
+                          </li>
+                          <li><a
+                              href="https://web.archive.org/web/20100529194316/http://topics.jp.msn.com/economy/topics.aspx?topicId=402">お風呂でiPad楽しむ防水ケース</a><span
+                              class="updated">&nbsp;</span></li>
+                          <li class="last"><a
+                              href="https://web.archive.org/web/20100529194316/http://topics.jp.msn.com/economy/topics.aspx?topicId=635">浴衣なら無料、東京タワーイルミ</a><span
+                              class="updated">&nbsp;</span></li>
+                        </ul>
+                      </div>
+                      <div class="time_stamp">更新 5/29 23:54</div><a class="more"
+                        href="https://web.archive.org/web/20100529194316/http://topics.jp.msn.com/">トピックス一覧</a>
+                    </div>
+                  </div>
+                  <div id="digital" class="child tab hide">
+                    <div class="child c1 first">
+                      <div class="imglistset1 cf">
+                        <div class="linkedimg"><a
+                            href="https://web.archive.org/web/20100529194316/http://topics.jp.msn.com/digital/topics.aspx?topicId=396"><img
+                              src="https://web.archive.org/web/20100529194316im_/http://kaw.stc.s-msn.com/br/hp11_5/ja-jp/css/30/i/null.gif"
+                              alt="メール添付不可ファイルにはコレ" width="90" height="90"><input type="hidden"
+                              value="http://kaw.stb01.s-msn.com/i/F2/A2B1E93875E6F15C605DCEDCC213E8.jpg"></a>
+                          <div class="caption "><a
+                              href="https://web.archive.org/web/20100529194316/http://topics.jp.msn.com/digital/topics.aspx?topicId=396">メール添付不可ファイルにはコレ</a>
+                          </div>
+                        </div>
+                        <ul class="linklist16">
+                          <li class="first"><a
+                              href="https://web.archive.org/web/20100529194316/http://topics.jp.msn.com/digital/topics.aspx?topicId=576">医者泣かせのグーグル症が増加中</a><span
+                              class="updated">&nbsp;</span></li>
+                          <li><a
+                              href="https://web.archive.org/web/20100529194316/http://topics.jp.msn.com/digital/topics.aspx?topicId=440">モバイルOS「MeeGo」がリリース</a><span>&nbsp;</span>
+                          </li>
+                          <li><a
+                              href="https://web.archive.org/web/20100529194316/http://topics.jp.msn.com/digital/topics.aspx?topicId=412">ラブプラス＋同梱版、予約開始へ</a><span
+                              class="updated">&nbsp;</span></li>
+                          <li><a
+                              href="https://web.archive.org/web/20100529194316/http://topics.jp.msn.com/digital/topics.aspx?topicId=487">ソーシャルメディアを専用アプリで</a><span>&nbsp;</span>
+                          </li>
+                          <li><a
+                              href="https://web.archive.org/web/20100529194316/http://topics.jp.msn.com/digital/topics.aspx?topicId=30">2万円切るDVD内蔵13.3型地デジTV</a><span
+                              class="updated">&nbsp;</span></li>
+                          <li><a
+                              href="https://web.archive.org/web/20100529194316/http://topics.jp.msn.com/digital/topics.aspx?topicId=541">iPad絶賛論者、ノートPC処分</a><span
+                              class="updated">&nbsp;</span></li>
+                          <li class="last"><a
+                              href="https://web.archive.org/web/20100529194316/http://topics.jp.msn.com/digital/topics.aspx?topicId=608">電子ペーパーの未来へ朗報！</a><span
+                              class="updated">&nbsp;</span></li>
+                        </ul>
+                      </div>
+                      <div class="time_stamp">更新 5/29 23:54</div><a class="more"
+                        href="https://web.archive.org/web/20100529194316/http://topics.jp.msn.com/">トピックス一覧</a>
+                    </div>
+                  </div>
+                  <div id="sports" class="child tab hide">
+                    <div class="child c1 first">
+                      <div class="imglistset1 cf">
+                        <div class="linkedimg"><a
+                            href="https://web.archive.org/web/20100529194316/http://topics.jp.msn.com/sports/topics.aspx?topicId=168"><img
+                              src="https://web.archive.org/web/20100529194316im_/http://kaw.stc.s-msn.com/br/hp11_5/ja-jp/css/30/i/null.gif"
+                              alt="燕が交流戦初勝利！オリ突き放す" width="90" height="90"><input type="hidden"
+                              value="http://kaw.stb01.s-msn.com/i/94/79D918D0FFF534F7658327183D99D7.jpg"></a>
+                          <div class="caption "><a
+                              href="https://web.archive.org/web/20100529194316/http://topics.jp.msn.com/sports/topics.aspx?topicId=168">燕が交流戦初勝利！オリ突き放す</a>
+                          </div>
+                        </div>
+                        <ul class="linklist16">
+                          <li class="first"><a
+                              href="https://web.archive.org/web/20100529194316/http://topics.jp.msn.com/sports/topics.aspx?topicId=102">イングランド戦、俊輔どうなる？</a><span
+                              class="updated">&nbsp;</span></li>
+                          <li><a
+                              href="https://web.archive.org/web/20100529194316/http://topics.jp.msn.com/sports/topics.aspx?topicId=672">F1トルコGP公式予選、PP獲得は…</a><span
+                              class="updated">&nbsp;</span></li>
+                          <li><a
+                              href="https://web.archive.org/web/20100529194316/http://topics.jp.msn.com/sports/topics.aspx?topicId=162">巨人がレオ零封
+                              好投の東野8勝目</a><span class="updated">&nbsp;</span></li>
+                          <li><a
+                              href="https://web.archive.org/web/20100529194316/http://topics.jp.msn.com/sports/topics.aspx?topicId=708">セリーナ4回戦へ
+                              8年ぶりV目指す</a><span class="updated">&nbsp;</span></li>
+                          <li><a
+                              href="https://web.archive.org/web/20100529194316/http://topics.jp.msn.com/sports/topics.aspx?topicId=177">美香2位、横峯5位タイで最終日へ</a><span
+                              class="updated">&nbsp;</span></li>
+                          <li><a
+                              href="https://web.archive.org/web/20100529194316/http://topics.jp.msn.com/sports/topics.aspx?topicId=736">卓球
+                              日本男女、中国に完敗し銅</a><span class="updated">&nbsp;</span></li>
+                          <li class="last"><a
+                              href="https://web.archive.org/web/20100529194316/http://topics.jp.msn.com/sports/topics.aspx?topicId=220">木瀬部屋の力士ら、転属先決定か</a><span
+                              class="updated">&nbsp;</span></li>
+                        </ul>
+                      </div>
+                      <div class="time_stamp">更新 5/30 00:05</div><a class="more"
+                        href="https://web.archive.org/web/20100529194316/http://topics.jp.msn.com/">トピックス一覧</a>
+                    </div>
+                  </div>
+                  <div id="entertainment" class="child tab hide">
+                    <div class="child c1 first">
+                      <div class="imglistset1 cf">
+                        <div class="linkedimg"><a
+                            href="https://web.archive.org/web/20100529194316/http://topics.jp.msn.com/entertainment/topics.aspx?topicId=407"><img
+                              src="https://web.archive.org/web/20100529194316im_/http://kaw.stc.s-msn.com/br/hp11_5/ja-jp/css/30/i/null.gif"
+                              alt="ウィリス新作は脱獄アクション！ " width="90" height="90"><input type="hidden"
+                              value="http://kaw.stb01.s-msn.com/i/3D/C6BD1FF98DD9C8AE222322F789CE2.jpg"></a>
+                          <div class="caption "><a
+                              href="https://web.archive.org/web/20100529194316/http://topics.jp.msn.com/entertainment/topics.aspx?topicId=407">ウィリス新作は脱獄アクション！
+                            </a></div>
+                        </div>
+                        <ul class="linklist16">
+                          <li class="first"><a
+                              href="https://web.archive.org/web/20100529194316/http://topics.jp.msn.com/entertainment/topics.aspx?topicId=209">映画マリみて
+                              2人にインタビュー</a><span class="updated">&nbsp;</span></li>
+                          <li><a
+                              href="https://web.archive.org/web/20100529194316/http://topics.jp.msn.com/entertainment/topics.aspx?topicId=580">アーノルド坊や、42歳で死去</a><span>&nbsp;</span>
+                          </li>
+                          <li><a
+                              href="https://web.archive.org/web/20100529194316/http://topics.jp.msn.com/entertainment/topics.aspx?topicId=385">新井浩文、池脇千鶴との破局告白</a><span
+                              class="updated">&nbsp;</span></li>
+                          <li><a
+                              href="https://web.archive.org/web/20100529194316/http://topics.jp.msn.com/entertainment/topics.aspx?topicId=514">アリシア・キーズ、婚約を発表</a><span
+                              class="updated">&nbsp;</span></li>
+                          <li><a
+                              href="https://web.archive.org/web/20100529194316/http://topics.jp.msn.com/entertainment/topics.aspx?topicId=567">映画「アリス」興収10億ドル突破</a><span
+                              class="updated">&nbsp;</span></li>
+                          <li><a
+                              href="https://web.archive.org/web/20100529194316/http://topics.jp.msn.com/entertainment/topics.aspx?topicId=632">ジェシカ
+                              交際4年バトンと破局</a><span class="updated">&nbsp;</span></li>
+                          <li class="last"><a
+                              href="https://web.archive.org/web/20100529194316/http://topics.jp.msn.com/entertainment/topics.aspx?topicId=549">松潤、嵐メンバー初の月9主演に</a><span
+                              class="updated">&nbsp;</span></li>
+                        </ul>
+                      </div>
+                      <div class="time_stamp">更新 5/29 23:26</div><a class="more"
+                        href="https://web.archive.org/web/20100529194316/http://topics.jp.msn.com/">トピックス一覧</a>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="parent chrome1 double1 cf addouble strike ad">
+              <h2>[PR] おトクな情報</h2>
+              <div class="child c1 first">
+                <div class="advertisement" id="kyoutodunew1">
+                </div>
+              </div>
+              <div class="child c2 last">
+                <div class="advertisement" id="kyoutodunew2">
+                </div>
+              </div>
+            </div>
+          </div>
+          <div id="area3">
+            <div class="parent chrome1 single1 ad">
+              <div class="child c1 first msn">
+                <div class="advertisement" id="ad2">
+                </div>
+              </div>
+            </div>
+            <div id="tieup" class="parent chrome3 single1">
+              <h2>企画特集</h2>
+              <div class="child c1 first msn">
+                <div class="imglistset1 cf">
+                  <div class="linkedimg"><a
+                      href="https://web.archive.org/web/20100529194316/http://special.msn.co.jp/money/msn_nomura_100423/index.html"><img
+                        src="https://web.archive.org/web/20100529194316im_/http://kaw.stb01.s-msn.com/i/67/7CDF71D236EF5967461E71CCAB623.jpg"
+                        alt="資産運用成果を上げる一歩進んだサービス" width="70" height="70"></a></div>
+                  <ul class="linklist16">
+                    <li class="first"><a
+                        href="https://web.archive.org/web/20100529194316/http://special.msn.co.jp/money/msn_nomura_100423/index.html"><strong>資産運用成果を上げる一歩進んだサービス</strong></a>
+                    </li>
+                    <li><a
+                        href="https://web.archive.org/web/20100529194316/http://p1.jp.msn.com/im/?msn">あこがれのすっぴん美肌を手に入れる</a>
+                    </li>
+                    <li><a
+                        href="https://web.archive.org/web/20100529194316/http://closeup.jp.msn.com/lvj/">ルイ・ヴィトンとシェアする旅の思い出</a>
+                    </li>
+                    <li class="last"><a
+                        href="https://web.archive.org/web/20100529194316/http://p1.jp.msn.com/orixcredit/?msn">ボーナス前の資金ニーズにも、頼れる一枚！</a>
+                    </li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+            <div id="em1" class="parent chrome1 single1 em">
+              <div class="linkedimg"><a
+                  href="https://web.archive.org/web/20100529194316/http://clk.atdmt.com/GBL/go/211213302/direct/01/"><img
+                    src="https://web.archive.org/web/20100529194316im_/http://kaw.stb01.s-msn.com/i/EE/97DBEC5FE9FC20904E1C28F194B48.jpg"
+                    alt="MSNスタートページキャンペーン" width="348" height="95"></a></div>
+            </div>
+            <div class="parent chrome3 triple4">
+              <div id="clssfd" class="child c1 first">
+                <h3><a href="https://web.archive.org/web/20100529194316/http://jj.jp.msn.com/kanto/rent/">ひとり暮らしのお役立ち情報
+                    - MSN不動産</a></h3>
+                <ul class="linklist15 cf">
+                  <li class="first"><a
+                      href="https://web.archive.org/web/20100529194316/http://jj.jp.msn.com/edit/chintai/magazine_shinchiku/100519/">実は新築がお得</a>
+                  </li>
+                  <li><a
+                      href="https://web.archive.org/web/20100529194316/http://jj.jp.msn.com/edit/fr/towns/interior081224/">IKEA流オシャレ</a>
+                  </li>
+                  <li class="last"><a
+                      href="https://web.archive.org/web/20100529194316/http://jj.jp.msn.com/edit/kyotsu/area/sumitai_ranking/200911_kanto/index.html">人気の街best30</a>
+                  </li>
+                </ul>
+              </div>
+              <div id="qna" class="child c2 strike">
+                <h3><a
+                    href="https://web.archive.org/web/20100529194316/http://partner.jp.msn.com/channel/index.aspx?trackingid=1056993">運命のお相手探し
+                    - MSN恋人探し</a></h3>
+                <ul class="linklist15 cf">
+                  <li class="first"><a
+                      href="https://web.archive.org/web/20100529194316/https://partner.jp.msn.com/search/search.aspx?exec=go&amp;tp=q&amp;gc=1&amp;tr=2&amp;lage=24&amp;uage=34&amp;cl=114&amp;dist=500&amp;do=2&amp;R2S=1&amp;trackingid=1056994&amp;avo=1">女性会員を見る</a>
+                  </li>
+                  <li><a
+                      href="https://web.archive.org/web/20100529194316/https://partner.jp.msn.com/search/search.aspx?exec=go&amp;tp=q&amp;gc=2&amp;tr=1&amp;lage=28&amp;uage=38&amp;cl=114&amp;dist=500&amp;do=2&amp;R2S=1&amp;trackingid=1056995&amp;avo=1">男性会員を見る</a>
+                  </li>
+                  <li class="last"><a
+                      href="https://web.archive.org/web/20100529194316/http://partner.jp.msn.com/landing/CPLanding.aspx?cpp=jpn/cnt/special/jul2009/pt.html&amp;avo=1&amp;MTS=1&amp;trackingid=1056996">無料相性診断</a>
+                  </li>
+                </ul>
+              </div>
+              <div id="shp" class="child c3 last strike">
+                <h3><a
+                    href="https://web.archive.org/web/20100529194316/http://www.bingshopping.jp/price/isearch/key_%B7%E3%B0%C2%A5%BB%A1%BC%A5%EB/loc_header/?q=%B7%E3%B0%C2%A5%BB%A1%BC%A5%EB&amp;FORM=JPSHMH">Bing
+                    ショッピング - 見逃せない！激安セール品</a></h3>
+                <div class="imglistset1 cf">
+                  <div class="linkedimg"><a
+                      href="https://web.archive.org/web/20100529194316/http://www.bingshopping.jp/price/isearch/key_%A5%CD%A5%AF%A5%BF%A5%A4/cat_2307/pl_6980/shop_10112307/?q=%A5%CD%A5%AF%A5%BF%A5%A4&amp;FORM=JPSHMH"><img
+                        src="https://web.archive.org/web/20100529194316im_/http://kaw.stb00.s-msn.com/i/61/F666B860EB30C4146E99643231ED99.jpg"
+                        alt="父の日に贈ろう、人気のブランドネクタイ" width="70" height="70"></a></div>
+                  <ul class="linklist16">
+                    <li class="first"><a
+                        href="https://web.archive.org/web/20100529194316/http://www.bingshopping.jp/price/isearch/key_%A5%CD%A5%AF%A5%BF%A5%A4/cat_2307/pl_6980/shop_10112307/?q=%A5%CD%A5%AF%A5%BF%A5%A4&amp;FORM=JPSHMH"><strong>父の日に贈ろう、人気のブランドネクタイ</strong></a>
+                    </li>
+                    <li><a
+                        href="https://web.archive.org/web/20100529194316/http://www.bingshopping.jp/price/isearch/key_%A5%BF%A5%F3%A5%AF%A5%C8%A5%C3%A5%D7/cat_2247/shop_10015356/pl_4450/od_asc/?q=%A5%BF%A5%F3%A5%AF%A5%C8%A5%C3%A5%D7+%A5%AD%A5%E3%A5%DF%A5%BD%A1%BC%A5%EB&amp;FORM=JPSHMH">胸元フリルがフェミニンなタンクトップ</a>
+                    </li>
+                    <li><a
+                        href="https://web.archive.org/web/20100529194316/http://www.bingshopping.jp/price/isearch/shop_10000268/key_%A5%EC%A5%C3%A5%B0/od_desc/?q=%A5%EC%A5%C3%A5%B0&amp;FORM=JPSHMH">マシンやジェル、レッグケアグッズが大集合</a>
+                    </li>
+                    <li class="last"><a
+                        href="https://web.archive.org/web/20100529194316/http://www.bingshopping.jp/price/isearch/key_UV/cat_30/shop_10015391/?q=UV+%A5%D3%A5%E5%A1%BC%A5%C6%A5%A3&amp;FORM=JPSHMH">紫外線対策を忘れずに、日焼け止めアイテム</a>
+                    </li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+            <div id="woman" class="parent chrome3 single1">
+              <h2>女性のためのコンテンツ</h2>
+              <div class="child c1 first msn">
+                <div class="imglistset1 cf">
+                  <div class="linkedimg"><a
+                      href="https://web.archive.org/web/20100529194316/http://beautystyle.jp.msn.com/beauty/ranking/ranking.aspx?category=beauty&amp;partner=iStyle&amp;date=20100524&amp;ranking=361"><img
+                        src="https://web.archive.org/web/20100529194316im_/http://kaw.stb01.s-msn.com/i/6B/DB7381A36F958BF1CBFDF7A8D6986.jpg"
+                        alt="人気のコンシーラーは？" width="70" height="70"></a></div>
+                  <ul class="linklist16">
+                    <li class="first"><a
+                        href="https://web.archive.org/web/20100529194316/http://beautystyle.jp.msn.com/beauty/ranking/ranking.aspx?category=beauty&amp;partner=iStyle&amp;date=20100524&amp;ranking=361"><strong>ヨレない、浮かない、優秀コンシーラー10選</strong></a>
+                    </li>
+                    <li><a
+                        href="https://web.archive.org/web/20100529194316/http://closeup.jp.msn.com/fdc/">個数限定チャリティージュエリーをチェック！</a>
+                    </li>
+                    <li><a
+                        href="https://web.archive.org/web/20100529194316/http://beautystyle.jp.msn.com/healthcare/feature/medical/1005kabi/05.htm">治りにくいその症状は「カビ」が原因かも</a>
+                    </li>
+                    <li class="last"><a
+                        href="https://web.archive.org/web/20100529194316/http://beautystyle.jp.msn.com/express/ranking/089/002.htm">セルフエステにせっせと励むのは、どんな日？</a>
+                    </li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+            <div id="match" class="parent chrome3 single1">
+              <h2><a
+                  href="https://web.archive.org/web/20100529194316/http://partner.jp.msn.com/channel/index.aspx">恋愛・結婚マッチングサイト
+                  - MSN 恋人探し</a></h2>
+              <div class="child c1 first msn">
+                <div class="imglistset1 cf">
+                  <div class="linkedimg"><a
+                      href="https://web.archive.org/web/20100529194316/https://partner.jp.msn.com/search/search.aspx?exec=go&amp;tp=q&amp;gc=1&amp;tr=2&amp;lage=22&amp;uage=30&amp;cl=114&amp;dist=500&amp;do=2&amp;R2S=1&amp;avo=1&amp;LK=132&amp;trackingid=1057963"><img
+                        src="https://web.archive.org/web/20100529194316im_/http://kaw.stb01.s-msn.com/i/8E/99D54919F073BAF625911189F21457.jpg"
+                        alt="真剣な恋人探し" width="70" height="70"></a></div>
+                  <ul class="linklist16">
+                    <li class="first"><a
+                        href="https://web.archive.org/web/20100529194316/https://partner.jp.msn.com/search/search.aspx?exec=go&amp;tp=q&amp;gc=1&amp;tr=2&amp;lage=22&amp;uage=30&amp;cl=114&amp;dist=500&amp;do=2&amp;R2S=1&amp;avo=1&amp;LK=132&amp;trackingid=1057963"><strong>スポーツ好きの女性を検索（会員限定）</strong></a>
+                    </li>
+                    <li><a
+                        href="https://web.archive.org/web/20100529194316/http://partner.jp.msn.com/landing/CPLanding.aspx?cpp=jpn/cnt/pt/index_brain.html&amp;avo=1&amp;MTS=1&amp;trackingid=1057964">脳内物質でわかる！4つの性格タイプ</a>
+                    </li>
+                    <li><a
+                        href="https://web.archive.org/web/20100529194316/https://partner.jp.msn.com/search/search.aspx?exec=go&amp;tp=q&amp;gc=2&amp;tr=1&amp;lage=24&amp;uage=35&amp;cl=114&amp;dist=500&amp;do=2&amp;R2S=1&amp;avo=1&amp;LK=26619,118&amp;trackingid=1057965">アウトドア派の男性を検索（会員限定）</a>
+                    </li>
+                    <li class="last"><a
+                        href="https://web.archive.org/web/20100529194316/http://partner.jp.msn.com/landing/CPLanding.aspx?cpp=jpn/cnt/survey/survey_12.html&amp;avo=1&amp;MTS=1&amp;trackingid=1057966">3割が異性との出会いが「まったく無い」</a>
+                    </li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div id="area2">
+            <div id="chprm" class="parent chrome1 double2 chnl">
+              <div class="child c1 first"><span class="linkedimglink1 cf"><a
+                    href="https://web.archive.org/web/20100529194316/http://topics.jp.msn.com/digital/general/article.aspx?articleid=292384"><img
+                      src="https://web.archive.org/web/20100529194316im_/http://kaw.stb01.s-msn.com/i/42/D6538DE0709DB57D77D0B7CF79B17.gif"
+                      alt="お先真っ暗" width="52" height="22"><span>お先真っ暗</span></a></span></div>
+              <div class="child c2 last">
+                <div class="imglistset1 cf">
+                  <div class="linkedimg"><a
+                      href="https://web.archive.org/web/20100529194316/http://topics.jp.msn.com/digital/general/article.aspx?articleid=292384"><img
+                        src="https://web.archive.org/web/20100529194316im_/http://kaw.stb01.s-msn.com/i/52/54551FE76DE7B2AB62AD6A0ED3CCF.jpg"
+                        alt="ふがいない日本代表に怒り心頭のラモス瑠偉氏" width="70" height="70"></a></div>
+                  <ul class="linklist16">
+                    <li class="first"><a
+                        href="https://web.archive.org/web/20100529194316/http://topics.jp.msn.com/digital/general/article.aspx?articleid=292384"><strong>「バラバラだ…」日本代表にラモス氏が怒り</strong></a>
+                    </li>
+                    <li><a
+                        href="https://web.archive.org/web/20100529194316/http://tv.jp.msn.com/columns/column.aspx?articleid=293662">沢尻に便乗のあびる優に事務所も困惑気味？</a>
+                    </li>
+                    <li><a
+                        href="https://web.archive.org/web/20100529194316/http://topics.jp.msn.com/sports/general/article.aspx?articleid=294418">相撲で前代未聞の「部屋取りつぶし」処分</a>
+                    </li>
+                    <li class="last"><a
+                        href="https://web.archive.org/web/20100529194316/http://money.jp.msn.com/newsarticle.aspx?ac=JC67419&amp;cc=06&amp;nt=00">過去10年で最悪の賃金不払い、増加した業界は？</a>
+                    </li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+            <div id="chprm2" class="parent chrome1 double2 chnl">
+              <div class="child c1 first"><span class="linkedimglink1 cf"><a
+                    href="https://web.archive.org/web/20100529194316/http://www.bing.com/search?q=%E6%A5%AD%E7%95%8C%E7%94%A8%E8%AA%9E&amp;FORM=MSN010"><img
+                      src="https://web.archive.org/web/20100529194316im_/http://kaw.stb01.s-msn.com/i/99/610BE21F2FD3524665012A0CA873C.gif"
+                      alt="Bing" width="52" height="22"><span>「業界用語」をBingで検索</span></a></span></div>
+              <div class="child c2 last">
+                <div class="imglistset1 cf">
+                  <div class="linkedimg"><a
+                      href="https://web.archive.org/web/20100529194316/http://www.bing.com/search?q=%E5%BB%BA%E8%A8%AD+%E3%83%8D%E3%82%B3+%E6%89%8B%E6%8A%BC%E3%81%97%E8%BB%8A&amp;FORM=MSN010"><img
+                        src="https://web.archive.org/web/20100529194316im_/http://kaw.stb01.s-msn.com/i/5E/20E9233E499AA18181C2E6509D7A50.jpg"
+                        alt="「ねこ」で土砂や資材を運搬します" width="70" height="70"></a></div>
+                  <ul class="linklist16">
+                    <li class="first"><a
+                        href="https://web.archive.org/web/20100529194316/http://www.bing.com/search?q=%E5%BB%BA%E8%A8%AD+%E3%83%8D%E3%82%B3+%E6%89%8B%E6%8A%BC%E3%81%97%E8%BB%8A&amp;FORM=MSN010"><strong>建設現場では「ねこ」が大活躍!?</strong></a>
+                    </li>
+                    <li><a
+                        href="https://web.archive.org/web/20100529194316/http://www.bing.com/search?q=%E9%8A%80%E8%A1%8C%E7%94%A8%E8%AA%9E%E3%80%80%E3%83%80%E3%82%A4%E3%83%86%E3%80%80%E3%82%B7%E3%83%86&amp;FORM=MSN010">「シテ」「ダイテ」？ちょっとドキドキ銀行用語</a>
+                    </li>
+                    <li><a
+                        href="https://web.archive.org/web/20100529194316/http://www.bing.com/search?q=%E3%82%A6%E3%83%8A+%E8%87%B3%E6%80%A5+%E7%94%A8%E8%AA%9E&amp;FORM=MSN010">回覧に「ウナ！」と書かれていた、どうする？</a>
+                    </li>
+                    <li class="last"><a
+                        href="https://web.archive.org/web/20100529194316/http://www.bing.com/search?q=%E7%94%A8%E8%AA%9E+%E3%82%BF%E3%82%AF%E3%82%B7%E3%83%BC+%E3%81%8A%E5%8C%96%E3%81%91&amp;FORM=MSN010">「お化け」を乗せたい、タクシー業界</a>
+                    </li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+            <div class="parent chrome1 single1 strike ad cf">
+              <h2>[PR] お役立ち情報</h2>
+              <div class="child c1 first msn">
+                <div class="advertisement" id="ad4">
+                </div>
+              </div>
+            </div>
+          </div>
+          <div id="Hide"></div>
+          <div id="area4">
+            <div class="parent chrome1 double2 fm">
+              <div id="more" class="child c1 first vdc">
+                <h3>編集部ピックアップ</h3>
+                <div class="imglistset1 cf">
+                  <div class="linkedimg"><a
+                      href="https://web.archive.org/web/20100529194316/http://topics.jp.msn.com/digital/general/article.aspx?articleid=293309"><img
+                        src="https://web.archive.org/web/20100529194316im_/http://kaw.stb01.s-msn.com/i/67/B243D96769E3ACAD905A59AD43FC45.jpg"
+                        alt="見事な渦を巻く台風写真も" width="70" height="70"></a></div>
+                  <ul class="linklist16">
+                    <li class="first"><a
+                        href="https://web.archive.org/web/20100529194316/http://topics.jp.msn.com/digital/general/article.aspx?articleid=293309"><strong>野口聡一さんもうすぐ帰還、宇宙からの写真も見納め</strong></a>
+                    </li>
+                    <li><a
+                        href="https://web.archive.org/web/20100529194316/http://topics.jp.msn.com/digital/gizmodo/column.aspx?articleid=292522">ケータイの無料通話、使ってる？驚きの実態</a>
+                    </li>
+                    <li><a
+                        href="https://web.archive.org/web/20100529194316/http://movies.jp.msn.com/news/article.aspx?articleid=292905">パリス、ヨリを戻したいと元カレに電話攻撃</a>
+                    </li>
+                    <li class="last"><a
+                        href="https://web.archive.org/web/20100529194316/http://msn1.sunmarie.com/lovecommon/backnum/lovecommon070.html">お一人様はさびしい？結婚したい男性8割超え</a>
+                    </li>
+                  </ul>
+                </div>
+              </div>
+              <div id="info" class="child c2 last vdc">
+                <h3>MSNからのお知らせ</h3>
+                <div class="imglistset1 cf">
+                  <div class="linkedimg"><a
+                      href="https://web.archive.org/web/20100529194316/http://features.tv.jp.msn.com/special/10053dtv/"><img
+                        src="https://web.archive.org/web/20100529194316im_/http://kaw.stb01.s-msn.com/i/A5/6F6D8E86F9479EB4519A4F2CA179F.jpg"
+                        alt="話題の「3Dテレビ」入門" width="70" height="70"></a></div>
+                  <ul class="linklist16">
+                    <li class="first"><a
+                        href="https://web.archive.org/web/20100529194316/http://features.tv.jp.msn.com/special/10053dtv/"><strong>「3Dテレビ」、素朴な疑問や最新モデル</strong></a>
+                    </li>
+                    <li><a
+                        href="https://web.archive.org/web/20100529194316/http://r1.research-plus.net/a/xTL5F.php">アンケートに答えて1000円の商品券を当てよう</a>
+                    </li>
+                    <li><a
+                        href="https://web.archive.org/web/20100529194316/http://keyword.jp.msn.com/shopping/function/default.htm">「ショッピング」が新しく生まれ変わりました</a>
+                    </li>
+                    <li class="last"><a
+                        href="https://web.archive.org/web/20100529194316/http://games.msn.co.jp/category.aspx?orign=p_header_topbar&amp;code=1001">パズルやソリティア、無料ゲームで遊ぶ</a>
+                    </li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+            <div id="live" class="parent chrome3 double2 live">
+              <h2>ダウンロード</h2>
+              <div class="child c1 first">
+                <ul class="imglinkabslist7 cf">
+                  <li class="first"><img
+                      src="https://web.archive.org/web/20100529194316im_/http://kaw.stb00.s-msn.com/i/E2/C89A69EDC3788B9FEB36657C295BA.gif"
+                      alt="最新ブラウザIE8なら安全、快適、便利" width="34" height="35"><a
+                      href="https://web.archive.org/web/20100529194316/http://o.jp.msn.com/ie8/">MSN版 IE8</a>
+                    <p>最新ブラウザIE8なら安全、快適、便利</p>
+                  </li>
+                  <li class="last"><img
+                      src="https://web.archive.org/web/20100529194316im_/http://kaw.stb00.s-msn.com/i/B4/79484D1A1A959314FB5E2DDAF2A291.gif"
+                      alt="検索や便利なサービスに簡単にアクセス" width="35" height="35"><a
+                      href="https://web.archive.org/web/20100529194316/http://toolbar.msn.com/?loc=ja-jp">Bingツールバー</a>
+                    <p>検索や便利なサービスに簡単にアクセス</p>
+                  </li>
+                </ul>
+              </div>
+              <div class="child c2 last strike cf">
+                <h3>便利なツール</h3><a class="tmore"
+                  href="https://web.archive.org/web/20100529194316/http://clk.atdmt.com/GBL/go/201252192/direct/01/">使い方ガイド</a>
+                <ul class="imglinkabslist7 cf">
+                  <li class="first"><img
+                      src="https://web.archive.org/web/20100529194316im_/http://kaw.stb01.s-msn.com/i/87/EF653A993C7641BA5896D06DBB953.gif"
+                      alt="SkyDrive" width="35" height="35"><a
+                      href="https://web.archive.org/web/20100529194316/http://clk.atdmt.com/GBL/go/201252191/direct/01/">SkyDrive</a>
+                    <p>25GBのファイルをオンラインで保存</p>
+                  </li>
+                  <li><img
+                      src="https://web.archive.org/web/20100529194316im_/http://kaw.stb00.s-msn.com/i/C6/A44EDE6E93F11FC4D28D72BB779.gif"
+                      alt="フォトギャラリー" width="35" height="35"><a
+                      href="https://web.archive.org/web/20100529194316/http://clk.atdmt.com/GBL/go/201252190/direct/01/">フォトギャラリー</a>
+                    <p>写真やビデオの整理や共有をカンタンに</p>
+                  </li>
+                  <li><img
+                      src="https://web.archive.org/web/20100529194316im_/http://kaw.stb00.s-msn.com/i/A9/9E9297EE5725EA64BD4ECDEBEB3C72.gif"
+                      alt="Hotmail" width="35" height="35"><a
+                      href="https://web.archive.org/web/20100529194316/http://clk.atdmt.com/GBL/go/201252188/direct/01/">Hotmail</a>
+                    <p>インターネット上で使える無料メール</p>
+                  </li>
+                  <li class="last"><img
+                      src="https://web.archive.org/web/20100529194316im_/http://kaw.stb00.s-msn.com/i/C2/4E2A24251180D9D6E1A897D7211886.gif"
+                      alt="メッセンジャー" width="35" height="35"><a
+                      href="https://web.archive.org/web/20100529194316/http://clk.atdmt.com/GBL/go/201252189/direct/01/">メッセンジャー</a>
+                    <p>音声通話やビデオチャットも楽しめる</p>
+                  </li>
+                </ul>
+              </div>
+            </div>
+            <div id="prtnr" class="parent chrome1 single1 partner strike">
+              <h2>お役立ちリンク</h2>
+              <div class="child c1 first cf">
+                <ul class="linklist15 cf">
+                  <li class="first selected"><span><strong>住む</strong></span>
+                    <ul>
+                      <li class="first"><a
+                          href="https://web.archive.org/web/20100529194316/http://jj.jp.msn.com/kanto/rent/">賃貸住宅</a>
+                      </li>
+                      <li><a
+                          href="https://web.archive.org/web/20100529194316/http://jj.jp.msn.com/kanto/nkd/">新築一戸建て</a>
+                      </li>
+                      <li class="last"><a
+                          href="https://web.archive.org/web/20100529194316/http://jj.jp.msn.com/kanto/ukd/">中古一戸建て</a>
+                      </li>
+                    </ul>
+                  </li>
+                  <li><span><strong>働く</strong></span>
+                    <ul>
+                      <li class="first"><a
+                          href="https://web.archive.org/web/20100529194316/http://career.jp.msn.com/self/">転職</a></li>
+                      <li><a
+                          href="https://web.archive.org/web/20100529194316/http://career.jp.msn.com/recommend/">紹介</a>
+                      </li>
+                      <li><a
+                          href="https://web.archive.org/web/20100529194316/http://career.jp.msn.com/arbeit.aspx">アルバイト</a>
+                      </li>
+                      <li class="last"><a
+                          href="https://web.archive.org/web/20100529194316/http://msn.bizreach.jp/biz/landing/?trcd=MSFL0002">エグゼクティブ</a>
+                      </li>
+                    </ul>
+                  </li>
+                  <li><span><strong>買う</strong></span>
+                    <ul>
+                      <li class="first"><a
+                          href="https://web.archive.org/web/20100529194316/http://shopping.msn.co.jp/content/shp/?ctid=4145">大人気商品</a>
+                      </li>
+                      <li><a href="https://web.archive.org/web/20100529194316/http://card.jp.msn.com/">MSNカード</a></li>
+                      <li class="last"><a
+                          href="https://web.archive.org/web/20100529194316/http://car.jp.msn.com/used/">中古車</a></li>
+                    </ul>
+                  </li>
+                  <li><span><strong>探す</strong></span>
+                    <ul>
+                      <li class="first"><a
+                          href="https://web.archive.org/web/20100529194316/https://www.sunmarie.com/msnp/match/index.html?AccessCode=mn904250014007">婚活</a>
+                      </li>
+                      <li><a
+                          href="https://web.archive.org/web/20100529194316/http://autoc-one.jp/msn/?PR_Source_ID=20615001">新車見積もり</a>
+                      </li>
+                      <li class="last"><a
+                          href="https://web.archive.org/web/20100529194316/http://msn-phonebook.goo.ne.jp/">電話番号</a>
+                      </li>
+                    </ul>
+                  </li>
+                  <li><span><strong>楽しむ</strong></span>
+                    <ul>
+                      <li class="first"><a
+                          href="https://web.archive.org/web/20100529194316/http://games.msn.co.jp/category.aspx?orign=p_header_topbar&amp;code=1001">ゲーム</a>
+                      </li>
+                      <li><a
+                          href="https://web.archive.org/web/20100529194316/http://member.fortune.jp.msn.com/purpdtl/love02.aspx">運命の人占い</a>
+                      </li>
+                      <li class="last"><a
+                          href="https://web.archive.org/web/20100529194316/http://partner.jp.msn.com/channel/index.aspx?trackingid=1043581&amp;avo=1">恋人探し</a>
+                      </li>
+                    </ul>
+                  </li>
+                  <li><span><strong>見直す</strong></span>
+                    <ul>
+                      <li class="first"><a
+                          href="https://web.archive.org/web/20100529194316/http://money.jp.msn.com/loan/Topics001.aspx">住宅ローン</a>
+                      </li>
+                      <li><a
+                          href="https://web.archive.org/web/20100529194316/http://www.insweb.co.jp/partner/msn/index.html">自動車保険</a>
+                      </li>
+                      <li class="last"><a
+                          href="https://web.archive.org/web/20100529194316/http://seq.ca-mark.com/orix/msn_home_2/?waad=s6YULPGN">カードローン</a>
+                      </li>
+                    </ul>
+                  </li>
+                  <li><span><strong>旅する</strong></span>
+                    <ul>
+                      <li class="first"><a
+                          href="https://web.archive.org/web/20100529194316/http://travel.jp.msn.com/special/worldheritage/index.htm">国内世界遺産</a>
+                      </li>
+                      <li><a
+                          href="https://web.archive.org/web/20100529194316/http://travel.jp.msn.com/special/onsen/default.htm">温泉旅行</a>
+                      </li>
+                      <li class="last"><a
+                          href="https://web.archive.org/web/20100529194316/http://msn.expedia.co.jp/?olacid=expe.JP.MSNTRAVELOverseashotelmenu.004.001">海外ホテル</a>
+                      </li>
+                    </ul>
+                  </li>
+                  <li><span><strong>気になる</strong></span>
+                    <ul>
+                      <li class="first"><a
+                          href="https://web.archive.org/web/20100529194316/http://partner.jp.msn.com/landing/CPLanding.aspx?cpp=jpn/cnt/pt/index.html&amp;trackingid=1058062">性格診断</a>
+                      </li>
+                      <li><a
+                          href="https://web.archive.org/web/20100529194316/http://shopping.msn.co.jp/content/shp/?ctid=9622">訳あり商品</a>
+                      </li>
+                      <li class="last"><a
+                          href="https://web.archive.org/web/20100529194316/http://shopping.msn.co.jp/content/shp/?ctid=8398">海外ブランド</a>
+                      </li>
+                    </ul>
+                  </li>
+                  <li class="last"><span><strong>調べる</strong></span>
+                    <ul>
+                      <li class="first"><a
+                          href="https://web.archive.org/web/20100529194316/http://auction.jp.msn.com/categ/6">掘出しモノ</a>
+                      </li>
+                      <li><a
+                          href="https://web.archive.org/web/20100529194316/http://ad-img.221616.com/new_msn/sell2/index.html?c=">愛車無料査定</a>
+                      </li>
+                      <li class="last"><a
+                          href="https://web.archive.org/web/20100529194316/http://fxhikaku.kachi104.com/">FX比較</a></li>
+                    </ul>
+                  </li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div id="subfoot">
+          <div class="parent chrome5 single0 tagad">
+            <div class="child c1 first msn">
+              <div class="advertisement">
+                <script type="text/javascript">dap("&amp;PG=JPHPA0&amp;AP=1402", 1, 1)</script>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div id="foot">
+      <div id="foot1" class="parent chrome1 single1">
+        <div class="child c1 first">
+          <div class="kvlc" xmlns:cp.request="urn:CP.Request"></div>
+          <div class="kvwrap" xmlns:cp.request="urn:CP.Request">
+            <form action="https://web.archive.org/web/20100529194316/http://www.bing.com/search" method="get"
+              class="simple1" id="srchfrmfooter">
+              <div class="frmwrp"><input id="footersearch" type="text" name="q" size="35" maxlength="150" accesskey=""
+                  value="" class="" title=""><input type="hidden" name="FORM" value="MSNHS"><input type="hidden"
+                  name="mkt" value="ja-jp"><input type="submit" class="button" value=""></div>
+            </form>
+          </div>
+          <div class="kvrc" xmlns:cp.request="urn:CP.Request"></div>
+        </div>
+      </div>
+      <div class="parent chrome6 single1">
+        <div id="footer" class="child c1 first">
+          <div class="msnfoot1 cf">
+            <ul class="primary">
+              <li class="first"><a
+                  href="https://web.archive.org/web/20100529194316/http://www.microsoft.com/japan/">マイクロソフト</a></li>
+              <li><a
+                  href="https://web.archive.org/web/20100529194316/http://www.microsoft.com/japan/presspass/">プレスリリース</a>
+              </li>
+              <li><a
+                  href="https://web.archive.org/web/20100529194316/http://www.microsoft.com/japan/careers/default.mspx">採用情報</a>
+              </li>
+              <li><a
+                  href="https://web.archive.org/web/20100529194316/http://advertising.microsoft.com/japan/Home/home.aspx">広告掲載</a>
+              </li>
+              <li class="last"><a
+                  href="https://web.archive.org/web/20100529194316/http://www.msn.com/worldwide.aspx">世界のMSN(英語)</a>
+              </li>
+            </ul>
+            <ul class="secondary">
+              <li class="first"><a href="https://web.archive.org/web/20100529194316/http://help.jp.msn.com/">ヘルプ</a>
+              </li>
+              <li><a
+                  href="https://web.archive.org/web/20100529194316/http://ccc01.opinionlab.com/pasp/comment_card_cache.asp?time1=1160995711743&amp;time2=1160995719811&amp;prev=&amp;referer=http%3A%2F%2Fwww%2Emsn%2Eco%2Ejp%2Fhome%2Earmx&amp;height=864&amp;width=1152">ご意見</a>
+              </li>
+              <li><a
+                  href="https://web.archive.org/web/20100529194316/http://help.live.com/help.aspx?project=tou&amp;mkt=ja-jp">使用条件</a>
+              </li>
+              <li class="last"><a
+                  href="https://web.archive.org/web/20100529194316/http://privacy.microsoft.com/ja-jp/default.aspx">プライバシー</a>
+              </li>
+            </ul>
+            <div class="copyright"><span>© 2010 Microsoft</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <script
+    type="text/javascript">/*<![CDATA[*/(function (a) { if (a) { Msn.HP.Settings.SetCookieDomain("jp.msn.com"); Msn.HP.Search.bind("#header>div.col2 .c1 ul", { sf: 0, ts: 1, spy: 1 }); Msn.HP.JPtransit.bind("#transit", { md: 0 }); Msn.HP.TextBoxHint.bind("form input.hint"); Msn.Async.Bindings.Add("Msn.Tracking.Form", "form", 0, 1); Msn.HP.Theme.Switch.bind("#om", { sr: 1, nmw: 800, nv: "N", mw: 0, wv: "W" }); Msn.HP.Weather.bind("#weather", { fc: 0 }); Msn.HP.OpenNew.bind("#foot ul.secondary li.first a"); Msn.HP.OpenNew.bind("#foot ul.secondary li.first+li a"); Msn.HP.OpenNew.bind(".betaopt .linkedimg a"); Msn.HP.Hotmail.bind("#hmm", { stitle: "", auth: Msn.Page.SignedIn, delay: 1, close: 0, pos: "1,1", qs: "h:1", msq: 0, mst: 0, mrshw: 0, ncshw: 1, nolfmt: 0, msgnumber: 5, msl: 20, mfl: 18, mctm: 9999, mmx: 99, noacct: "Hotmail\u30A2\u30AB\u30A6\u30F3\u30C8\u3067\u30B5\u30A4\u30F3\u30A4\u30F3\u3059\u308B\u3068\u3001\u65B0\u7740\u30E1\u30FC\u30EB\u3092\u3059\u3050\u306B\u78BA\u8A8D\u3067\u304D\u3066\u4FBF\u5229\u3067\u3059\u3002" }); Msn.HP.ExpandCollapse.bind("#hmm"); Msn.HP.LiteTabTimestamp.bind("#area1 div.tabmod", { ck: "O", evt: 1, ild: 1, rd: 1 }); Msn.HP.MakeMSN.bind("#promo .c3 .setdefault", { url: typeof hpurl == "string" ? hpurl + "/" : "https://web.archive.org/web/20100529194316/http://jp.msn.com/", aid: "dhp", txt: "\u30B9\u30BF\u30FC\u30C8\u30DA\u30FC\u30B8\u306B\u8A2D\u5B9A\u3059\u308B" }); Msn.HP.ExpandCollapse.bind("#mixi", { ck: "M5" }); Msn.HP.Mixi.bind("#mixi"); Msn.HP.JPhoroscope.bind("#horos", { noexp: 1 }); Msn.HP.SlideshowV3.bind("#rinfp .mainslide"); Msn.HP.DellEula.bind("#content", { cobrand: "DELL", ulkp: 0 }); Msn.HP.SetFormCode.bind("#srchfrm"); Msn.HP.SetFormCode.bind("#srchfrmfooter"); Msn.HP.ExpandCollapse.bind("#weather", { ck: "M1" }); Msn.HP.ExpandCollapse.bind("#stock", { ck: "M2" }); Msn.HP.ExpandCollapse.bind("#horos", { ck: "M3" }); Msn.HP.ExpandCollapse.bind("#transit", { ck: "M4" }); Msn.HP.NavClick.bind("#logonavid", { navDiv: "navcontent" }) } }).JS(Msn.Page.Js, "Msn.HP.GenericTickler", Msn.Page.Timeout); Msn.Async.Bindings.Bind(1)//]]></script>
+  <!--[if lt IE 7]><script type="text/javascript">(function(){}).JS("http://kaw.stj.s-msn.com/br/hp11_5/ja-jp/js/19/ieminwidth.js",0,Msn.Page.Timeout)</script><![endif]-->
+</body>
+<style class="stylus">
+  [style="width: 304px; height: 78px;"] {
+    width: 318px !important;
+    height: 129px !important;
+  }
+
+  [title="reCAPTCHA"] {
+    width: 318px !important;
+    height: 129px;
+  }
+</style>
+<style class="stylus">
+  [exp-aozora-styles] .feed-item-container .branded-page-module-title-v2 .link,
+  [exp-aozora-styles] .feed-item-container .branded-page-module-title-v2 a.link {
+    font-size: 16px;
+    font-weight: bold;
+    color: #03c;
+  }
+
+  .branded-page-module-title-v2 .branded-page-module-annotation-v2 {
+    color: #03c;
+  }
+
+  [aozora-styles] .distiller_yt_headline {
+    text-transform: none;
+    font-weight: bold;
+    color: #000;
+  }
+</style>
+
+</html>

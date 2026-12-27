@@ -1,0 +1,546 @@
+@charset "UTF-8";
+/* ----------------------------------------------------------------------------
+Source File: sitemap_override.css
+Color: blue
+Time-stamp: <2008-04-02T17:24:39+09:00>
+---------------------------------------------------------------------------- */
+/* ------------------------------------------------------------------------- */
+/* color - blue - start */
+/* ------------------------------------------------------------------------- */
+/* ------------------------------------
+ * Wrapper
+ * --------------------------------- */
+/* Very strict Japan visual spec reflect: */
+/*
+ * 800x600px
+ * #wrapper width: 780px
+ * #wrapper left & right padding: 5px
+ * #wrapper box width: 790px
+ * background-image width: 10px
+ * if repeat-x: left side show:  image's leftside 5px
+ *              right side show: image's rightside 5px
+ * 790px / 10px = 0px (no redundant)
+ */
+#wrapper{background-image:url("../img/shadow.gif");}
+
+/*
+ * 1024x768px
+ * #wrapper width: 974px
+ * #wrapper left & right padding: 6px
+ * #wrapper box width: 980px
+ * background-image width: 17px (center 5px: transparent)
+ * if repeat-x: left side show:  image's leftside 6px
+ *              right side show: image's rightside 6px
+ * 980px / 17px = 0px (no redundant)
+ */
+.wide #wrapper{background-image:url("../img/shadow_wide.gif");}
+
+
+/* ------------------------------------
+ * Containers
+ * --------------------------------- */
+/* support "h1" heading */
+.parent.chrome2 h1, .parent.chrome2 h2,
+.parent.chrome4 h1, .parent.chrome4 h2,
+.parent.chrome5 h1, .parent.chrome5 h2,
+.parent.chrome7 h1, .parent.chrome7 h2{
+border-color:#ace;
+}
+
+.parent.chrome4.promo h1, .parent.chrome4.promo h2,
+.parent.chrome5.promo h1, .parent.chrome5.promo h2,
+.parent.chrome7.promo h1, .parent.chrome7.promo h2{
+border-color:#d7c895;
+}
+
+.parent.chrome4.promo2 h1, .parent.chrome4.promo2 h2,
+.parent.chrome5.promo2 h1, .parent.chrome5.promo2 h2,
+.parent.chrome7.promo2 h1, .parent.chrome7.promo2 h2{
+border-color:#afc896;
+}
+
+.parent.chrome4 h1, .parent.chrome4 h2,
+.parent.chrome5 h1, .parent.chrome5 h2,
+.parent.chrome7 h1, .parent.chrome7 h2{
+background-color:#ebf3fb;
+}
+
+.parent.chrome4.promo h1,   .parent.chrome4.promo h2,
+.parent.chrome4.promo h1 a, .parent.chrome4.promo h2 a,
+.parent.chrome5.promo h1,   .parent.chrome5.promo h2,
+.parent.chrome5.promo h1 a, .parent.chrome5.promo h2 a,
+.parent.chrome7.promo h1,   .parent.chrome7.promo h2,
+.parent.chrome7.promo h1 a, .parent.chrome7.promo h2 a{
+background-color:#c5a948;
+color:#fff;
+}
+
+.parent.chrome4.promo2 h1,   .parent.chrome4.promo2 h2,
+.parent.chrome4.promo2 h1 a, .parent.chrome4.promo2 h2 a,
+.parent.chrome5.promo2 h1 a, .parent.chrome5.promo2 h2 a,
+.parent.chrome5.promo2 h1,   .parent.chrome5.promo2 h2,
+.parent.chrome7.promo2 h1,   .parent.chrome7.promo2 h2,
+.parent.chrome7.promo2 h1 a, .parent.chrome7.promo2 h2 a{
+background-color:#693;
+color:#fff;
+}
+
+
+/* ------------------------------------
+ * Site Navigation
+ * --------------------------------- */
+/* height: 11px -> 10px */
+#head .linklist9 li,
+.nav2 li a,
+.nav3 li a{background-image:url("../img/pipe.gif");}
+
+.nav1 ul li strong.title,
+.nav2 li.selected a,
+.nav3 li.selected a,
+.nav3 li.notselected a{border-color:#ace;}
+/* color - blue - end */
+
+
+/* ----------------------------------------------------------------------------
+ * Original Slot Templates
+ * ------------------------------------------------------------------------- */
+ 
+ 
+ 
+#sitemap #wrapper.region9 {
+	width:814px;
+	_width /**/:824px;
+	
+}
+ 
+ 
+ /* Besic */
+
+
+
+
+
+ul,li,dl,dt,dd{
+
+	margin:0;
+
+	padding:0;
+
+	list-style:none;
+
+}
+
+img{
+
+	border:none;
+
+}
+
+fieldset
+
+{
+
+  border: none;
+
+  padding: 0;
+
+  margin: 0;
+
+  color: #4D4D4D;
+
+}
+
+p{
+	font-size:95%;
+	margin-top:0;
+
+}
+
+h1,h2,h3,h4,h5,h6{
+
+
+
+}
+
+
+
+
+
+/* layout */
+
+#content {
+
+	padding-left:15px;
+}
+
+
+#contents{
+
+	/*background:url(/web/20110711200035im_/http://sitemap.msn.co.jp/japan/channel/css/sitemap/1/images/main_bg.gif);*/
+
+	
+
+	padding-bottom:20px;
+
+
+
+}
+
+
+
+
+
+#main{
+
+
+
+	margin:0;
+
+
+
+}
+
+#main img{
+
+	border:1px solid #ccc;
+
+}
+
+
+
+#main #topicpath{
+
+	margin:0 0 6px;
+
+}
+
+
+
+#main h2{
+
+	color:#666;
+
+	margin:7px 0 10px;
+	
+	font-size:110%;
+
+
+
+}
+
+#main h3{
+
+	/**/
+
+	background-image:url(../img/marker.gif);
+
+	background-repeat: no-repeat;
+
+	background-position: 1px 0.4em;
+
+
+
+	/*border:1px solid #94B4F4;*/
+
+
+
+	padding:0 8px;
+
+	margin:0 0 4px 0;
+	
+
+}
+
+#main h3 a{
+
+	color:#064D9F;
+
+	text-decoration:none;
+
+}
+
+#main h3 a:link{
+
+	text-decoration:none;
+}
+#main h3 a:visited{
+
+	text-decoration:none;
+}
+
+#main h3 a:hover,
+#main h3 a:focus{
+
+	text-decoration:underline;
+}
+
+#main h3 a:active{
+
+	color:#008800;
+
+}
+
+
+
+
+
+#main ul{
+
+	margin:0 0 10px;
+
+}
+
+
+
+#main #flash{
+
+	text-align:center;
+
+}
+
+
+
+#main #channel{
+
+	float:left;
+
+	width:630px;
+
+}
+
+#main #comucol{
+
+	float:right;
+
+	width:150px;
+
+
+
+}
+
+
+
+
+
+#footer{
+
+	border-top: 1px solid #C2BAB4;
+
+	/*line-height:2.4;*/
+
+	padding-top: 8px;
+
+
+	color:#4d4d4d;
+
+}
+
+#footer a{
+
+	text-decoration:none;
+
+	color:#183390;
+
+}
+
+#footer a:hover{
+
+	text-decoration:underline;
+
+}
+
+#footer li
+
+{
+
+  display: inline;
+
+}
+
+#footer #legal{
+
+	float:left;
+
+}
+
+#footer #legal li{
+
+	padding-right:5px;
+
+}
+
+#footer #support{
+
+	text-align:right;
+
+	padding-right:3px;
+
+}
+
+#footer #support li{
+
+	padding-left:5px;
+
+}
+
+
+
+/* class */
+
+
+
+.hide{
+
+	display:none;
+
+}
+
+
+
+.multicol{
+
+	margin-bottom:0px;
+
+
+
+}
+
+.multicol .col1,
+
+.multicol .col2,
+
+.multicol .col3,
+
+.multicol .col4{
+
+	float:left;
+
+	width:150px!important;
+
+/*	width:160px; */
+
+	margin-right:10px;
+	
+	
+
+}
+
+.multicol .col5{
+
+	float:left;
+
+	width:150px;
+	
+
+}
+
+
+
+
+
+.clear{
+
+	clear:both;
+
+}
+
+.right{
+
+	text-align:right;
+
+}
+
+
+
+.sitemap h4{
+
+
+	margin:0;
+
+	color:#1A5DAE;
+
+}
+
+.sitemap h4 a{
+
+	color:#1A5DAE;
+
+}
+
+.sitemap p{
+
+	margin:0;
+
+
+	line-height:115%;
+
+	color:#777;
+
+	padding:0 8px;
+
+}
+
+.sitemap li.only{
+
+	margin-bottom:10px;
+
+}
+
+
+
+.sitemap li li{
+
+	padding-left:15px;
+
+	background-image:url(../img/line.gif);
+
+	background-repeat:no-repeat;
+	
+	line-height:1.4;
+
+
+}
+
+.sitemap li li.last{
+
+	background-image:url(../img/linelast.gif);
+
+}
+
+#main .sitemap ul ul{
+
+	margin-top:3px;
+
+	padding-top:0;
+
+}
+
+.next{
+
+	border-top:1px solid #AACBEE;
+
+	padding-top:5px;
+
+}
+
+
+/*
+     FILE ARCHIVED ON 20:00:35 Jul 11, 2011 AND RETRIEVED FROM THE
+     INTERNET ARCHIVE ON 12:54:09 Nov 22, 2026.
+     JAVASCRIPT APPENDED BY WAYBACK MACHINE, COPYRIGHT INTERNET ARCHIVE.
+
+     ALL OTHER CONTENT MAY ALSO BE PROTECTED BY COPYRIGHT (17 U.S.C.
+     SECTION 108(a)(3)).
+*/
+/*
+playback timings (ms):
+  captures_list: 0.388
+  exclusion.robots: 0.043
+  exclusion.robots.policy: 0.034
+  esindex: 0.007
+  cdx.remote: 4.614
+  LoadShardBlock: 113.37 (3)
+  PetaboxLoader3.datanode: 95.376 (4)
+  PetaboxLoader3.resolve: 53.793 (2)
+  load_resource: 67.772
+*/

@@ -1,0 +1,182 @@
+#wrapper.region9 {
+  background-color: #e2ebee
+}
+
+.parent h2 a,
+.parent h3 a {
+  color: #3780aa
+}
+
+#area1 .parent.chrome3 {
+  border-color: #d4d4d4;
+  background-color: #f4f4f4
+}
+
+#area3 .parent.chrome3,
+#area1,
+#area2,
+#area4,
+#area5,
+#area6,
+#area3 .parent.chrome5 {
+  border-color: #b8d0dd;
+  background: #fff
+}
+
+.em {
+  border: 1px solid #b8d0dd
+}
+
+#header .col1 .child {
+  background-image: url(./img/msnlogo115_b.gif)
+}
+
+#wrapper #header .DELL {
+  background: url(../img/jp_dell_b2.gif) no-repeat 55% 30%
+}
+
+#header .col2 .c1 {
+  background-image: url(../img/WL_search.gif)
+}
+
+#om h3,
+#om .linklist1,
+#om .linklist1 li {
+  border-color: #ace
+}
+
+#srchfrm input.button {
+  background: #96cf34 url(../img/sbuttonbg.gif);
+  border-color: #5b9400
+}
+
+#promo,
+.superbanner {
+  background-color: #f2f7fa
+}
+
+.strike {
+  background-image: url(../img/dotgrey.gif)
+}
+
+.strike h2,
+.strike h3 {
+  background: #fff
+}
+
+#areal .chrome1 .linkedimg a img,
+.chrome1 .linkedimglist5 a img {
+  border-color: #b8d0dd
+}
+
+.tabmod,
+#foot1 {
+  border-color: #b8d0dd
+}
+
+.tabmod ul.linklist11 {
+  border-bottom-color: #b8d0dd
+}
+
+#wrapper .tabmod .linklist11 li a,
+.tabmod .linklist11 li span {
+  border-left-color: #b8d0dd
+}
+
+#wrapper .tabmod .linklist11 li.selected a,
+.tabmod .linklist11 li.selected span {
+  background: #eff4f6
+}
+
+.tabmod div.linkedimg,
+#footersearch {
+  border-color: #7da2bc
+}
+
+.tabmod .linklist11 li.selected,
+.tabmod .child.tab {
+  background-color: #eff4f6
+}
+
+.tabmod .linklist16 li.first {
+  background-image: url(../img/bullet2.gif)
+}
+
+#foot .simple6 input.button {
+  background: #96cf34 url(../img/bottomsb.gif);
+  border-color: #5b9400
+}
+
+#infp img {
+  border-color: #b8d0dd
+}
+
+#infp .list h4 {
+  border-color: #b8d0dd
+}
+
+#rinfp {
+  border-color: #b8d0dd
+}
+
+#areal .parent {
+  background: #4ea3ce url(../img/jpbglhead.gif) repeat-x;
+  border-color: #7da2bc
+}
+
+#areal .parent.chrome1 {
+  background: none
+}
+
+#area1 h2 {
+  border-color: #e1edf8
+}
+
+#foot1 .child.c1,
+#head {
+  background-color: #56a0c6
+}
+
+#toolbar3 {
+  background-color: #3088b3
+}
+
+.nvbg {
+  background-image: url(../img/jpnvbg.gif)
+}
+
+#navi {
+  background-image: url(../img/jpnvbgb.gif)
+}
+
+#areal .c1 {
+  border-top-color: #548eb8
+}
+
+#hmm h2 {
+  background: url(../img/jpiconlhead.gif) no-repeat
+}
+
+#weather h2 {
+  background: url(../img/jpiconlhead.gif) 0 -50px no-repeat
+}
+
+#stock h2 {
+  background: url(../img/jpiconlhead.gif) 0 -100px no-repeat
+}
+
+#horos h2 {
+  background: url(../img/jpiconlhead.gif) 0 -150px no-repeat
+}
+
+#transit h2 {
+  background: url(../img/jpiconlhead.gif) 0 -200px no-repeat
+}
+
+#mixi h2 {
+  background: url(../img/jpiconlhead.gif) 0 -250px no-repeat
+}
+
+#areal #transit {
+  border-bottom-color: #548eb8
+}
